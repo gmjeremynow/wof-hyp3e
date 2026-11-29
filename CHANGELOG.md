@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.4.0
+- Five painted battle-map scenes with journal pins: Court of the Sunken Toad (plaza), Dungeon Central (rooms 1, 12-17), West Wing (2-11), East Wing (18-29) and the Temple of Tsathoggus (30).
+- Square grid at 5 ft per square; the art is shown at 3x so squares are 100 px.
+- The book's line maps are kept as hidden reference scenes ("Book Map").
+- Plaza pins A-J are placed by matching the book's map; confirm or adjust them.
+
 ## 0.3.1
 - Fix: updating the module now updates the world. When the module version is newer than the content a world imported, the GM is offered an update that replaces the Well of Frogs actors, items, journals and roll tables and refreshes scene names, maps and pins (tokens, walls and lights are kept).
 - New settings button: Update Content, to rerun the update at any time.

@@ -22,7 +22,7 @@ Enable the module in a hyp3e world. As GM, accept the import prompt. To restore 
 - **4 journals**, 70 pages: introduction and conversion notes, street encounters, the Court of the Sunken Toad (A to J), dungeon rooms 1 to 30.
 - **6 roll tables**: day and night street encounters, rumours, well-shaft features, dungeon wanderers and the Collector's visitors.
 - **9 items**: Fasces of Frogs, Ring of Frogs, the Aristocrat's Ring (unidentified), Golden Rose, Tear Salt, Lotus Coal, Phantom Fungus, Silver Thimble of Fresh Air and the Danarosa Long Sword +1.
-- **2 scenes** with map pins that open the matching journal page.
+- **7 scenes:** five painted battle maps (the plaza, the central dungeon, the west and east wings, and the Temple of Tsathoggus) with pins that open the matching journal page, plus the book's two line maps as hidden reference scenes.
 
 Conversion choices are explained in the in-game journal page **Conversion Notes**.
 

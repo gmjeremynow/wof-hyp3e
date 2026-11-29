@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Build the wof-hyp3e Foundry module: content.json + importer + map assets."""
-import hashlib, json, re, glob, os, html as H
+import hashlib, json, re, glob, os, shutil, html as H
 from PIL import Image
 import actors, journals, extras
 
@@ -216,8 +216,23 @@ def scene(key, name, src, w, h, notes, sort):
 pz_notes = [note("pz", "piazza", k, x, y, PNAME[("piazza", k)].split(".")[0]) for k, (x, y) in extras.PIAZZA_NOTES.items()]
 dg_notes = [note("dg", "dungeon", k, x, y, k[1:], DS) for k, (x, y) in extras.DUNGEON_NOTES.items()]
 dg_notes += [note("dgp", "piazza", k, x, y, k, DS) for k, (x, y) in extras.DUNGEON_PIAZZA_NOTES.items()]
-SCENES = [scene("piazza", "WoF: Court of the Sunken Toad", f"modules/{MOD}/assets/maps/piazza-dei-rospi.webp", pz.width, pz.height, pz_notes, 100),
-          scene("dungeon", "WoF: Beneath the Square", f"modules/{MOD}/assets/maps/beneath-the-square.webp", dg.width, dg.height, dg_notes, 200)]
+SCENES = [scene("piazza", "WoF: Book Map, Court of the Sunken Toad", f"modules/{MOD}/assets/maps/piazza-dei-rospi.webp", pz.width, pz.height, pz_notes, 900),
+          scene("dungeon", "WoF: Book Map, Beneath the Square", f"modules/{MOD}/assets/maps/beneath-the-square.webp", dg.width, dg.height, dg_notes, 910)]
+SCENES[0]["navigation"] = SCENES[1]["navigation"] = False
+
+# Painted battle maps
+BMDIR = os.path.join(RAW, "new")
+for n, bm in enumerate(extras.BATTLEMAPS):
+    im = Image.open(os.path.join(BMDIR, bm["file"]))
+    shutil.copyfile(os.path.join(BMDIR, bm["file"]), OUT + "/assets/maps/" + bm["file"])
+    k = extras.BATTLEMAP_SCALE
+    notes = [note(bm["key"], bm["entry"], pk, x, y, PNAME[(bm["entry"], pk)].split(".")[0], k) for pk, (x, y) in bm["pins"].items()]
+    sc = scene(bm["key"], bm["name"], f"modules/{MOD}/assets/maps/{bm['file']}", im.width * k, im.height * k, notes, (n + 1) * 100)
+    sc["grid"] = {"type": 1, "size": 100, "distance": 5, "units": "ft"}
+    sc["backgroundColor"] = bm["bg"]
+    for nt in sc["notes"]:
+        nt["iconSize"] = 64; nt["fontSize"] = 32
+    SCENES.append(sc)
 
 content = {"module": MOD, "version": "0.1.0", "folders": FOLDERS, "items": ITEMS, "actors": ACTORS,
            "journals": JOURNALS, "tables": TABLES, "scenes": SCENES, "introJournal": JID["intro"]}

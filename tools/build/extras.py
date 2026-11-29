@@ -116,3 +116,23 @@ DUNGEON_NOTES = {"r27": (370, 75), "r28": (470, 195), "r26": (375, 230), "r25": 
                  "r8": (315, 1820), "r7": (500, 1830), "r4": (385, 1925), "r6": (265, 1955), "r5": (370, 2035), "r9": (500, 2120)}
 # Street-level locations shown on the dungeon map link back to the piazza journal
 DUNGEON_PIAZZA_NOTES = {"J": (110, 565), "G": (185, 790), "C": (200, 880), "E": (130, 1975)}
+
+# Battle-map scenes (painted maps). Pin positions are in source-image pixels; scenes are shown at SCALE x.
+BATTLEMAP_SCALE = 3          # ~33 px per 5 ft square in the art -> 100 px squares in Foundry
+BATTLEMAPS = [
+    dict(key="bm-plaza", name="WoF: Court of the Sunken Toad", file="plaza.webp", entry="piazza", bg="#2b2620",
+         # Estimated by matching the book's map; no numbered plaza image yet.
+         pins={"A": (614, 515), "B": (548, 305), "C": (722, 330), "D": (200, 548), "E": (300, 790),
+               "F": (596, 705), "G": (840, 405), "H": (930, 560), "I": (752, 190), "J": (1185, 300)}),
+    dict(key="bm-central", name="WoF: Dungeon, Central (Well and Fountain)", file="central-dungeon.webp", entry="dungeon", bg="#14110e",
+         pins={"r1": (125, 272), "r12": (396, 406), "r13": (818, 219), "r14": (1249, 197), "r15": (716, 744),
+               "r16": (1110, 557), "r17": (1497, 634)}),
+    dict(key="bm-west", name="WoF: Dungeon, West Wing (Collector and Legion)", file="west-wing.webp", entry="dungeon", bg="#14110e",
+         pins={"r2": (1244, 330), "r3": (1443, 321), "r4": (931, 354), "r5": (560, 240), "r6": (976, 111), "r7": (578, 650),
+               "r8": (802, 730), "r9": (403, 680), "r10": (1134, 691), "r11": (1472, 632)}),
+    dict(key="bm-east", name="WoF: Dungeon, East Wing (Splinterer, Depot, Tomb)", file="east-wing.webp", entry="dungeon", bg="#14110e",
+         pins={"r18": (298, 737), "r19": (699, 608), "r20": (262, 325), "r21": (515, 349), "r22": (970, 172), "r23": (1333, 165),
+               "r24": (1050, 348), "r25": (1527, 352), "r26": (990, 574), "r27": (1489, 555), "r28": (1429, 636), "r29": (1439, 815)}),
+    dict(key="bm-temple", name="WoF: Temple of Tsathoggus", file="temple-of-tsathoggus.webp", entry="dungeon", bg="#14110e",
+         pins={"r30": (1208, 556)}),
+]

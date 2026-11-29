@@ -15173,10 +15173,10 @@
  "scenes": [
   {
    "_id": "pK9DXyFtdzeRDTnw",
-   "name": "WoF: Court of the Sunken Toad",
+   "name": "WoF: Book Map, Court of the Sunken Toad",
    "folder": "0sqEzefavCRNynss",
-   "navigation": true,
-   "sort": 100,
+   "navigation": false,
+   "sort": 900,
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/piazza-dei-rospi.webp"
    },
@@ -15364,10 +15364,10 @@
   },
   {
    "_id": "dEp5razXd3tmTwaS",
-   "name": "WoF: Beneath the Square",
+   "name": "WoF: Book Map, Beneath the Square",
    "folder": "0sqEzefavCRNynss",
-   "navigation": true,
-   "sort": 200,
+   "navigation": false,
+   "sort": 910,
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/beneath-the-square.webp"
    },
@@ -15934,6 +15934,801 @@
    "flags": {
     "wof-hyp3e": {
      "key": "dungeon"
+    }
+   }
+  },
+  {
+   "_id": "XhxZC5L9dOio0gPF",
+   "name": "WoF: Court of the Sunken Toad",
+   "folder": "0sqEzefavCRNynss",
+   "navigation": true,
+   "sort": 100,
+   "background": {
+    "src": "modules/wof-hyp3e/assets/maps/plaza.webp"
+   },
+   "width": 4452,
+   "height": 3180,
+   "padding": 0,
+   "backgroundColor": "#2b2620",
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "exploration": false
+   },
+   "notes": [
+    {
+     "_id": "XjfJATm3XqjV0hrj",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "C2RNMlUfeDf4qoYy",
+     "x": 1842,
+     "y": 1545,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "A",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "Gsu12tsCcyiIEmpU",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "KODOBZwfcr0OvAI8",
+     "x": 1644,
+     "y": 915,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "B",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "DxnPx8okFBNObKMP",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "Dmh2x4ytgFO9DXHt",
+     "x": 2166,
+     "y": 990,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "C",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "aiRf65GF65AYjaZS",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "wBVKSmBgL552pY93",
+     "x": 600,
+     "y": 1644,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "D",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "mVaiFAu5WNua45t6",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "f6Oz5Q1OKTQIpQ8M",
+     "x": 900,
+     "y": 2370,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "E",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "kZvZidaLDXTi8yYc",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "nA53zMAZOZaIM0k8",
+     "x": 1788,
+     "y": 2115,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "F",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "At0XveJvrsqgKl9y",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "1MSYigS8kUzpZ5L2",
+     "x": 2520,
+     "y": 1215,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "G",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "p7Eg0wyfv2cGxyGr",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "dOHG0SNZkId0HrrN",
+     "x": 2790,
+     "y": 1680,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "H",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "XsgGRh3hzhXEpaQY",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "OPqyGdw9WJdUmv6U",
+     "x": 2256,
+     "y": 570,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "I",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "vqlkma5w6xL2xUl9",
+     "entryId": "rmRbRJL06tcKyyK8",
+     "pageId": "Z6k3DIknqzbkO2lP",
+     "x": 3555,
+     "y": 900,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "J",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    }
+   ],
+   "flags": {
+    "wof-hyp3e": {
+     "key": "bm-plaza"
+    }
+   }
+  },
+  {
+   "_id": "xgz6PoUjYY58edRO",
+   "name": "WoF: Dungeon, Central (Well and Fountain)",
+   "folder": "0sqEzefavCRNynss",
+   "navigation": true,
+   "sort": 200,
+   "background": {
+    "src": "modules/wof-hyp3e/assets/maps/central-dungeon.webp"
+   },
+   "width": 5322,
+   "height": 2661,
+   "padding": 0,
+   "backgroundColor": "#14110e",
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "exploration": false
+   },
+   "notes": [
+    {
+     "_id": "CumYsuPGd11AU49a",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "pZxKhN5eUv8b4SCd",
+     "x": 375,
+     "y": 816,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "1",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "8ORKvpIqSjWIzEq2",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "WYu5mIEwYhllHtAc",
+     "x": 1188,
+     "y": 1218,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "12",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "qbjfak1ANQOVXcwH",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "BTjfSrGnzBE4JRnK",
+     "x": 2454,
+     "y": 657,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "13",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "3WbXUzTfX303UirA",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "5hr9sIkKbIwusbSD",
+     "x": 3747,
+     "y": 591,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "14",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "sOWQf4Gf87SQN8o1",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "i1SQZNUzBCv4xfjM",
+     "x": 2148,
+     "y": 2232,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "15",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "Ynwf0bvHXhgBdbqi",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "VSDxL6GKgWY6PUxM",
+     "x": 3330,
+     "y": 1671,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "16",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "JHE955udXbV04qLo",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "PA1PKbYfM6A3Hcl0",
+     "x": 4491,
+     "y": 1902,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "17",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    }
+   ],
+   "flags": {
+    "wof-hyp3e": {
+     "key": "bm-central"
+    }
+   }
+  },
+  {
+   "_id": "NvRPdT1kYjq4YOKL",
+   "name": "WoF: Dungeon, West Wing (Collector and Legion)",
+   "folder": "0sqEzefavCRNynss",
+   "navigation": true,
+   "sort": 300,
+   "background": {
+    "src": "modules/wof-hyp3e/assets/maps/west-wing.webp"
+   },
+   "width": 5256,
+   "height": 2691,
+   "padding": 0,
+   "backgroundColor": "#14110e",
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "exploration": false
+   },
+   "notes": [
+    {
+     "_id": "jN3Rt34l18zy4usU",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "mM5HRq6l1M7LMECA",
+     "x": 3732,
+     "y": 990,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "2",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "tTAoldq0eUW0Xxyu",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "LL0xO1MC4sNQ7V58",
+     "x": 4329,
+     "y": 963,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "3",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "RVzRRgs02GShSwom",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "1ld3o64F5433Gijv",
+     "x": 2793,
+     "y": 1062,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "4",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "GOyvvbNPkJP5KDIH",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "Fl8awliZ4q18cqQN",
+     "x": 1680,
+     "y": 720,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "5",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "Qk6m5MOr41a8nMXg",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "3TJfdi9IFv3wRgjR",
+     "x": 2928,
+     "y": 333,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "6",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "pKG91MERr5DL48mU",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "jjK1Ku0xwqCZXCiu",
+     "x": 1734,
+     "y": 1950,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "7",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "PwjOTui3QEwwh5it",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "KFXqWIu8F2CFo63O",
+     "x": 2406,
+     "y": 2190,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "8",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "ePoTRKB56MNGX1x2",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "kGdDwFHBSg5dkMWY",
+     "x": 1209,
+     "y": 2040,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "9",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "eWBrp1yy5JDbnF8b",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "ybsd3kXgpp8oGzwW",
+     "x": 3402,
+     "y": 2073,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "10",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "OsyThquRQy7BslVZ",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "GmtF2hf4GTb01tMF",
+     "x": 4416,
+     "y": 1896,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "11",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    }
+   ],
+   "flags": {
+    "wof-hyp3e": {
+     "key": "bm-west"
+    }
+   }
+  },
+  {
+   "_id": "QjYpSFN8zTLLx1Gp",
+   "name": "WoF: Dungeon, East Wing (Splinterer, Depot, Tomb)",
+   "folder": "0sqEzefavCRNynss",
+   "navigation": true,
+   "sort": 400,
+   "background": {
+    "src": "modules/wof-hyp3e/assets/maps/east-wing.webp"
+   },
+   "width": 5322,
+   "height": 2661,
+   "padding": 0,
+   "backgroundColor": "#14110e",
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "exploration": false
+   },
+   "notes": [
+    {
+     "_id": "eqhA2wnubU6fDTfz",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "6IT4pBnrwKjtAdy5",
+     "x": 894,
+     "y": 2211,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "18",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "WrDDLE5jHGmfEbli",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "XD6dqHAlaketghng",
+     "x": 2097,
+     "y": 1824,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "19",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "9q9HYGPk8i5q2fse",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "X5nIY4CjEf8LycNB",
+     "x": 786,
+     "y": 975,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "20",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "OQVECWXVcsxFuoTS",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "hnpzCnqYvKN06gpB",
+     "x": 1545,
+     "y": 1047,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "21",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "CwSlV6XTospqzukR",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "gZTuyXX3zdKDOFvR",
+     "x": 2910,
+     "y": 516,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "22",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "CvhJUFmmcXPr0kdb",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "ivSL8XPGQKHD8czo",
+     "x": 3999,
+     "y": 495,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "23",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "kaK2IfsXmObhBF9b",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "MqVbVsNdbbCCqyS0",
+     "x": 3150,
+     "y": 1044,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "24",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "lZvRDbOr6OqnKxVd",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "QAiKeSphuwVXEiXk",
+     "x": 4581,
+     "y": 1056,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "25",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "QgsL7oxXFK3HnLZo",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "iAUnhZ0luXfCd59R",
+     "x": 2970,
+     "y": 1722,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "26",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "G5jMeaWWLbsASTzM",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "utyjeqitLn3vQTlY",
+     "x": 4467,
+     "y": 1665,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "27",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "hoMntwm1CjOQEluS",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "JT3MyYaTUN36vfql",
+     "x": 4287,
+     "y": 1908,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "28",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    },
+    {
+     "_id": "GFQ8e5ZUqph8bV5U",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "YuYv3nSDNbLlzZ60",
+     "x": 4317,
+     "y": 2445,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "29",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    }
+   ],
+   "flags": {
+    "wof-hyp3e": {
+     "key": "bm-east"
+    }
+   }
+  },
+  {
+   "_id": "ecX1LGovXGZ3HsYC",
+   "name": "WoF: Temple of Tsathoggus",
+   "folder": "0sqEzefavCRNynss",
+   "navigation": true,
+   "sort": 500,
+   "background": {
+    "src": "modules/wof-hyp3e/assets/maps/temple-of-tsathoggus.webp"
+   },
+   "width": 5016,
+   "height": 2823,
+   "padding": 0,
+   "backgroundColor": "#14110e",
+   "grid": {
+    "type": 1,
+    "size": 100,
+    "distance": 5,
+    "units": "ft"
+   },
+   "tokenVision": false,
+   "fog": {
+    "exploration": false
+   },
+   "notes": [
+    {
+     "_id": "5mukCfluwBOBcqXz",
+     "entryId": "QF6cBbZxHYJVA6Zh",
+     "pageId": "X1k5EgBjRxTAad68",
+     "x": 3624,
+     "y": 1668,
+     "texture": {
+      "src": "icons/svg/book.svg",
+      "tint": "#e8d27a"
+     },
+     "iconSize": 64,
+     "text": "30",
+     "fontSize": 32,
+     "textAnchor": 1,
+     "global": false
+    }
+   ],
+   "flags": {
+    "wof-hyp3e": {
+     "key": "bm-temple"
     }
    }
   }
