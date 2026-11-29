@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.1
+- Fix: updating the module now updates the world. When the module version is newer than the content a world imported, the GM is offered an update that replaces the Well of Frogs actors, items, journals and roll tables and refreshes scene names, maps and pins (tokens, walls and lights are kept).
+- New settings button: Update Content, to rerun the update at any time.
+
 ## 0.3.0
 - Relocated to Glourm (Fomalhaut) per the campaign conversion document. The square is now the Court of the Sunken Toad; the module keeps the title The Well of Frogs.
 - Factions: Tyraxus Targ (was Lorenzo Calvino), Scriveners' Circle (Literators' Guild), Shearing Company (Barbers' Guild), Wickwrights' Guild (Chandlers' Guild).

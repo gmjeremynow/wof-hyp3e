@@ -1,8 +1,10 @@
 /**
- * The Well of Frogs (Hyperborea 3e) - content importer.
+ * The Well of Frogs (Hyperborea 3e) - content importer and updater.
  * Ships all documents as JSON and creates them in the world with fixed IDs,
- * so journal links, table links and map pins resolve. Re-running only adds
- * documents that are missing, so it is safe to use after deleting something.
+ * so journal links, table links and map pins resolve.
+ *  - First run: imports everything.
+ *  - Import / Restore: adds anything missing, leaves the rest alone.
+ *  - Module updated: offers to replace the world's copies with the new version.
  */
 const MODULE_ID = "wof-hyp3e";
 
@@ -13,14 +15,30 @@ class WofImportMenu extends foundry.applications.api.ApplicationV2 {
   }
 }
 
+class WofUpdateMenu extends foundry.applications.api.ApplicationV2 {
+  async render() {
+    await updateContent({ ask: true });
+    return this;
+  }
+}
+
 Hooks.once("init", () => {
   game.settings.register(MODULE_ID, "imported", { scope: "world", config: false, type: Boolean, default: false });
+  game.settings.register(MODULE_ID, "importedVersion", { scope: "world", config: false, type: String, default: "" });
   game.settings.registerMenu(MODULE_ID, "importMenu", {
-    name: "Import adventure content",
+    name: "Import missing content",
     label: "Import / Restore",
-    hint: "Creates any missing Well of Frogs folders, actors, items, journals, roll tables and scenes in this world. Existing documents are left alone.",
+    hint: "Creates any missing Well of Frogs folders, actors, items, journals, roll tables and scenes. Existing documents are left alone.",
     icon: "fas fa-file-import",
     type: WofImportMenu,
+    restricted: true
+  });
+  game.settings.registerMenu(MODULE_ID, "updateMenu", {
+    name: "Update content to this module version",
+    label: "Update Content",
+    hint: "Replaces the world's Well of Frogs actors, items, journals and roll tables with this version, and refreshes scene names, maps and pins. Edits you made to those documents are lost. Tokens, walls and lights on the scenes are kept.",
+    icon: "fas fa-arrows-rotate",
+    type: WofUpdateMenu,
     restricted: true
   });
   game.settings.register(MODULE_ID, "syncTokenName", {
@@ -36,8 +54,50 @@ Hooks.once("ready", async () => {
     ui.notifications.warn("The Well of Frogs (Hyperborea 3e) needs the Hyperborea 3rd Edition (hyp3e) system.");
     return;
   }
-  if (!game.settings.get(MODULE_ID, "imported")) await importContent({ ask: true });
+  const version = game.modules.get(MODULE_ID).version;
+  const imported = game.settings.get(MODULE_ID, "imported");
+  const importedVersion = game.settings.get(MODULE_ID, "importedVersion");
+  if (!imported && !importedVersion) return importContent({ ask: true });
+  if (importedVersion !== version) return updateContent({ ask: true, from: importedVersion || "an earlier version" });
 });
+
+async function loadData() {
+  return (await fetch(`modules/${MODULE_ID}/data/content.json`, { cache: "no-store" })).json();
+}
+
+const missing = (collection, docs) => docs.filter(d => !collection.has(d._id));
+
+async function ensureFolders(data, { rename = false } = {}) {
+  const todo = missing(game.folders, data.folders);
+  const roots = todo.filter(f => !f.folder);
+  const children = todo.filter(f => f.folder);
+  if (roots.length) await Folder.createDocuments(roots, { keepId: true });
+  if (children.length) await Folder.createDocuments(children, { keepId: true });
+  if (rename) {
+    const updates = data.folders
+      .filter(f => game.folders.has(f._id) && game.folders.get(f._id).name !== f.name)
+      .map(f => ({ _id: f._id, name: f.name }));
+    if (updates.length) await Folder.updateDocuments(updates);
+  }
+}
+
+async function makeThumbnails(sceneIds) {
+  for (const id of sceneIds) {
+    const scene = game.scenes.get(id);
+    try {
+      const t = await scene.createThumbnail();
+      if (t?.thumb) await scene.update({ thumb: t.thumb });
+    } catch (err) {
+      console.warn(`${MODULE_ID} | Could not create thumbnail for ${scene?.name}`, err);
+    }
+  }
+}
+
+async function markDone(data) {
+  await game.settings.set(MODULE_ID, "imported", true);
+  await game.settings.set(MODULE_ID, "importedVersion", game.modules.get(MODULE_ID).version);
+  game.journal.get(data.introJournal)?.sheet.render(true);
+}
 
 async function importContent({ ask = false } = {}) {
   if (!game.user.isGM) return;
@@ -48,43 +108,69 @@ async function importContent({ ask = false } = {}) {
     });
     if (!ok) return;
   }
-  const data = await (await fetch(`modules/${MODULE_ID}/data/content.json`)).json();
-  const opts = { keepId: true };
-  const missing = (collection, docs) => docs.filter(d => !collection.has(d._id));
-
-  // Folders parent-first, one level at a time
-  const folders = missing(game.folders, data.folders);
-  const roots = folders.filter(f => !f.folder);
-  const children = folders.filter(f => f.folder);
-  if (roots.length) await Folder.createDocuments(roots, opts);
-  if (children.length) await Folder.createDocuments(children, opts);
-
+  const data = await loadData();
+  await ensureFolders(data);
   const counts = {};
   const create = async (cls, collection, docs, label) => {
     const todo = missing(collection, docs);
-    if (todo.length) await cls.createDocuments(todo, opts);
+    if (todo.length) await cls.createDocuments(todo, { keepId: true });
     counts[label] = todo.length;
   };
   await create(Item, game.items, data.items, "items");
   await create(Actor, game.actors, data.actors, "actors");
   await create(JournalEntry, game.journal, data.journals, "journals");
   await create(RollTable, game.tables, data.tables, "tables");
-  const newScenes = missing(game.scenes, data.scenes);
+  const newScenes = missing(game.scenes, data.scenes).map(s => s._id);
   await create(Scene, game.scenes, data.scenes, "scenes");
-
-  for (const s of newScenes) {
-    const scene = game.scenes.get(s._id);
-    try {
-      const t = await scene.createThumbnail();
-      if (t?.thumb) await scene.update({ thumb: t.thumb });
-    } catch (err) {
-      console.warn(`${MODULE_ID} | Could not create thumbnail for ${scene?.name}`, err);
-    }
-  }
-
-  await game.settings.set(MODULE_ID, "imported", true);
+  await makeThumbnails(newScenes);
   ui.notifications.info(`The Well of Frogs: imported ${counts.actors} actors, ${counts.items} items, ${counts.journals} journals, ${counts.tables} tables, ${counts.scenes} scenes.`);
-  game.journal.get(data.introJournal)?.sheet.render(true);
+  await markDone(data);
+}
+
+async function updateContent({ ask = false, from = null } = {}) {
+  if (!game.user.isGM) return;
+  const version = game.modules.get(MODULE_ID).version;
+  if (ask) {
+    const ok = await foundry.applications.api.DialogV2.confirm({
+      window: { title: "The Well of Frogs: update content" },
+      content: `<p>The module is now version ${version}${from ? ` (this world has content from ${from})` : ""}.</p>`
+        + "<p>Update the world's copy? This replaces the Well of Frogs actors, items, journals and roll tables, and refreshes the scenes' names, maps and pins.</p>"
+        + "<p><strong>Edits you made to those documents will be lost.</strong> Tokens, walls and lights on the scenes are kept.</p>"
+    });
+    if (!ok) return;
+  }
+  const data = await loadData();
+  await ensureFolders(data, { rename: true });
+
+  // Replace world documents with the module's versions (same IDs, so links and tokens still resolve).
+  const replace = async (cls, collection, docs) => {
+    const existing = docs.filter(d => collection.has(d._id)).map(d => d._id);
+    if (existing.length) await cls.deleteDocuments(existing);
+    await cls.createDocuments(docs, { keepId: true });
+  };
+  await replace(Item, game.items, data.items);
+  await replace(Actor, game.actors, data.actors);
+  await replace(JournalEntry, game.journal, data.journals);
+  await replace(RollTable, game.tables, data.tables);
+
+  // Scenes: keep whatever the GM placed; refresh name, map and journal pins only.
+  const newScenes = [];
+  for (const s of data.scenes) {
+    const scene = game.scenes.get(s._id);
+    if (!scene) {
+      await Scene.createDocuments([s], { keepId: true });
+      newScenes.push(s._id);
+      continue;
+    }
+    await scene.update({ name: s.name, folder: s.folder, background: s.background, width: s.width, height: s.height });
+    const oldNotes = scene.notes.filter(n => s.notes.some(m => m._id === n.id)).map(n => n.id);
+    if (oldNotes.length) await scene.deleteEmbeddedDocuments("Note", oldNotes);
+    await scene.createEmbeddedDocuments("Note", s.notes, { keepId: true });
+    newScenes.push(s._id);
+  }
+  await makeThumbnails(newScenes);
+  ui.notifications.info(`The Well of Frogs: content updated to version ${version}.`);
+  await markDone(data);
 }
 
 // Keep token names in step with actor names.

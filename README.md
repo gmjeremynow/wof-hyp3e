@@ -15,6 +15,8 @@ Because the repo is private, Foundry can't install it from the manifest URL with
 
 Enable the module in a hyp3e world. As GM, accept the import prompt. To restore deleted content later, use **Configure Settings → The Well of Frogs → Import / Restore**.
 
+**Updating:** after installing a newer version, the GM is asked whether to update the world's content. Accepting replaces the module's actors, items, journals and roll tables (your edits to them are lost) and refreshes the scenes' names, maps and pins while keeping tokens, walls and lights. You can also run **Update Content** from the module settings.
+
 ## Contents
 - **86 actors** in folders: Street Encounters, Court of the Sunken Toad, Dungeon Wanderers, Beneath the Square and The Collector's Visitors.
 - **4 journals**, 70 pages: introduction and conversion notes, street encounters, the Court of the Sunken Toad (A to J), dungeon rooms 1 to 30.
