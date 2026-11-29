@@ -1,4 +1,4 @@
-# Actor data for The Well of Frogs, converted to Hyperborea 3e (hyp3e system).
+# Actor data for The Well of Frogs (Fomalhaut), rules converted to Hyperborea 3e (hyp3e system).
 # Each entry: key, name, folder, page, cls ("Fighter 3") or hd ("2+2" / "1d6" for 0-level),
 # ac, hp (fixed hp for named NPCs, None for groups that roll on placement),
 # attacks [(name, damage, melee|missile, rof, atkMod)], specials [(name, text)],
@@ -47,7 +47,7 @@ npc("bg-crossbow", "Blackguard Crossbowman", ST, 7, cls="Fighter 1", ac=5,
     attacks=[("Crossbow", "1d6+1", "missile", "1/2", 0), DAGGER], ml=8, sv=14, al=L, gear="Chain armour, black uniform.")
 npc("bg-captain", "Blackguard Captain", ST, 7, cls="Fighter 3", ac=4, hp=14, attacks=[SWORD], ml=8, sv=12, al=L, gear="Chain armour, shield.")
 npc("birte", "Birte", ST, 7, cls="Warlock 1", hp=6, attacks=[DAGGER], ml=7, sv=14,
-    bio="Pale, otherworldly Hyperborean woman (an elf in the original) who has escaped slavers taking her to a lecherous noble. She wants to reach the harbour and sail home to the north. Class changed to warlock to fit the original's fighter/magician mix.", unique=True)
+    bio="Elf woman who has escaped slavers taking her to a lecherous noble. She wants to reach the port and somehow get home to the Twelve Kingdoms in the far north. Hyperborea has no elf class, so she uses the warlock class (a fighter/magician mix like the original elf).", unique=True)
 npc("slaver", "Slaver", ST, 8, cls="Fighter 1", ac=6, attacks=[("Flail", "1d6+1", "melee", "1/1", 0), ("Sling", "1d4", "missile", "1/1", 0)],
     ml=8, sv=14, gear="Leather armour, shield. Pre-rolled hp: 8, 6.")
 npc("flora", "Flora the Flower Girl", ST, 8, hd="1d6", attacks=[DAGGER], ml=6, sv=18, al=L,
@@ -65,8 +65,8 @@ npc("street-thief", "Cutpurse / Street Thief", ST, 9, cls="Thief 1", ac=7, attac
     ml=7, sv=15, gear="Leather armour or vest.", bio="Used for the minstrel's cutpurse and the fake wedding party (2d6+2 thieves).")
 npc("muglav", "Muglav", ST, 8, cls="Cleric 4", ac=2, hp=22, attacks=[("Flail +1", "1d6+2", "melee", "1/1", 1)], ml=9, sv=13, svFlag=True, al=C,
     specials=[("Spells", "Memorised: L1 detect magic, darkness; L2 hold person."),
-              ("Hidden agenda", "Cleric of Tsathoggua from the north, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.")],
-    gear="Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggua, lamp, oil, rope, potion of healing, scroll (locate object).",
+              ("Hidden agenda", "Cleric of Tsathoggus from the northern town of Silvash, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.")],
+    gear="Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggus, lamp, oil, rope, potion of healing, scroll (locate object).",
     money={"gp": 666}, bio="Burly, pale man with large, dark, watery eyes. Found examining the well or on his way to it.", unique=True)
 npc("nobleman", "Nobleman in a Sedan Chair", ST, 9, cls="Fighter 3", ac=4, hp=15, attacks=[SWORD], ml=8, sv=12, al=L,
     gear="Chain armour, shield.", bio="Curtained sedan chair escorted by 2d6 halberdiers (use Blackguard Halberdier). 1 in 3 his wife is with him.", unique=True)
@@ -77,7 +77,7 @@ npc("novice-assassin", "Novice Assassin", ST, 9, cls="Assassin 1", ac=7, hp=5, a
 npc("orastes", "Orastes", ST, 9, cls="Fighter 3", ac=1, hp=21,
     attacks=[("Flail +1", "1d6+3", "melee", "1/1", 1), ("Crossbow", "1d6+1", "missile", "1/2", 0)], ml=8, sv=12, al=C,
     attrs={"str": 18}, gear="Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.",
-    money={"gp": 460}, bio="Squinting, bull-necked Kimmerian sellsword (a half-orc in the original) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.", unique=True)
+    money={"gp": 460}, bio="Squinting, bull-necked half-orc adventurer (fighter class) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.", unique=True)
 npc("palm-reader", "Palm Reader", ST, 9, hd="1d6", hp=3, attacks=[DAGGER], ml=6, sv=18, bio="Gaudy old crone; vague readings for 1 gp.", unique=True)
 npc("sailor", "Sailor", ST, 9, cls="Fighter 1", ac=7, attacks=[("Scimitar", "1d6", "melee", "1/1", 0)], ml=8, sv=14, gear="Leather armour.",
     bio="2d6 sailors plotting to break into Nero Black's house.")
@@ -117,7 +117,7 @@ npc("danarosa-guard", "Danarosa Bodyguard", PZ, 14, cls="Fighter 1", ac=4, attac
 npc("barking-dog", "Barking Dog", PZ, 15, cls="Fighter 3", ac=7, hp=16,
     attacks=[("War hammer", "1d4+1", "melee", "1/1", 0), ("Crossbow", "1d6+1", "missile", "1/2", 0)], ml=8, sv=12,
     gear="Leather armour, heavy iron key to the kennel trapdoor (always on him).",
-    bio="Squat, bearded former pit fighter (a dwarf in the original) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.", unique=True)
+    bio="Dwarven former gladiator (fighter class) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.", unique=True)
 npc("fighting-dog", "Fighting Dog", PZ, 15, hd="2+2", ac=6, attacks=[("Bite", "2d4", "melee", "1/1", 0)], ml=11, sv=16, phenotype="animal", dispo=-1)
 npc("nero-black", "Nero Black", PZ, 15, cls="Fighter 3", ac=2, hp=15, attacks=[("Sword +1", "1d6+1", "melee", "1/1", 1)], ml=8, sv=12,
     specials=[("Ring of regeneration", "Worn on a toe under his boot: regains 1 hp per round and will rise again from death.")],
@@ -187,13 +187,13 @@ npc("baldassare", "Baldassare, Bearer of Three Powers", VIS, 21, cls="Magician 4
     bio="Wants to trade the ring of telekinesis for scrolls of 3rd-level spells.", unique=True)
 npc("brigid", "Brigid Boru", VIS, 21, cls="Thief 4", ac=6, hp=9, attacks=[SWORD, DAGGER], specials=[POISON_BLADE, BACKSTAB], ml=6, sv=12, attrs={"dex": 17},
     gear="Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.",
-    bio="Fire-haired Kelt with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.", unique=True)
+    bio="Fire-haired woman from the Twelve Kingdoms with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.", unique=True)
 npc("jacopo", "Jovial Jacopo", VIS, 22, cls="Fighter 1", ac=6, hp=6, attacks=[("Flail", "1d6+1", "melee", "1/1", 0)], ml=7, sv=14,
     gear="Elegant clothes, golden bracers (300 gp), scroll of protection from magic.",
-    bio="Cheerful pot-bellied slaver. Brings a chained Viking prince and a caged sprite to sell.", unique=True)
+    bio="Cheerful pot-bellied slaver. Brings a chained Northman prince and a caged sprite to sell.", unique=True)
 npc("jacopo-guard", "Jacopo's Bodyguard", VIS, 22, cls="Fighter 3", ac=4, attacks=[("Spear", "1d6", "melee", "1/1", 0), SWORD], ml=8, sv=12,
     gear="Chain armour, shield. Pre-rolled hp: 12, 16.")
-npc("tharkand", "Tharkand, Viking Prince", VIS, 22, cls="Fighter 3", hp=13, attacks=[UNARMED], ml=8, sv=12, al=L, unique=True,
+npc("tharkand", "Tharkand, Northman Prince", VIS, 22, cls="Fighter 3", hp=13, attacks=[UNARMED], ml=8, sv=12, al=L, unique=True,
     bio="Captive northern prince in chains, offered for sale by Jacopo.")
 npc("fairy", "Caged Sprite", VIS, 22, hd="1", hp=3, ac=3, attacks=[UNARMED], ml=5, sv=17, size="S", phenotype="monster", unique=True,
     specials=[("Invisibility", "Can turn invisible at will (once free of the cage).")])
@@ -240,7 +240,7 @@ npc("mummy", "Mummy of the Frog-Warlord", RM, 28, hd="6+4", hp=30, ac=3, phenoty
               ("Mummy rot", "Prevents magical healing; natural recovery at one-tenth speed."),
               ("Resilience", "+1 to hit (built in). Vulnerable to fire and magic. Immune to sleep, charm and hold.")],
     ml=12, sv=11, unique=True, gear="Grasps the Fasces of Frogs.")
-npc("bullfrog", "Giant Bullfrog of Tsathoggua", RM, 30, hd="6+2", hp=33, ac=5, phenotype="animal", size="L", al=C, dispo=-1,
+npc("bullfrog", "Giant Bullfrog of Tsathoggus", RM, 30, hd="6+2", hp=33, ac=5, phenotype="animal", size="L", al=C, dispo=-1,
     attacks=[("Ram", "1d6", "melee", "1/1", 0), ("Bite", "2d4", "melee", "1/1", 0)],
     specials=[("Surprise", "Surprises on 1-3 in 6."), ("Swallow", "A natural 16-20 swallows a victim, who takes 2d6 hp per round inside.")],
     ml=8, sv=9, unique=True, bio="Dreams in the depths of the temple lake; each second round of battle there is a 1 in 6 chance it wakes.")

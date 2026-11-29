@@ -1,6 +1,6 @@
 # The Well of Frogs (Hyperborea 3e)
 
-A Foundry VTT module that converts *The Well of Frogs* (E.M.D.T. #83, by István Boldog-Bernád) for the Hyperborea 3rd Edition (`hyp3e`) system. The setting is reskinned to Khromarium.
+A Foundry VTT module that converts *The Well of Frogs* (E.M.D.T. #83, by István Boldog-Bernád) to the Hyperborea 3rd Edition (`hyp3e`) rules. The adventure keeps its Fomalhaut setting: Cassidum, Kassadia and Tsathoggus.
 
 **Personal use only. Keep this repo private.** See [NOTICE.md](NOTICE.md). The journals are condensed referee notes with page references, not the adventure's text, so you still need your copy of the book.
 

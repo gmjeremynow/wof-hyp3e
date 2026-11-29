@@ -5,18 +5,18 @@ ITEMS = [
          desc="<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul>"
               "<li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li>"
               "<li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li>"
-              "<li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggua, has come to Khromarium for it.</p>"),
+              "<li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Cassidum for it.</p>"),
     dict(key="ring-of-frogs", name="Ring of Frogs", type="item", page=29,
-         desc="<p>Lets the wearer turn into a giant frog for up to 1d6+1 hours each day. They keep their own hit points and mind.</p><p>Found on the altar in the Temple of Tsathoggua (30).</p>"),
+         desc="<p>Lets the wearer turn into a giant frog for up to 1d6+1 hours each day. They keep their own hit points and mind.</p><p>Found on the altar in the Temple of Tsathoggus (30).</p>"),
     dict(key="aristo-ring", name="The Aristocrat's Ring", type="item", page=7, realName="Cursed Ring of Delusion",
          desc="<p>A greasy-looking gold ring.</p>",
          real="<p>Cursed. Whoever puts it on makes a sorcery saving throw or becomes a deluded 'aristocrat' like its last owner, convinced of fabulous wealth.</p>"),
     dict(key="golden-rose", name="Golden Rose", type="item", page=8, cost="1 gp",
          desc="<p>A beautiful gold-coloured rose sold by Flora for 1 gp.</p><p>While the keeper holds it, they get +2 on all saving throws, until the rose wilts after 1d3 days.</p>"),
     dict(key="tear-salt", name="Tear Salt", type="item", page=10, cost="100 gp",
-         desc="<p>A rare imported salve-salt.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p>"),
+         desc="<p>A rare salve-salt from Mur.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p>"),
     dict(key="lotus-coal", name="Lotus Coal (dose)", type="item", page=16, cost="10 gp (first dose)",
-         desc="<p>Charcoal from the black lotus tree, imported from the far south. Smoked for strange dreams and visions.</p>"
+         desc="<p>Charcoal from the black lotus tree, shipped to Cassidum from the Uttermost South. Smoked for strange dreams and visions.</p>"
               "<p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p>"
               "<p>The Literators' Guild holds the import monopoly.</p>"),
     dict(key="phantom-fungus", name="Phantom Fungus", type="item", page=17,
@@ -87,7 +87,7 @@ table("well-features", "WoF: Well Shaft Features", "1d20", [
     (16, 16, "Mystic glyphs: <em>light</em> on the reader."),
     (17, 17, "Mystic glyphs: <em>levitate</em> on the reader."),
     (18, 18, "Mystic glyphs: <em>explosive runes</em>, 4d6 hp to the reader with no saving throw."),
-    (19, 19, "Symbol: a frog (sign of Tsathoggua)."),
+    (19, 19, "Symbol: a frog (sign of Tsathoggus)."),
     (20, 20, "Symbol: a fasces."),
 ], "Roll 1d4+1 times on each visit; the features change every time.")
 

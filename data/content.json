@@ -101,7 +101,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul><li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li><li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li><li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggua, has come to Khromarium for it.</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
+    "description": "<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul><li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li><li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li><li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Cassidum for it.</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
    },
    "flags": {
     "wof-hyp3e": {
@@ -116,7 +116,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>Lets the wearer turn into a giant frog for up to 1d6+1 hours each day. They keep their own hit points and mind.</p><p>Found on the altar in the Temple of Tsathoggua (30).</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
+    "description": "<p>Lets the wearer turn into a giant frog for up to 1d6+1 hours each day. They keep their own hit points and mind.</p><p>Found on the altar in the Temple of Tsathoggus (30).</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
    },
    "flags": {
     "wof-hyp3e": {
@@ -167,7 +167,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>A rare imported salve-salt.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p><p><em>Source: The Well of Frogs, p. 10.</em></p>",
+    "description": "<p>A rare salve-salt from Mur.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p><p><em>Source: The Well of Frogs, p. 10.</em></p>",
     "cost": "100 gp"
    },
    "flags": {
@@ -183,7 +183,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>Charcoal from the black lotus tree, imported from the far south. Smoked for strange dreams and visions.</p><p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p><p>The Literators' Guild holds the import monopoly.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
+    "description": "<p>Charcoal from the black lotus tree, shipped to Cassidum from the Uttermost South. Smoked for strange dreams and visions.</p><p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p><p>The Literators' Guild holds the import monopoly.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
     "cost": "10 gp (first dose)"
    },
    "flags": {
@@ -1424,7 +1424,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Pale, otherworldly Hyperborean woman (an elf in the original) who has escaped slavers taking her to a lecherous noble. She wants to reach the harbour and sail home to the north. Class changed to warlock to fit the original&#x27;s fighter/magician mix.</p><p><strong>Warlock 1</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
+    "biography": "<p>Elf woman who has escaped slavers taking her to a lecherous noble. She wants to reach the port and somehow get home to the Twelve Kingdoms in the far north. Hyperborea has no elf class, so she uses the warlock class (a fighter/magician mix like the original elf).</p><p><strong>Warlock 1</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -2427,8 +2427,8 @@
     },
     "morale": 9,
     "alignment": "Chaotic",
-    "biography": "<p>Burly, pale man with large, dark, watery eyes. Found examining the well or on his way to it.</p><p><strong>Cleric 4</strong>, AC 2, ML 9, SV 13, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggua, lamp, oil, rope, potion of healing, scroll (locate object).</p><p><em>Conversion note: the adventure gives no saving throw for this NPC; the value here was chosen to match comparable NPCs. Adjust as needed.</em></p><p><em>Source: The Well of Frogs, p. 8.</em></p>",
-    "treasure": "Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggua, lamp, oil, rope, potion of healing, scroll (locate object).",
+    "biography": "<p>Burly, pale man with large, dark, watery eyes. Found examining the well or on his way to it.</p><p><strong>Cleric 4</strong>, AC 2, ML 9, SV 13, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggus, lamp, oil, rope, potion of healing, scroll (locate object).</p><p><em>Conversion note: the adventure gives no saving throw for this NPC; the value here was chosen to match comparable NPCs. Adjust as needed.</em></p><p><em>Source: The Well of Frogs, p. 8.</em></p>",
+    "treasure": "Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggus, lamp, oil, rope, potion of healing, scroll (locate object).",
     "size": "M",
     "phenotype": "humanoid",
     "npcType": "npc",
@@ -2496,7 +2496,7 @@
      "type": "feature",
      "img": "icons/svg/book.svg",
      "system": {
-      "description": "<p>Cleric of Tsathoggua from the north, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.</p>"
+      "description": "<p>Cleric of Tsathoggus from the northern town of Silvash, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.</p>"
      }
     }
    ],
@@ -3004,7 +3004,7 @@
     },
     "morale": 8,
     "alignment": "Chaotic",
-    "biography": "<p>Squinting, bull-necked Kimmerian sellsword (a half-orc in the original) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.</p><p><strong>Fighter 3</strong>, AC 1, ML 8, SV 12, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
+    "biography": "<p>Squinting, bull-necked half-orc adventurer (fighter class) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.</p><p><strong>Fighter 3</strong>, AC 1, ML 8, SV 12, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
     "treasure": "Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.",
     "size": "M",
     "phenotype": "humanoid",
@@ -5294,7 +5294,7 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>Squat, bearded former pit fighter (a dwarf in the original) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.</p><p><strong>Fighter 3</strong>, AC 7, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, heavy iron key to the kennel trapdoor (always on him).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>Dwarven former gladiator (fighter class) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.</p><p><strong>Fighter 3</strong>, AC 7, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, heavy iron key to the kennel trapdoor (always on him).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Leather armour, heavy iron key to the kennel trapdoor (always on him).",
     "size": "M",
     "phenotype": "humanoid",
@@ -9734,7 +9734,7 @@
     },
     "morale": 6,
     "alignment": "Neutral",
-    "biography": "<p>Fire-haired Kelt with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.</p><p><strong>Thief 4</strong>, AC 6, ML 6, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.</p><p><em>Source: The Well of Frogs, p. 21.</em></p>",
+    "biography": "<p>Fire-haired woman from the Twelve Kingdoms with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.</p><p><strong>Thief 4</strong>, AC 6, ML 6, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.</p><p><em>Source: The Well of Frogs, p. 21.</em></p>",
     "treasure": "Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.",
     "size": "M",
     "phenotype": "humanoid",
@@ -9903,7 +9903,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Cheerful pot-bellied slaver. Brings a chained Viking prince and a caged sprite to sell.</p><p><strong>Fighter 1</strong>, AC 6, ML 7, SV 14, Neutral.</p><p><strong>Gear and treasure:</strong> Elegant clothes, golden bracers (300 gp), scroll of protection from magic.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
+    "biography": "<p>Cheerful pot-bellied slaver. Brings a chained Northman prince and a caged sprite to sell.</p><p><strong>Fighter 1</strong>, AC 6, ML 7, SV 14, Neutral.</p><p><strong>Gear and treasure:</strong> Elegant clothes, golden bracers (300 gp), scroll of protection from magic.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
     "treasure": "Elegant clothes, golden bracers (300 gp), scroll of protection from magic.",
     "size": "M",
     "phenotype": "humanoid",
@@ -10130,7 +10130,7 @@
   },
   {
    "_id": "27C7dmkzfxBEPHJF",
-   "name": "Tharkand, Viking Prince",
+   "name": "Tharkand, Northman Prince",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "hgFK5p2JRkrNL5m5",
@@ -10243,7 +10243,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Tharkand, Viking Prince",
+    "name": "Tharkand, Northman Prince",
     "actorLink": true,
     "disposition": 0,
     "displayName": 20,
@@ -12598,7 +12598,7 @@
   },
   {
    "_id": "LhhiyGtCYIxW6Iye",
-   "name": "Giant Bullfrog of Tsathoggua",
+   "name": "Giant Bullfrog of Tsathoggus",
    "type": "npc",
    "img": "icons/svg/terror.svg",
    "folder": "Bc568hx9sJN3bDk0",
@@ -12747,7 +12747,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Giant Bullfrog of Tsathoggua",
+    "name": "Giant Bullfrog of Tsathoggus",
     "actorLink": true,
     "disposition": -1,
     "displayName": 20,
@@ -12769,7 +12769,7 @@
  "journals": [
   {
    "_id": "HWTQkXhwtmVEH0gm",
-   "name": "The Well of Frogs (Hyperborea)",
+   "name": "The Well of Frogs (Fomalhaut, Hyperborea 3e)",
    "folder": "0K4n1BIm9qRn95BA",
    "pages": [
     {
@@ -12783,7 +12783,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>The Well of Frogs, converted for Hyperborea 3e</h2><p>A city-square and dungeon adventure for 1st to 2nd level characters by István Boldog-Bernád (E.M.D.T. #83). These journals are condensed referee notes keyed to the printed adventure. Keep your PDF open for the full descriptions, art and handouts.</p><ul><li><strong>Scenes:</strong> Piazza dei Rospi (street level, A to J) and Beneath the Square (rooms 1 to 30). Map pins open the matching journal page.</li><li><strong>Actors:</strong> every NPC and monster, converted to hyp3e. Group monsters roll hit points when you drop a token; named NPCs use the adventure's hit points.</li><li><strong>Roll tables:</strong> street encounters (day and night), rumours, well-shaft features, dungeon wanderers and the Collector's visitors.</li><li><strong>Items:</strong> the new magic items and oddities.</li><li>This conversion is for your own table. The adventure is designated Product Identity, all rights reserved, so don't share the module publicly.</li></ul><p>Start with @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.QctEgRmbmllEKeh9]{Background and Hooks}, then @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.4BeTtnQf1CvjrVbY]{Conversion Notes} for how the rules and setting were changed.</p>"
+      "content": "<h2>The Well of Frogs: Fomalhaut setting, Hyperborea 3e rules</h2><p>A city-square and dungeon adventure for 1st to 2nd level characters by István Boldog-Bernád (E.M.D.T. #83). These journals are condensed referee notes keyed to the printed adventure. Keep your PDF open for the full descriptions, art and handouts.</p><ul><li><strong>Scenes:</strong> Piazza dei Rospi (street level, A to J) and Beneath the Square (rooms 1 to 30). Map pins open the matching journal page.</li><li><strong>Actors:</strong> every NPC and monster, converted to hyp3e. Group monsters roll hit points when you drop a token; named NPCs use the adventure's hit points.</li><li><strong>Roll tables:</strong> street encounters (day and night), rumours, well-shaft features, dungeon wanderers and the Collector's visitors.</li><li><strong>Items:</strong> the new magic items and oddities.</li><li>This conversion is for your own table. The adventure is designated Product Identity, all rights reserved, so don't share the module publicly.</li></ul><p>Start with @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.QctEgRmbmllEKeh9]{Background and Hooks}, then @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.4BeTtnQf1CvjrVbY]{Conversion Notes} for how the rules and setting were changed.</p>"
      }
     },
     {
@@ -12797,12 +12797,12 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>Background</h2><ul><li>In Khromarium's oldest quarter lies the Piazza dei Rospi, the Square of the Frogs: a crumbling marble well guarded by four huge bullfrog statues.</li><li>Locals avoid it. Tales say the statues come alive, or that something lurks below. People, mostly unmissed street children, keep vanishing nearby.</li><li>Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggua.</li></ul><h2>Hooks</h2><ul><li><strong>The missing heir.</strong> Widow @UUID[Actor.9Vnf1UEsyybQ5WEs]{Loretta Danarosa} offers 2000 gp for her son Orlando, who sneaked out with his late father's sword to play with the urchins. Her servants scared the urchins off. The clock is running (see room 18).</li><li><strong>The old debt.</strong> Collino \"the Vulture\" calls in a debt: find out whether the Literators' Guild hides a warehouse under the square, loot it and wreck it. Total deniability.</li><li><strong>Tavern open start.</strong> The party drinks at Barking Dog's Tavern, hears one rumour per PC (six at most) and meets 1d3 street encounters. Not ideal for one-shots or passive groups.</li></ul><h2>Hirelings</h2><ul><li>Locals won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.</li><li>Recruiting draws attention. Suggest two characters per player.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 2-3.</em></p>"
+      "content": "<h2>Background</h2><ul><li>In the Old Quarter of Cassidum lies the Piazza dei Rospi, the Square of the Frogs: a crumbling marble well guarded by four huge bullfrog statues.</li><li>Locals avoid it. Tales say the statues come alive, or that something lurks below. People, mostly unmissed street children, keep vanishing nearby.</li><li>Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggus.</li></ul><h2>Hooks</h2><ul><li><strong>The missing heir.</strong> Widow @UUID[Actor.9Vnf1UEsyybQ5WEs]{Loretta Danarosa} offers 2000 gp for her son Orlando, who sneaked out with his late father's sword to play with the urchins. Her servants scared the urchins off. The clock is running (see room 18).</li><li><strong>The old debt.</strong> Collino \"the Vulture\" calls in a debt: find out whether the Literators' Guild hides a warehouse under the square, loot it and wreck it. Total deniability.</li><li><strong>Tavern open start.</strong> The party drinks at Barking Dog's Tavern, hears one rumour per PC (six at most) and meets 1d3 street encounters. Not ideal for one-shots or passive groups.</li></ul><h2>Hirelings</h2><ul><li>Locals, and anyone who has spent time in Cassidum, won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.</li><li>Recruiting draws attention. Suggest two characters per player.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 2-3.</em></p>"
      }
     },
     {
      "_id": "9KgUZsPMhKDA1m2D",
-     "name": "Khromarium Around the Square",
+     "name": "Cassidum Around the Square",
      "type": "text",
      "sort": 300,
      "title": {
@@ -12811,7 +12811,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>The quarter</h2><ul><li>Faded glory: decaying walls, fields of ruins, pasture and orchards inside the old circuit. The inner city still teems.</li><li>Ruined palaces surround the square. Some house reclusive nobles behind walled-up or false windows; others shelter urchins, harlots, beggars and criminals.</li><li>Citizens' homes have barred street windows, except the poorest.</li><li><strong>Cats everywhere.</strong> Not feeding a hungry cat is rude. Harming one in front of witnesses risks the mob (on a negative reaction).</li><li><strong>The guilds</strong> began as trades and are now criminal syndicates. The Overlord, Lorenzo Calvino, plays them against each other and takes a cut through the 'night tax'.</li><li><strong>Literators' Guild:</strong> controls this fringe of its turf from the Millennial Library under the Arcadian Hill. Runs the brothel, the lotus coal trade and the hidden depot.</li><li><strong>Barbers' Guild:</strong> rising rival based in Barbers' Alley, infamous for the Night of the Long Razors, when they wiped out the Chandlers' Guild. Uses the urchins and Plarate as eyes.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 3-4.</em></p>"
+      "content": "<h2>The quarter</h2><ul><li>Cassidum, City of Cities, chief city of Kassadia, is a shadow of its past: decaying walls, fields of ruins, pasture and orchards inside the old circuit. The inner city still teems.</li><li>Ruined palaces surround the square. Some house reclusive nobles behind walled-up or false windows; others shelter urchins, harlots, beggars and criminals.</li><li>Citizens' homes have barred street windows, except the poorest.</li><li><strong>Cats everywhere.</strong> Not feeding a hungry cat is rude. Harming one in front of witnesses risks the mob (on a negative reaction).</li><li><strong>The guilds</strong> began as trades and are now criminal syndicates. The Overlord, Lorenzo Calvino, plays them against each other and takes a cut through the 'night tax'.</li><li><strong>Literators' Guild:</strong> controls this fringe of its turf from the Millennial Library under the Arcadian Hill. Runs the brothel, the lotus coal trade and the hidden depot.</li><li><strong>Barbers' Guild:</strong> rising rival based in Barbers' Alley, infamous for the Night of the Long Razors, when they wiped out the Chandlers' Guild. Uses the urchins and Plarate as eyes.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 3-4.</em></p>"
      }
     },
     {
@@ -12825,7 +12825,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>Setting changes</h2><ul><li>Cassidum becomes <strong>Khromarium</strong>; 'Kassadian' becomes 'Hyperborean'. NPC personal names are unchanged.</li><li>Tsathoggus becomes <strong>Tsathoggua</strong>.</li><li>Coins: aureus becomes gp, denarius sp, sestertius cp.</li><li>Birte (elf) is now a Hyperborean warlock; Barking Dog (dwarf) a human fighter; Orastes (half-orc) a Kimmerian fighter; Brigid Boru a Kelt; the Northman prince a Viking. The 'elves 5:6' secret-door bonus in room 26 is dropped.</li><li>Distant places (the Twelve Kingdoms, Mur, the Uttermost South) are left generic. Rename them to fit your campaign.</li></ul><h2>Rules changes</h2><ul><li><strong>AC:</strong> the adventure's descending AC is used as is. DR is left at 0; add armour DR if you use it.</li><li><strong>Fighting Ability:</strong> classed NPCs use their hyp3e class table. Monsters use FA equal to their Hit Dice (½ HD and 0-level = FA 0). Fixed to-hit bonuses (magic weapons, +1 to hit) are on each attack item's attack modifier.</li><li><strong>Saving throws:</strong> base = the adventure's SV. Classed NPCs get their class's category bonuses (for example, fighters 2 better vs. death and transformation). Monsters use the same number in every category.</li><li><strong>Three NPCs have no SV in the adventure</strong> (Muglav, Basileo, Baldassare). I set comparable values (13, 13, 12). Check them.</li><li><strong>Saving throw types:</strong> poison and death become death; spells and magic become sorcery; breath and traps become avoidance; paralysis, polymorph and petrification become transformation; wands become device.</li><li><strong>Damage</strong> keeps the adventure's dice, which preserves its balance, rather than Hyperborea weapon tables.</li><li><strong>Not set because the adventure gives no value:</strong> movement (left at the system default of 40), monster XP, and the S&amp;W fighter 'attack up to 3 HD of foes' rule, which was dropped.</li><li><strong>Spells</strong> are recorded as a feature on each caster using the adventure's spell names. Swap in hyp3e spell items from your compendium if you have them.</li><li><strong>Alignment</strong> keeps the adventure's Lawful, Neutral or Chaotic. Hyperborea's good/evil split isn't given.</li></ul><p>All chances keep the adventure's 'X:Y' notation, read as X in Y.</p>"
+      "content": "<h2>Setting</h2><ul><li>The adventure stays in <strong>Fomalhaut</strong> as written: Cassidum, Kassadia, Tsathoggus, the guilds, Mur, the Twelve Kingdoms and the Uttermost South. Only the rules are converted.</li><li><strong>Coins:</strong> stats, items and actor sheets use gp, sp and cp, as the system requires. In Kassadia these are the aureus (gp), denarius (sp) and sestertius (cp).</li><li><strong>Demihumans:</strong> Fomalhaut has elves, dwarves and half-orcs, but Hyperborea has no race-as-class. Birte (elf) uses the warlock class; Barking Dog (dwarf) and Orastes (half-orc) use the fighter class. Their races stay as written.</li><li>Room 26 keeps the adventure's better chance for elves to spot the secret door.</li></ul><h2>Rules changes</h2><ul><li><strong>AC:</strong> the adventure's descending AC is used as is. DR is left at 0; add armour DR if you use it.</li><li><strong>Fighting Ability:</strong> classed NPCs use their hyp3e class table. Monsters use FA equal to their Hit Dice (½ HD and 0-level = FA 0). Fixed to-hit bonuses (magic weapons, +1 to hit) are on each attack item's attack modifier.</li><li><strong>Saving throws:</strong> base = the adventure's SV. Classed NPCs get their class's category bonuses (for example, fighters 2 better vs. death and transformation). Monsters use the same number in every category.</li><li><strong>Three NPCs have no SV in the adventure</strong> (Muglav, Basileo, Baldassare). I set comparable values (13, 13, 12). Check them.</li><li><strong>Saving throw types:</strong> poison and death become death; spells and magic become sorcery; breath and traps become avoidance; paralysis, polymorph and petrification become transformation; wands become device.</li><li><strong>Damage</strong> keeps the adventure's dice, which preserves its balance, rather than Hyperborea weapon tables.</li><li><strong>Not set because the adventure gives no value:</strong> movement (left at the system default of 40), monster XP, and the S&amp;W fighter 'attack up to 3 HD of foes' rule, which was dropped.</li><li><strong>Spells</strong> are recorded as a feature on each caster using the adventure's spell names. Swap in hyp3e spell items from your compendium if you have them.</li><li><strong>Alignment</strong> keeps the adventure's Lawful, Neutral or Chaotic. Hyperborea's good/evil split isn't given.</li></ul><p>All chances keep the adventure's 'X:Y' notation, read as X in Y.</p>"
      }
     }
    ],
@@ -13005,7 +13005,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>@UUID[Actor.imhwPx8jGeqjgH8z]{Muglav} keeps a low profile. If not met at the well (examining it), he is on his way there.</li><li>Cleric of Tsathoggua after the @UUID[Item.Kay6UE9l14OOCd4G]{Fasces of Frogs}. Gladly joins a descent; helps only while it serves him; never reveals his aims.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 8.</em></p>"
+      "content": "<ul><li>@UUID[Actor.imhwPx8jGeqjgH8z]{Muglav} keeps a low profile. If not met at the well (examining it), he is on his way there.</li><li>Cleric of Tsathoggus after the @UUID[Item.Kay6UE9l14OOCd4G]{Fasces of Frogs}. Gladly joins a descent; helps only while it serves him; never reveals his aims.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 8.</em></p>"
      }
     },
     {
@@ -13213,7 +13213,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Rectangular marble well with four leering bullfrog statues, preserved by Tsathoggua's power. They radiate faint magic.</li><li><strong>Frog plague:</strong> anyone who damages a statue makes a sorcery saving throw or, within 1d4 days, sprouts green frog-head growths and loses 1d4+1 CN per day until an agonising death.</li><li>1 in 3 @UUID[Actor.imhwPx8jGeqjgH8z]{Muglav} is here inspecting the well.</li><li>Climbing down: see @UUID[JournalEntry.QF6cBbZxHYJVA6Zh.JournalEntryPage.pZxKhN5eUv8b4SCd]{1. The Well}.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 13.</em></p>"
+      "content": "<ul><li>Rectangular marble well with four leering bullfrog statues, preserved by Tsathoggus's power. They radiate faint magic.</li><li><strong>Frog plague:</strong> anyone who damages a statue makes a sorcery saving throw or, within 1d4 days, sprouts green frog-head growths and loses 1d4+1 CN per day until an agonising death.</li><li>1 in 3 @UUID[Actor.imhwPx8jGeqjgH8z]{Muglav} is here inspecting the well.</li><li>Climbing down: see @UUID[JournalEntry.QF6cBbZxHYJVA6Zh.JournalEntryPage.pZxKhN5eUv8b4SCd]{1. The Well}.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 13.</em></p>"
      }
     },
     {
@@ -13435,7 +13435,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Gilded tapestries, antique and modern statues, an overflowing bookcase, cages of exotic beasts and people.</li><li>@UUID[Actor.IDMlXrgLCdHyHRvM]{Aida Farnese, the Collector} lounges on couches, reading, served by six @UUID[Actor.DNHczLQrWDyBodHe]{Collector's Servant} and guarded by four @UUID[Actor.W3cwf07U9R5h6dvh]{Man-Headed Lion Statue}.</li><li>Capricious, short-tempered, hungry for the beautiful and strange. She may bid for a PC with CH 16+ or another unique trait. Refusal can turn into threats.</li><li>She prefers business to bloodshed. Disturbers get mercy only for good reason; thieves die or join the collection.</li><li><strong>Portable valuables:</strong> about 30,000 gp in art, curios and beasts (the whole collection is worth more).</li><li><strong>Ready cash:</strong> small chest of 2000 gp and a purse of 20 pearls (500 gp each).</li><li><strong>Decoy chest:</strong> large metal chest half-hidden behind statues. Complex lock with a poisoned blade trap (attacks as 2 HD, 1d3 + poison). Inside is a small chest that is really a @UUID[Actor.Yr5n0JxBKxyrzs1b]{Mimic}.</li><li><strong>Real chest:</strong> under the floor tiles beneath the decoy, with the same lock and trap. Aida's key opens both. Holds 9000 gp, a diamond diadem (10,000 gp), jewellery (2200 gp), a mirror of life trapping, a crystal ball and a flying carpet.</li><li>Behind a tapestry of marching ancient armies: concealed stairs down.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 22.</em></p>"
+      "content": "<ul><li>Gilded tapestries, antique and modern statues, an overflowing bookcase, cages of exotic beasts and people.</li><li>@UUID[Actor.IDMlXrgLCdHyHRvM]{Aida Farnese, the Collector} lounges on couches, reading, served by six @UUID[Actor.DNHczLQrWDyBodHe]{Collector's Servant} and guarded by four @UUID[Actor.W3cwf07U9R5h6dvh]{Man-Headed Lion Statue}.</li><li>Capricious, short-tempered, hungry for the beautiful and strange. She may bid for a PC with CH 16+ or another unique trait. Refusal can turn into threats.</li><li>She prefers business to bloodshed. Disturbers get mercy only for good reason; thieves die or join the collection.</li><li><strong>Portable valuables:</strong> about 30,000 gp in art, curios and beasts (the whole collection is worth more).</li><li><strong>Ready cash:</strong> small chest of 2000 gp and a purse of 20 pearls (500 gp each).</li><li><strong>Decoy chest:</strong> large metal chest half-hidden behind statues. Complex lock with a poisoned blade trap (attacks as 2 HD, 1d3 + poison). Inside is a small chest that is really a @UUID[Actor.Yr5n0JxBKxyrzs1b]{Mimic}.</li><li><strong>Real chest:</strong> under the floor tiles beneath the decoy, with the same lock and trap. Aida's key opens both. Holds 9000 gp, a diamond diadem (10,000 gp), jewellery (2200 gp), a mirror of life trapping, a crystal ball and a flying carpet.</li><li>Behind a tapestry of proudly marching Kassadian armies: concealed stairs down.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 22.</em></p>"
      }
     },
     {
@@ -13575,7 +13575,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child. A skeleton beside it holds a chalice.</li><li>A translucent woman in white appears and asks visitors to drink the dripping water from the cup.</li><li>A drinker makes a sorcery saving throw or falls hopelessly in love and refuses to leave. They also make a death saving throw or a wasting disease kills them in 1d4+1 days.</li><li>She never attacks and fades if threatened. Her lovers will defend her honour even against friends.</li><li><strong>Stair trap:</strong> mid-way down, rows of 1d4+1 blades spring out at foot height (each attacks as 1 HD, 1d4 hp). A protruding stone at the bottom (by 16) disarms it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 25.</em></p>"
+      "content": "<ul><li>Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child or a halfling. A skeleton beside it holds a chalice.</li><li>A translucent woman in white appears and asks visitors to drink the dripping water from the cup.</li><li>A drinker makes a sorcery saving throw or falls hopelessly in love and refuses to leave. They also make a death saving throw or a wasting disease kills them in 1d4+1 days.</li><li>She never attacks and fades if threatened. Her lovers will defend her honour even against friends.</li><li><strong>Stair trap:</strong> mid-way down, rows of 1d4+1 blades spring out at foot height (each attacks as 1 HD, 1d4 hp). A protruding stone at the bottom (by 16) disarms it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 25.</em></p>"
      }
     },
     {
@@ -13729,7 +13729,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>West door padlocked and chained. Inside, frescoes ground to powder.</li><li>The east secret door is easier to find because of the missing plaster (4 in 6).</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
+      "content": "<ul><li>West door padlocked and chained. Inside, frescoes ground to powder.</li><li>The east secret door is easier to find because of the missing plaster (4 in 6; elves 5 in 6).</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
      }
     },
     {
@@ -13771,12 +13771,12 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Frescoes show the general killing himself to go before Tsathoggua for his reward.</li><li>An upright sarcophagus with a huge snarling frog face for a head. Hirelings check morale on seeing it or flee.</li><li>Six urns beside it hold 6666 gp in total.</li><li>Inside: the @UUID[Actor.gmFcRrButvuhM2e2]{Mummy of the Frog-Warlord}, clutching the @UUID[Item.Kay6UE9l14OOCd4G]{Fasces of Frogs}. Taking the fasces wakes it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
+      "content": "<ul><li>Frescoes show the general killing himself to go before Tsathoggus for his reward.</li><li>An upright sarcophagus with a huge snarling frog face for a head. Hirelings check morale on seeing it or flee.</li><li>Six urns beside it hold 6666 gp in total.</li><li>Inside: the @UUID[Actor.gmFcRrButvuhM2e2]{Mummy of the Frog-Warlord}, clutching the @UUID[Item.Kay6UE9l14OOCd4G]{Fasces of Frogs}. Taking the fasces wakes it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
      }
     },
     {
      "_id": "X1k5EgBjRxTAad68",
-     "name": "30. Temple of Tsathoggua",
+     "name": "30. Temple of Tsathoggus",
      "type": "text",
      "sort": 3100,
      "title": {
@@ -13785,7 +13785,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>A dank domed hall on great pillars, mossy walls carved with misshapen frogs, snarling frog statues in random alcoves.</li><li>Built over a black, slimy underground lake. A 5 ft wide, 30 ft bridge reaches a 20 ft platform; a second bridge continues to the great black frog idol.</li><li><strong>Emerald eyes:</strong> 5000 gp each. Prising one out releases deadly gas from the socket over the area before the idol.</li><li><strong>Basalt altar:</strong> frog candelabra, chalices and votive plates (800 gp), a clerical scroll (bestow curse, continual darkness, speak with dead) and the @UUID[Item.GejHmwgIUjK4nxge]{Ring of Frogs}.</li><li><strong>Treasure pit:</strong> 6666 gp, 6666 sp, 6666 cp and 666 agate pearls (10 gp each).</li><li>The lake teems with @UUID[Actor.VFFAkVhIMPY8NdAF]{Giant Frog} (66). 1 in 6 they notice anyone entering. Theft or desecration always sets them off: 3d4 at first, then 1d4 more each round.</li><li>Every second round of fighting, a 1 in 6 chance the @UUID[Actor.LhhiyGtCYIxW6Iye]{Giant Bullfrog of Tsathoggua} wakes and attacks the next round.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 29.</em></p>"
+      "content": "<ul><li>A dank domed hall on great pillars, mossy walls carved with misshapen frogs, snarling frog statues in random alcoves.</li><li>Built over a black, slimy underground lake. A 5 ft wide, 30 ft bridge reaches a 20 ft platform; a second bridge continues to the great black frog idol.</li><li><strong>Emerald eyes:</strong> 5000 gp each. Prising one out releases deadly gas from the socket over the area before the idol.</li><li><strong>Basalt altar:</strong> frog candelabra, chalices and votive plates (800 gp), a clerical scroll (bestow curse, continual darkness, speak with dead) and the @UUID[Item.GejHmwgIUjK4nxge]{Ring of Frogs}.</li><li><strong>Treasure pit:</strong> 6666 gp, 6666 sp, 6666 cp and 666 agate pearls (10 gp each).</li><li>The lake teems with @UUID[Actor.VFFAkVhIMPY8NdAF]{Giant Frog} (66). 1 in 6 they notice anyone entering. Theft or desecration always sets them off: 3d4 at first, then 1d4 more each round.</li><li>Every second round of fighting, a 1 in 6 chance the @UUID[Actor.LhhiyGtCYIxW6Iye]{Giant Bullfrog of Tsathoggus} wakes and attacks the next round.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 29.</em></p>"
      }
     }
    ],
@@ -14859,8 +14859,8 @@
     {
      "_id": "nzaKdW6Ioioym2Vj",
      "type": "text",
-     "name": "Symbol: a frog (sign of Tsathoggua).",
-     "description": "Symbol: a frog (sign of Tsathoggua).",
+     "name": "Symbol: a frog (sign of Tsathoggus).",
+     "description": "Symbol: a frog (sign of Tsathoggus).",
      "range": [
       19,
       19
@@ -15143,8 +15143,8 @@
     {
      "_id": "IdGHIzdXzYRBIAkb",
      "type": "text",
-     "name": "Jovial Jacopo with two Jacopo's Bodyguard, bringing Tharkand, Viking Prince in chains and a Caged Sprite in a locked cag",
-     "description": "@UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} with two @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard}, bringing @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Viking Prince} in chains and a @UUID[Actor.m4nC5BoErlwb6zDj]{Caged Sprite} in a locked cage.",
+     "name": "Jovial Jacopo with two Jacopo's Bodyguard, bringing Tharkand, Northman Prince in chains and a Caged Sprite in a locked c",
+     "description": "@UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} with two @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard}, bringing @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Northman Prince} in chains and a @UUID[Actor.m4nC5BoErlwb6zDj]{Caged Sprite} in a locked cage.",
      "range": [
       3,
       3

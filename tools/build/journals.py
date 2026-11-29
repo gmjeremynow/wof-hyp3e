@@ -15,9 +15,9 @@ def page(key, name, html):
     return dict(key=key, name=name, html=html)
 
 # ------------------------------------------------------------------ Introduction
-entry("intro", "The Well of Frogs (Hyperborea)", [
+entry("intro", "The Well of Frogs (Fomalhaut, Hyperborea 3e)", [
     page("start", "Read Me First",
-        "<h2>The Well of Frogs, converted for Hyperborea 3e</h2>"
+        "<h2>The Well of Frogs: Fomalhaut setting, Hyperborea 3e rules</h2>"
         "<p>A city-square and dungeon adventure for 1st to 2nd level characters by István Boldog-Bernád (E.M.D.T. #83). "
         "These journals are condensed referee notes keyed to the printed adventure. Keep your PDF open for the full descriptions, art and handouts.</p>"
         + ul("<strong>Scenes:</strong> Piazza dei Rospi (street level, A to J) and Beneath the Square (rooms 1 to 30). Map pins open the matching journal page.",
@@ -28,20 +28,20 @@ entry("intro", "The Well of Frogs (Hyperborea)", [
         + "<p>Start with [[p:intro/background]], then [[p:intro/conversion]] for how the rules and setting were changed.</p>"),
     page("background", "Background and Hooks",
         "<h2>Background</h2>"
-        + ul("In Khromarium's oldest quarter lies the Piazza dei Rospi, the Square of the Frogs: a crumbling marble well guarded by four huge bullfrog statues.",
+        + ul("In the Old Quarter of Cassidum lies the Piazza dei Rospi, the Square of the Frogs: a crumbling marble well guarded by four huge bullfrog statues.",
              "Locals avoid it. Tales say the statues come alive, or that something lurks below. People, mostly unmissed street children, keep vanishing nearby.",
-             "Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggua.")
+             "Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggus.")
         + "<h2>Hooks</h2>"
         + ul("<strong>The missing heir.</strong> Widow [[a:loretta]] offers 2000 gp for her son Orlando, who sneaked out with his late father's sword to play with the urchins. Her servants scared the urchins off. The clock is running (see room 18).",
              "<strong>The old debt.</strong> Collino \"the Vulture\" calls in a debt: find out whether the Literators' Guild hides a warehouse under the square, loot it and wreck it. Total deniability.",
              "<strong>Tavern open start.</strong> The party drinks at Barking Dog's Tavern, hears one rumour per PC (six at most) and meets 1d3 street encounters. Not ideal for one-shots or passive groups.")
         + "<h2>Hirelings</h2>"
-        + ul("Locals won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.",
+        + ul("Locals, and anyone who has spent time in Cassidum, won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.",
              "Recruiting draws attention. Suggest two characters per player.")
         + ref("2-3")),
-    page("city", "Khromarium Around the Square",
+    page("city", "Cassidum Around the Square",
         "<h2>The quarter</h2>"
-        + ul("Faded glory: decaying walls, fields of ruins, pasture and orchards inside the old circuit. The inner city still teems.",
+        + ul("Cassidum, City of Cities, chief city of Kassadia, is a shadow of its past: decaying walls, fields of ruins, pasture and orchards inside the old circuit. The inner city still teems.",
              "Ruined palaces surround the square. Some house reclusive nobles behind walled-up or false windows; others shelter urchins, harlots, beggars and criminals.",
              "Citizens' homes have barred street windows, except the poorest.",
              "<strong>Cats everywhere.</strong> Not feeding a hungry cat is rude. Harming one in front of witnesses risks the mob (on a negative reaction).",
@@ -50,12 +50,11 @@ entry("intro", "The Well of Frogs (Hyperborea)", [
              "<strong>Barbers' Guild:</strong> rising rival based in Barbers' Alley, infamous for the Night of the Long Razors, when they wiped out the Chandlers' Guild. Uses the urchins and Plarate as eyes.")
         + ref("3-4")),
     page("conversion", "Conversion Notes",
-        "<h2>Setting changes</h2>"
-        + ul("Cassidum becomes <strong>Khromarium</strong>; 'Kassadian' becomes 'Hyperborean'. NPC personal names are unchanged.",
-             "Tsathoggus becomes <strong>Tsathoggua</strong>.",
-             "Coins: aureus becomes gp, denarius sp, sestertius cp.",
-             "Birte (elf) is now a Hyperborean warlock; Barking Dog (dwarf) a human fighter; Orastes (half-orc) a Kimmerian fighter; Brigid Boru a Kelt; the Northman prince a Viking. The 'elves 5:6' secret-door bonus in room 26 is dropped.",
-             "Distant places (the Twelve Kingdoms, Mur, the Uttermost South) are left generic. Rename them to fit your campaign.")
+        "<h2>Setting</h2>"
+        + ul("The adventure stays in <strong>Fomalhaut</strong> as written: Cassidum, Kassadia, Tsathoggus, the guilds, Mur, the Twelve Kingdoms and the Uttermost South. Only the rules are converted.",
+             "<strong>Coins:</strong> stats, items and actor sheets use gp, sp and cp, as the system requires. In Kassadia these are the aureus (gp), denarius (sp) and sestertius (cp).",
+             "<strong>Demihumans:</strong> Fomalhaut has elves, dwarves and half-orcs, but Hyperborea has no race-as-class. Birte (elf) uses the warlock class; Barking Dog (dwarf) and Orastes (half-orc) use the fighter class. Their races stay as written.",
+             "Room 26 keeps the adventure's better chance for elves to spot the secret door.")
         + "<h2>Rules changes</h2>"
         + ul("<strong>AC:</strong> the adventure's descending AC is used as is. DR is left at 0; add armour DR if you use it.",
              "<strong>Fighting Ability:</strong> classed NPCs use their hyp3e class table. Monsters use FA equal to their Hit Dice (½ HD and 0-level = FA 0). Fixed to-hit bonuses (magic weapons, +1 to hit) are on each attack item's attack modifier.",
@@ -83,7 +82,7 @@ st(7, "slave-girl", "Fleeing Slave Girl", ul("[[a:birte]] runs from two [[a:slav
 st(8, "flower-girl", "Flower Girl", ul("[[a:flora]] sells flowers for 1 sp, but one golden rose costs 1 gp: [[i:golden-rose]]."), 8)
 st(9, "travellers", "Lost Travellers", ul("Newlyweds [[a:elias]] and [[a:adelyn]], lost, hungry and thirsty, looking for the harbour or a tavern.", "Adelyn has 3d4 pearls (500 gp each) sewn into her cloak."), 8)
 st(10, "minstrel", "Minstrel", ul("[[a:basileo]] sings of adventurers' grisly ends to 1d3x10 listeners.", "1 in 2 a [[a:street-thief]] works the crowd."), 8)
-st(11, "muglav", "Muglav", ul("[[a:muglav]] keeps a low profile. If not met at the well (examining it), he is on his way there.", "Cleric of Tsathoggua after the [[i:fasces]]. Gladly joins a descent; helps only while it serves him; never reveals his aims."), 8)
+st(11, "muglav", "Muglav", ul("[[a:muglav]] keeps a low profile. If not met at the well (examining it), he is on his way there.", "Cleric of Tsathoggus after the [[i:fasces]]. Gladly joins a descent; helps only while it serves him; never reveals his aims."), 8)
 st(12, "sedan", "Noble Sedan Chair", ul("A curtained chair with a [[a:nobleman]] (1 in 3 with his [[a:noble-wife]]) and 2d6 [[a:bg-halberdier]] who push everyone back."), 9)
 st(13, "assassin", "Novice Assassin", ul("[[a:novice-assassin]] (Literators 1-3, Barbers 4-6) mistakes a PC for his mark.", "Shoots from range unless the target is alone."), 9)
 st(14, "orastes", "Orastes", ul("[[a:orastes]] searches the street. He stole a horn of blasting from his former companions and means to sell it to the Collector (room 5)."), 9)
@@ -110,7 +109,7 @@ P = []
 def pz(key, title, text, p):
     P.append(page(key, title, text + ref(p)))
 pz("A", "A. The Well of Frogs", ul(
-    "Rectangular marble well with four leering bullfrog statues, preserved by Tsathoggua's power. They radiate faint magic.",
+    "Rectangular marble well with four leering bullfrog statues, preserved by Tsathoggus's power. They radiate faint magic.",
     "<strong>Frog plague:</strong> anyone who damages a statue makes a sorcery saving throw or, within 1d4 days, sprouts green frog-head growths and loses 1d4+1 CN per day until an agonising death.",
     "1 in 3 [[a:muglav]] is here inspecting the well.",
     "Climbing down: see [[p:dungeon/r1]]."), 13)
@@ -189,7 +188,7 @@ dg("r5", "5. The Collector's Hall", ul(
     "<strong>Ready cash:</strong> small chest of 2000 gp and a purse of 20 pearls (500 gp each).",
     "<strong>Decoy chest:</strong> large metal chest half-hidden behind statues. Complex lock with a poisoned blade trap (attacks as 2 HD, 1d3 + poison). Inside is a small chest that is really a [[a:mimic]].",
     "<strong>Real chest:</strong> under the floor tiles beneath the decoy, with the same lock and trap. Aida's key opens both. Holds 9000 gp, a diamond diadem (10,000 gp), jewellery (2200 gp), a mirror of life trapping, a crystal ball and a flying carpet.",
-    "Behind a tapestry of marching ancient armies: concealed stairs down."), 22)
+    "Behind a tapestry of proudly marching Kassadian armies: concealed stairs down."), 22)
 dg("r6", "6. Spiral Stairs", ul("Frescoes of servants carrying riches and arms down into the depths.", "The trapdoor at the top opens into Barking Dog's kennel (E), but only from above."), 23)
 dg("r7", "7. Bronze Gate", ul("Huge patinated bronze double gate with legionary reliefs; 'III' on the lintel.", "Bone shards, burnt torch stubs and a severed rope litter the floor.", "Locked. It guards the legion barracks (8)."), 23)
 dg("r8", "8. Barracks of the Iron Legion", ul(
@@ -208,7 +207,7 @@ dg("r12", "12. Rat Tunnels", ul("Stench, bones, droppings. Ten [[a:giant-rat]] n
 dg("r13", "13. Love Sonnets", ul("The walls are covered in love sonnets. Study reveals a recurring theme: draining the cup of love brings loss. (It seems to foreshadow room 15.)"), 25)
 dg("r14", "14. The Amnesiac", ul("[[a:amnesiac]] groans among debris and fat mushrooms. He recalls only his wand's command word and will defend the wand fiercely.", "A crawlway near the ceiling leads to room 8 (single file)."), 25)
 dg("r15", "15. The Apparition", ul(
-    "Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child. A skeleton beside it holds a chalice.",
+    "Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child or a halfling. A skeleton beside it holds a chalice.",
     "A translucent woman in white appears and asks visitors to drink the dripping water from the cup.",
     "A drinker makes a sorcery saving throw or falls hopelessly in love and refuses to leave. They also make a death saving throw or a wasting disease kills them in 1d4+1 days.",
     "She never attacks and fades if threatened. Her lovers will defend her honour even against friends.",
@@ -243,18 +242,18 @@ dg("r25", "25. The Depot", ul(
     "The Literators' secret warehouse: neat chests stamped with the guild seal holding textiles, spirits and other goods (about 700 gp).",
     "An iron-bound locked chest by the east wall releases poison dust in a 10 ft circle when opened. Inside: 1d4x10 doses of [[i:lotus-coal]], 3000 gp, a gem ring (500 gp) and a scroll of fireball.",
     "This is the target of the 'old debt' hook."), 28)
-dg("r26", "26. Room of Destroyed Frescoes", ul("West door padlocked and chained. Inside, frescoes ground to powder.", "The east secret door is easier to find because of the missing plaster (4 in 6)."), 28)
+dg("r26", "26. Room of Destroyed Frescoes", ul("West door padlocked and chained. Inside, frescoes ground to powder.", "The east secret door is easier to find because of the missing plaster (4 in 6; elves 5 in 6)."), 28)
 dg("r27", "27. The Glory of the Frog-Hosts", ul("Ancient reliefs: a man astride a giant frog raises a fasces while armies of frogs commit atrocities against mankind."), 28)
 dg("r28", "28. Tomb Entrance", ul(
     "A pedimented portico and a stone gate carved with huge frog heads. Four braziers burn red, yellow, purple and blue.",
     "<strong>Puzzle:</strong> put out red and purple; yellow and blue then flare, merge into green and relight all four, and the gate opens. Bringing yellow and blue together some other way works too.",
     "Trying to put out yellow or blue, or any other mixing, makes the braziers erupt for 1d6 hp."), 28)
 dg("r29", "29. Warlord's Tomb", ul(
-    "Frescoes show the general killing himself to go before Tsathoggua for his reward.",
+    "Frescoes show the general killing himself to go before Tsathoggus for his reward.",
     "An upright sarcophagus with a huge snarling frog face for a head. Hirelings check morale on seeing it or flee.",
     "Six urns beside it hold 6666 gp in total.",
     "Inside: the [[a:mummy]], clutching the [[i:fasces]]. Taking the fasces wakes it."), 28)
-dg("r30", "30. Temple of Tsathoggua", ul(
+dg("r30", "30. Temple of Tsathoggus", ul(
     "A dank domed hall on great pillars, mossy walls carved with misshapen frogs, snarling frog statues in random alcoves.",
     "Built over a black, slimy underground lake. A 5 ft wide, 30 ft bridge reaches a 20 ft platform; a second bridge continues to the great black frog idol.",
     "<strong>Emerald eyes:</strong> 5000 gp each. Prising one out releases deadly gas from the socket over the area before the idol.",
