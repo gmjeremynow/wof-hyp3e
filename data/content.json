@@ -57,8 +57,8 @@
    "sort": 50
   },
   {
-   "_id": "um7MRi8PUnnqqjiD",
-   "name": "Piazza dei Rospi",
+   "_id": "BTQtqOuraC5J7VXe",
+   "name": "Court of the Sunken Toad",
    "type": "Actor",
    "folder": "Yq75Fo9WZoJfwigY",
    "sorting": "a",
@@ -101,7 +101,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul><li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li><li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li><li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Cassidum for it.</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
+    "description": "<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul><li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li><li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li><li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Glourm for it.</p><p><em>Source: The Well of Frogs, p. 29.</em></p>"
    },
    "flags": {
     "wof-hyp3e": {
@@ -167,7 +167,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>A rare salve-salt from Mur.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p><p><em>Source: The Well of Frogs, p. 10.</em></p>",
+    "description": "<p>A rare salve-salt from distant lands.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p><p><em>Source: The Well of Frogs, p. 10.</em></p>",
     "cost": "100 gp"
    },
    "flags": {
@@ -183,7 +183,7 @@
    "img": "icons/svg/item-bag.svg",
    "folder": "gqdfGxHAEFVexzhA",
    "system": {
-    "description": "<p>Charcoal from the black lotus tree, shipped to Cassidum from the Uttermost South. Smoked for strange dreams and visions.</p><p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p><p>The Literators' Guild holds the import monopoly.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
+    "description": "<p>Charcoal from the black lotus tree, shipped to Glourm from the Uttermost South. Smoked for strange dreams and visions.</p><p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p><p>The Scriveners' Circle holds the import monopoly.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
     "cost": "10 gp (first dose)"
    },
    "flags": {
@@ -723,7 +723,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Bearded street philosopher in a toga who teaches by asking questions. Secretly gathers information on the plaza for the Barbers&#x27; Guild and stirs up talk against the Literators.</p><p><strong>Assassin 2</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
+    "biography": "<p>Bearded street philosopher in a toga who teaches by asking questions. Secretly gathers information on the plaza for the Shearing Company and stirs up talk against the Scriveners.</p><p><strong>Assassin 2</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -1424,7 +1424,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Elf woman who has escaped slavers taking her to a lecherous noble. She wants to reach the port and somehow get home to the Twelve Kingdoms in the far north. Hyperborea has no elf class, so she uses the warlock class (a fighter/magician mix like the original elf).</p><p><strong>Warlock 1</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
+    "biography": "<p>Amazon woman who has escaped slavers taking her to a lecherous noble. She wants passage to the northern port of Propyla. Uses the warlock class (fighter/magician), standing in for the original elf.</p><p><strong>Warlock 1</strong>, AC 9, ML 7, SV 14, Neutral.</p><p><em>Source: The Well of Frogs, p. 7.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -2496,7 +2496,7 @@
      "type": "feature",
      "img": "icons/svg/book.svg",
      "system": {
-      "description": "<p>Cleric of Tsathoggus from the northern town of Silvash, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.</p>"
+      "description": "<p>Cleric of Tsathoggus from a distant city-state, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.</p>"
      }
     }
    ],
@@ -2844,7 +2844,7 @@
     },
     "morale": 7,
     "alignment": "Chaotic",
-    "biography": "<p>Works for the Literators (1-3) or the Barbers (4-6) and has mistaken a PC for his target. Strikes from range unless the victim is alone.</p><p><strong>Assassin 1</strong>, AC 7, ML 7, SV 15, Chaotic.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
+    "biography": "<p>Works for the Scriveners (1-3) or the Shearing Company (4-6) and has mistaken a PC for his target. Strikes from range unless the victim is alone.</p><p><strong>Assassin 1</strong>, AC 7, ML 7, SV 15, Chaotic.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -3004,7 +3004,7 @@
     },
     "morale": 8,
     "alignment": "Chaotic",
-    "biography": "<p>Squinting, bull-necked half-orc adventurer (fighter class) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.</p><p><strong>Fighter 3</strong>, AC 1, ML 8, SV 12, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
+    "biography": "<p>Squinting, bull-necked half-blood Pict adventurer who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.</p><p><strong>Fighter 3</strong>, AC 1, ML 8, SV 12, Chaotic.</p><p><strong>Gear and treasure:</strong> Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.</p><p><em>Source: The Well of Frogs, p. 9.</em></p>",
     "treasure": "Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.",
     "size": "M",
     "phenotype": "humanoid",
@@ -3497,7 +3497,7 @@
   },
   {
    "_id": "It17VHkmIyjsDAqT",
-   "name": "Literators' Guild Thug",
+   "name": "Scriveners' Circle Thug",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "9WmTdaeB630ZwuKb",
@@ -3610,7 +3610,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Literators' Guild Thug",
+    "name": "Scriveners' Circle Thug",
     "actorLink": false,
     "disposition": 0,
     "displayName": 20,
@@ -4690,7 +4690,7 @@
    "name": "Pablo",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "1d6",
     "rollHD": false,
@@ -4744,7 +4744,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Teenage leader of the urchin gang; takes orders from the Barbers&#x27; Guild.</p><p><strong>Thief 1</strong>, AC 7, ML 7, SV 15, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour.</p><p><em>Source: The Well of Frogs, p. 13.</em></p>",
+    "biography": "<p>Teenage leader of the urchin gang; takes orders from the Shearing Company.</p><p><strong>Thief 1</strong>, AC 7, ML 7, SV 15, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour.</p><p><em>Source: The Well of Frogs, p. 13.</em></p>",
     "treasure": "Leather armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -4820,10 +4820,10 @@
   },
   {
    "_id": "IW8rHr5SZPs3CfRQ",
-   "name": "Beatrice, Priestess of Cloacina",
+   "name": "Beatrice, Priestess of the Sewer-Spirit",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "1d8",
     "rollHD": false,
@@ -4877,7 +4877,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Down-on-her-luck priestess of the sewer goddess; also works at the Home of Cheap Delights.</p><p><strong>Cleric 1</strong>, AC 9, ML 7, SV 15, Neutral.</p><p><em>Source: The Well of Frogs, p. 14.</em></p>",
+    "biography": "<p>Down-on-her-luck priestess of the sewer-spirit; also works at the Home of Cheap Delights.</p><p><strong>Cleric 1</strong>, AC 9, ML 7, SV 15, Neutral.</p><p><em>Source: The Well of Frogs, p. 14.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -4933,7 +4933,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Beatrice, Priestess of Cloacina",
+    "name": "Beatrice, Priestess of the Sewer-Spirit",
     "actorLink": true,
     "disposition": 0,
     "displayName": 20,
@@ -4956,7 +4956,7 @@
    "name": "Loretta Danarosa",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "3d8",
     "rollHD": false,
@@ -5089,7 +5089,7 @@
    "name": "Danarosa Bodyguard",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "1d10",
     "rollHD": true,
@@ -5240,7 +5240,7 @@
    "name": "Barking Dog",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "3d10",
     "rollHD": false,
@@ -5294,7 +5294,7 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>Dwarven former gladiator (fighter class) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.</p><p><strong>Fighter 3</strong>, AC 7, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, heavy iron key to the kennel trapdoor (always on him).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>Stout Kimmerian former gladiator who owns the tavern. On good terms with the Scriveners but not beholden to them. Opens the trapdoor to the Collector for 500 gp.</p><p><strong>Fighter 3</strong>, AC 7, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, heavy iron key to the kennel trapdoor (always on him).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Leather armour, heavy iron key to the kennel trapdoor (always on him).",
     "size": "M",
     "phenotype": "humanoid",
@@ -5391,7 +5391,7 @@
    "name": "Fighting Dog",
    "type": "npc",
    "img": "icons/svg/terror.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "2d8+2",
     "rollHD": true,
@@ -5524,7 +5524,7 @@
    "name": "Nero Black",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "3d10",
     "rollHD": false,
@@ -5578,8 +5578,8 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>Retired sea raider who hates urchins, noise, strangers and everyone else. Flattery earns 1d2 rumours.</p><p><strong>Fighter 3</strong>, AC 2, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour +1, shield +1. Hidden treasure in his bedroom (see Piazza F).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
-    "treasure": "Chain armour +1, shield +1. Hidden treasure in his bedroom (see Piazza F).",
+    "biography": "<p>Retired sea raider who hates urchins, noise, strangers and everyone else. Flattery earns 1d2 rumours.</p><p><strong>Fighter 3</strong>, AC 2, ML 8, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour +1, shield +1. Hidden treasure in his bedroom (see location F).</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "treasure": "Chain armour +1, shield +1. Hidden treasure in his bedroom (see location F).",
     "size": "M",
     "phenotype": "humanoid",
     "npcType": "npc",
@@ -5666,7 +5666,7 @@
    "name": "Viza the Mermaid",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "1d8",
     "rollHD": false,
@@ -5799,7 +5799,7 @@
    "name": "Alcino (Brothel Legbreaker)",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "2d10",
     "rollHD": false,
@@ -5853,7 +5853,7 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>One of four Literators&#x27; Guild enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>One of four Scriveners&#x27; Circle enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Chain armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -5950,7 +5950,7 @@
    "name": "Bastian (Brothel Legbreaker)",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "2d10",
     "rollHD": false,
@@ -6004,7 +6004,7 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>One of four Literators&#x27; Guild enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>One of four Scriveners&#x27; Circle enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Chain armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -6101,7 +6101,7 @@
    "name": "Noxor (Brothel Legbreaker)",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "2d10",
     "rollHD": false,
@@ -6155,7 +6155,7 @@
     },
     "morale": 8,
     "alignment": "Chaotic",
-    "biography": "<p>One of four Literators&#x27; Guild enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Chaotic.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>One of four Scriveners&#x27; Circle enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Chaotic.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Chain armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -6252,7 +6252,7 @@
    "name": "Quintus (Brothel Legbreaker)",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "2d10",
     "rollHD": false,
@@ -6306,7 +6306,7 @@
     },
     "morale": 8,
     "alignment": "Neutral",
-    "biography": "<p>One of four Literators&#x27; Guild enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
+    "biography": "<p>One of four Scriveners&#x27; Circle enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.</p><p><strong>Fighter 2</strong>, AC 5, ML 8, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Chain armour.</p><p><em>Source: The Well of Frogs, p. 15.</em></p>",
     "treasure": "Chain armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -6403,7 +6403,7 @@
    "name": "Initiate of the Golden Calf",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "1d6",
     "rollHD": true,
@@ -6572,7 +6572,7 @@
    "name": "Dottore Carbone",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
-   "folder": "um7MRi8PUnnqqjiD",
+   "folder": "BTQtqOuraC5J7VXe",
    "system": {
     "hd": "3d6",
     "rollHD": false,
@@ -6626,7 +6626,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Lotus-coal pusher at the top of the stairs, backed by the Literators&#x27; Guild. First dose 10 gp.</p><p><strong>Thief 3</strong>, AC 7, ML 7, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, beaked plague mask, 3d4 doses of lotus coal.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
+    "biography": "<p>Lotus-coal pusher at the top of the stairs, backed by the Scriveners&#x27; Circle. First dose 10 gp.</p><p><strong>Thief 3</strong>, AC 7, ML 7, SV 13, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, beaked plague mask, 3d4 doses of lotus coal.</p><p><em>Source: The Well of Frogs, p. 16.</em></p>",
     "treasure": "Leather armour, beaked plague mask, 3d4 doses of lotus coal.",
     "size": "M",
     "phenotype": "humanoid",
@@ -6777,7 +6777,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Affiliation (1d6): 1-2 Literators&#x27; Guild, 3-4 Barbers&#x27; Guild, 5-6 freelancers.</p><p><strong>HD 1</strong>, AC 7, ML 7, SV 17, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour.</p><p><em>Hit points roll from the HD formula when a token is placed.</em></p><p><em>Source: The Well of Frogs, p. 17.</em></p>",
+    "biography": "<p>Affiliation (1d6): 1-2 Scriveners&#x27; Circle, 3-4 Shearing Company, 5-6 freelancers.</p><p><strong>HD 1</strong>, AC 7, ML 7, SV 17, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour.</p><p><em>Hit points roll from the HD formula when a token is placed.</em></p><p><em>Source: The Well of Frogs, p. 17.</em></p>",
     "treasure": "Leather armour.",
     "size": "M",
     "phenotype": "humanoid",
@@ -9734,7 +9734,7 @@
     },
     "morale": 6,
     "alignment": "Neutral",
-    "biography": "<p>Fire-haired woman from the Twelve Kingdoms with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.</p><p><strong>Thief 4</strong>, AC 6, ML 6, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.</p><p><em>Source: The Well of Frogs, p. 21.</em></p>",
+    "biography": "<p>Fire-haired Kelt from Pentastadion with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.</p><p><strong>Thief 4</strong>, AC 6, ML 6, SV 12, Neutral.</p><p><strong>Gear and treasure:</strong> Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.</p><p><em>Source: The Well of Frogs, p. 21.</em></p>",
     "treasure": "Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.",
     "size": "M",
     "phenotype": "humanoid",
@@ -9903,7 +9903,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Cheerful pot-bellied slaver. Brings a chained Northman prince and a caged sprite to sell.</p><p><strong>Fighter 1</strong>, AC 6, ML 7, SV 14, Neutral.</p><p><strong>Gear and treasure:</strong> Elegant clothes, golden bracers (300 gp), scroll of protection from magic.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
+    "biography": "<p>Cheerful pot-bellied slaver. Brings a chained Viking prince and a mi-go in a stasis cage to sell.</p><p><strong>Fighter 1</strong>, AC 6, ML 7, SV 14, Neutral.</p><p><strong>Gear and treasure:</strong> Elegant clothes, golden bracers (300 gp), scroll of protection from magic.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
     "treasure": "Elegant clothes, golden bracers (300 gp), scroll of protection from magic.",
     "size": "M",
     "phenotype": "humanoid",
@@ -10130,7 +10130,7 @@
   },
   {
    "_id": "27C7dmkzfxBEPHJF",
-   "name": "Tharkand, Northman Prince",
+   "name": "Tharkand, Viking Prince",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "hgFK5p2JRkrNL5m5",
@@ -10187,7 +10187,7 @@
     },
     "morale": 8,
     "alignment": "Lawful",
-    "biography": "<p>Captive northern prince in chains, offered for sale by Jacopo.</p><p><strong>Fighter 3</strong>, AC 9, ML 8, SV 12, Lawful.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
+    "biography": "<p>Captive Viking prince from the Isles of Rik, in chains, offered for sale by Jacopo.</p><p><strong>Fighter 3</strong>, AC 9, ML 8, SV 12, Lawful.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -10243,7 +10243,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Tharkand, Northman Prince",
+    "name": "Tharkand, Viking Prince",
     "actorLink": true,
     "disposition": 0,
     "displayName": 20,
@@ -10263,7 +10263,7 @@
   },
   {
    "_id": "m4nC5BoErlwb6zDj",
-   "name": "Caged Sprite",
+   "name": "Mi-Go Specimen (Stasis Cage)",
    "type": "npc",
    "img": "icons/svg/terror.svg",
    "folder": "hgFK5p2JRkrNL5m5",
@@ -10320,7 +10320,7 @@
     },
     "morale": 5,
     "alignment": "Neutral",
-    "biography": "<p><strong>HD 1</strong>, AC 3, ML 5, SV 17, Neutral.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
+    "biography": "<p>Replaces the original caged fairy. An alien curiosity Jacopo hopes the Collector will covet.</p><p><strong>HD 1</strong>, AC 3, ML 5, SV 17, Neutral.</p><p><em>Source: The Well of Frogs, p. 22.</em></p>",
     "treasure": "",
     "size": "S",
     "phenotype": "monster",
@@ -10376,16 +10376,16 @@
     },
     {
      "_id": "InTeGsa9KpOobwkA",
-     "name": "Invisibility",
+     "name": "Stasis cage",
      "type": "feature",
      "img": "icons/svg/book.svg",
      "system": {
-      "description": "<p>Can turn invisible at will (once free of the cage).</p>"
+      "description": "<p>Held inert in a stasis cage; harmless until someone opens it. Placeholder statistics carried over from the creature it replaces; swap in Hyperborea mi-go statistics if you have them.</p>"
      }
     }
    ],
    "prototypeToken": {
-    "name": "Caged Sprite",
+    "name": "Mi-Go Specimen (Stasis Cage)",
     "actorLink": true,
     "disposition": 0,
     "displayName": 20,
@@ -11284,7 +11284,7 @@
   },
   {
    "_id": "mJSGfm83jkFULzyo",
-   "name": "Donatello the Frogman",
+   "name": "Gullet the Frogman",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "Bc568hx9sJN3bDk0",
@@ -11341,7 +11341,7 @@
     },
     "morale": 9,
     "alignment": "Chaotic",
-    "biography": "<p>One of four frogmen raised by the Splinterer as his own children. Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
+    "biography": "<p>One of four Tsathoggus-touched frogmen raised by the Splinterer as his own children (names are new; the original ones were a joke). Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -11397,7 +11397,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Donatello the Frogman",
+    "name": "Gullet the Frogman",
     "actorLink": true,
     "disposition": -1,
     "displayName": 20,
@@ -11417,7 +11417,7 @@
   },
   {
    "_id": "wwTiUrV3g3OwK6aA",
-   "name": "Leonardo the Frogman",
+   "name": "Wart the Frogman",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "Bc568hx9sJN3bDk0",
@@ -11474,7 +11474,7 @@
     },
     "morale": 9,
     "alignment": "Chaotic",
-    "biography": "<p>One of four frogmen raised by the Splinterer as his own children. Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
+    "biography": "<p>One of four Tsathoggus-touched frogmen raised by the Splinterer as his own children (names are new; the original ones were a joke). Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -11530,7 +11530,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Leonardo the Frogman",
+    "name": "Wart the Frogman",
     "actorLink": true,
     "disposition": -1,
     "displayName": 20,
@@ -11550,7 +11550,7 @@
   },
   {
    "_id": "K5Njni5Wdce5c0RV",
-   "name": "Michelangelo the Frogman",
+   "name": "Bloat the Frogman",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "Bc568hx9sJN3bDk0",
@@ -11607,7 +11607,7 @@
     },
     "morale": 9,
     "alignment": "Chaotic",
-    "biography": "<p>One of four frogmen raised by the Splinterer as his own children. Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
+    "biography": "<p>One of four Tsathoggus-touched frogmen raised by the Splinterer as his own children (names are new; the original ones were a joke). Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -11663,7 +11663,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Michelangelo the Frogman",
+    "name": "Bloat the Frogman",
     "actorLink": true,
     "disposition": -1,
     "displayName": 20,
@@ -11683,7 +11683,7 @@
   },
   {
    "_id": "rO46me9ajW7GpY75",
-   "name": "Raffaello the Frogman",
+   "name": "Slick the Frogman",
    "type": "npc",
    "img": "icons/svg/mystery-man.svg",
    "folder": "Bc568hx9sJN3bDk0",
@@ -11740,7 +11740,7 @@
     },
     "morale": 9,
     "alignment": "Chaotic",
-    "biography": "<p>One of four frogmen raised by the Splinterer as his own children. Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
+    "biography": "<p>One of four Tsathoggus-touched frogmen raised by the Splinterer as his own children (names are new; the original ones were a joke). Bloodthirsty man-eaters wallowing in the fountain (room 17).</p><p><strong>HD 1+1</strong>, AC 5, ML 9, SV 16, Chaotic.</p><p><em>Source: The Well of Frogs, p. 26.</em></p>",
     "treasure": "",
     "size": "M",
     "phenotype": "humanoid",
@@ -11796,7 +11796,7 @@
     }
    ],
    "prototypeToken": {
-    "name": "Raffaello the Frogman",
+    "name": "Slick the Frogman",
     "actorLink": true,
     "disposition": -1,
     "displayName": 20,
@@ -12193,7 +12193,7 @@
     },
     "morale": 7,
     "alignment": "Neutral",
-    "biography": "<p>Stooped old brewer of elixirs for the brothel and the Literators. Class changed from magic-user to witch for flavour.</p><p><strong>Witch 1</strong>, AC 9, ML 7, SV 15, Neutral.</p><p><strong>Gear and treasure:</strong> Key to the reinforced door (on a neck chain); poisons, sleeping dust, love philtres, one flask of tear salt.</p><p><em>Source: The Well of Frogs, p. 27.</em></p>",
+    "biography": "<p>Stooped old brewer of elixirs for the brothel and the Scriveners. Class changed from magic-user to witch for flavour.</p><p><strong>Witch 1</strong>, AC 9, ML 7, SV 15, Neutral.</p><p><strong>Gear and treasure:</strong> Key to the reinforced door (on a neck chain); poisons, sleeping dust, love philtres, one flask of tear salt.</p><p><em>Source: The Well of Frogs, p. 27.</em></p>",
     "treasure": "Key to the reinforced door (on a neck chain); poisons, sleeping dust, love philtres, one flask of tear salt.",
     "size": "M",
     "phenotype": "humanoid",
@@ -12769,7 +12769,7 @@
  "journals": [
   {
    "_id": "HWTQkXhwtmVEH0gm",
-   "name": "The Well of Frogs (Fomalhaut, Hyperborea 3e)",
+   "name": "The Well of Frogs (Glourm, Hyperborea 3e)",
    "folder": "0K4n1BIm9qRn95BA",
    "pages": [
     {
@@ -12783,7 +12783,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>The Well of Frogs: Fomalhaut setting, Hyperborea 3e rules</h2><p>A city-square and dungeon adventure for 1st to 2nd level characters by István Boldog-Bernád (E.M.D.T. #83). These journals are condensed referee notes keyed to the printed adventure. Keep your PDF open for the full descriptions, art and handouts.</p><ul><li><strong>Scenes:</strong> Piazza dei Rospi (street level, A to J) and Beneath the Square (rooms 1 to 30). Map pins open the matching journal page.</li><li><strong>Actors:</strong> every NPC and monster, converted to hyp3e. Group monsters roll hit points when you drop a token; named NPCs use the adventure's hit points.</li><li><strong>Roll tables:</strong> street encounters (day and night), rumours, well-shaft features, dungeon wanderers and the Collector's visitors.</li><li><strong>Items:</strong> the new magic items and oddities.</li><li>This conversion is for your own table. The adventure is designated Product Identity, all rights reserved, so don't share the module publicly.</li></ul><p>Start with @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.QctEgRmbmllEKeh9]{Background and Hooks}, then @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.4BeTtnQf1CvjrVbY]{Conversion Notes} for how the rules and setting were changed.</p>"
+      "content": "<h2>The Well of Frogs: Glourm, Fomalhaut, with Hyperborea 3e rules</h2><p>A city-square and dungeon adventure for 1st to 2nd level characters by István Boldog-Bernád (E.M.D.T. #83). These journals are condensed referee notes keyed to the printed adventure. Keep your PDF open for the full descriptions, art and handouts.</p><ul><li><strong>Scenes:</strong> Court of the Sunken Toad (street level, A to J) and Beneath the Square (rooms 1 to 30). Map pins open the matching journal page.</li><li><strong>Actors:</strong> every NPC and monster, converted to hyp3e. Group monsters roll hit points when you drop a token; named NPCs use the adventure's hit points.</li><li><strong>Roll tables:</strong> street encounters (day and night), rumours, well-shaft features, dungeon wanderers and the Collector's visitors.</li><li><strong>Items:</strong> the new magic items and oddities.</li><li>This conversion is for your own table. The adventure is designated Product Identity, all rights reserved, so don't share the module publicly.</li></ul><p>Start with @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.QctEgRmbmllEKeh9]{Background and Hooks}, then @UUID[JournalEntry.HWTQkXhwtmVEH0gm.JournalEntryPage.4BeTtnQf1CvjrVbY]{Conversion Notes} for how the rules and setting were changed.</p>"
      }
     },
     {
@@ -12797,12 +12797,12 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>Background</h2><ul><li>In the Old Quarter of Cassidum lies the Piazza dei Rospi, the Square of the Frogs: a crumbling marble well guarded by four huge bullfrog statues.</li><li>Locals avoid it. Tales say the statues come alive, or that something lurks below. People, mostly unmissed street children, keep vanishing nearby.</li><li>Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggus.</li></ul><h2>Hooks</h2><ul><li><strong>The missing heir.</strong> Widow @UUID[Actor.9Vnf1UEsyybQ5WEs]{Loretta Danarosa} offers 2000 gp for her son Orlando, who sneaked out with his late father's sword to play with the urchins. Her servants scared the urchins off. The clock is running (see room 18).</li><li><strong>The old debt.</strong> Collino \"the Vulture\" calls in a debt: find out whether the Literators' Guild hides a warehouse under the square, loot it and wreck it. Total deniability.</li><li><strong>Tavern open start.</strong> The party drinks at Barking Dog's Tavern, hears one rumour per PC (six at most) and meets 1d3 street encounters. Not ideal for one-shots or passive groups.</li></ul><h2>Hirelings</h2><ul><li>Locals, and anyone who has spent time in Cassidum, won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.</li><li>Recruiting draws attention. Suggest two characters per player.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 2-3.</em></p>"
+      "content": "<h2>Background</h2><ul><li>In the Old Quarter of Glourm lies the Court of the Sunken Toad: a crumbling marble well guarded by four huge bullfrog statues.</li><li>Locals avoid it. Tales say the statues come alive, or that something lurks below. People, mostly unmissed street children, keep vanishing nearby.</li><li>Truth: the well opens into ancient vaults holding a guild warehouse, a wealthy collector's hall, a sleeping undead legion, a wererat's lair and a forgotten temple of Tsathoggus.</li></ul><h2>Hooks</h2><ul><li><strong>The missing heir.</strong> Widow @UUID[Actor.9Vnf1UEsyybQ5WEs]{Loretta Danarosa} offers 2000 gp for her son Orlando, who sneaked out with his late father's sword to play with the urchins. Her servants scared the urchins off. The clock is running (see room 18).</li><li><strong>The old debt.</strong> Collino \"the Vulture\" calls in a debt: find out whether the Scriveners' Circle hides a warehouse under the square, loot it and wreck it. Total deniability.</li><li><strong>Tavern open start.</strong> The party drinks at Barking Dog's Tavern, hears one rumour per PC (six at most) and meets 1d3 street encounters. Not ideal for one-shots or passive groups.</li></ul><h2>Hirelings</h2><ul><li>Locals, and anyone who has spent time in Glourm, won't go near the square. Recruiting works only on a 4 in 6, and only as in a village: non-combatants 80%, light foot 60%, heavy foot 30%, halberdiers 25%, bowmen 20%, crossbowmen 10%; 1d4 per category, no replacements.</li><li>Recruiting draws attention. Suggest two characters per player.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 2-3.</em></p>"
      }
     },
     {
      "_id": "9KgUZsPMhKDA1m2D",
-     "name": "Cassidum Around the Square",
+     "name": "Glourm Around the Square",
      "type": "text",
      "sort": 300,
      "title": {
@@ -12811,7 +12811,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>The quarter</h2><ul><li>Cassidum, City of Cities, chief city of Kassadia, is a shadow of its past: decaying walls, fields of ruins, pasture and orchards inside the old circuit. The inner city still teems.</li><li>Ruined palaces surround the square. Some house reclusive nobles behind walled-up or false windows; others shelter urchins, harlots, beggars and criminals.</li><li>Citizens' homes have barred street windows, except the poorest.</li><li><strong>Cats everywhere.</strong> Not feeding a hungry cat is rude. Harming one in front of witnesses risks the mob (on a negative reaction).</li><li><strong>The guilds</strong> began as trades and are now criminal syndicates. The Overlord, Lorenzo Calvino, plays them against each other and takes a cut through the 'night tax'.</li><li><strong>Literators' Guild:</strong> controls this fringe of its turf from the Millennial Library under the Arcadian Hill. Runs the brothel, the lotus coal trade and the hidden depot.</li><li><strong>Barbers' Guild:</strong> rising rival based in Barbers' Alley, infamous for the Night of the Long Razors, when they wiped out the Chandlers' Guild. Uses the urchins and Plarate as eyes.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 3-4.</em></p>"
+      "content": "<h2>Glourm, the Doom-Laden City</h2><ul><li>Glourm (pop. 12,000) is eccentric and doom-haunted, its people driven by strange passions. Its narrow streets and small markets come alive at night, selling philtres of exclusive dreams and forbidden knowledge.</li><li>Buildings have grown upward on cramped ground; crumbling spires and balconies loom over streets whose layout seems to shift and to hide parts of the city.</li><li>The old patrician triumvirate (Lord Raputo, Lady Azamlarg, Lady Kantedoramis) was deposed by the wizard-tyrant <strong>Tyraxus Targ</strong>, back from a foreign dimension. His children now hold most offices. The militia is ragtag and the walls are crumbling.</li><li>This adventure's quarter is run-down and built over foundations older than the triumvirate (a new detail for this conversion).</li><li>Ruined palaces surround the square. Some house reclusive nobles behind walled-up or false windows; others shelter urchins, harlots, beggars and criminals. Citizens' homes have barred street windows, except the poorest.</li><li><strong>Cats everywhere.</strong> Not feeding a hungry cat is rude. Harming one in front of witnesses risks the mob (on a negative reaction).</li><li><strong>The guilds</strong> began as trades and are now criminal syndicates. Tyraxus Targ plays them against each other and takes a cut through the 'night tax'.</li><li><strong>Scriveners' Circle:</strong> controls this fringe of its turf from the Millennial Library under the Arcadian Hill. Runs the brothel, the lotus coal trade and the hidden depot.</li><li><strong>Shearing Company:</strong> the rising rival, based nearby, infamous for the Night of the Long Razors, when it wiped out the Wickwrights' Guild. Uses the urchins and Plarate as eyes.</li><li>The city's prophecy of doom (an accursed sword sealed in a flying tower in a nearby canyon) is untouched by this adventure and remains a separate hook.</li></ul><p><em>Glourm details follow your Fomalhaut source notes.</em></p><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 3-4.</em></p>"
      }
     },
     {
@@ -12825,7 +12825,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<h2>Setting</h2><ul><li>The adventure stays in <strong>Fomalhaut</strong> as written: Cassidum, Kassadia, Tsathoggus, the guilds, Mur, the Twelve Kingdoms and the Uttermost South. Only the rules are converted.</li><li><strong>Coins:</strong> stats, items and actor sheets use gp, sp and cp, as the system requires. In Kassadia these are the aureus (gp), denarius (sp) and sestertius (cp).</li><li><strong>Demihumans:</strong> Fomalhaut has elves, dwarves and half-orcs, but Hyperborea has no race-as-class. Birte (elf) uses the warlock class; Barking Dog (dwarf) and Orastes (half-orc) use the fighter class. Their races stay as written.</li><li>Room 26 keeps the adventure's better chance for elves to spot the secret door.</li></ul><h2>Rules changes</h2><ul><li><strong>AC:</strong> the adventure's descending AC is used as is. DR is left at 0; add armour DR if you use it.</li><li><strong>Fighting Ability:</strong> classed NPCs use their hyp3e class table. Monsters use FA equal to their Hit Dice (½ HD and 0-level = FA 0). Fixed to-hit bonuses (magic weapons, +1 to hit) are on each attack item's attack modifier.</li><li><strong>Saving throws:</strong> base = the adventure's SV. Classed NPCs get their class's category bonuses (for example, fighters 2 better vs. death and transformation). Monsters use the same number in every category.</li><li><strong>Three NPCs have no SV in the adventure</strong> (Muglav, Basileo, Baldassare). I set comparable values (13, 13, 12). Check them.</li><li><strong>Saving throw types:</strong> poison and death become death; spells and magic become sorcery; breath and traps become avoidance; paralysis, polymorph and petrification become transformation; wands become device.</li><li><strong>Damage</strong> keeps the adventure's dice, which preserves its balance, rather than Hyperborea weapon tables.</li><li><strong>Not set because the adventure gives no value:</strong> movement (left at the system default of 40), monster XP, and the S&amp;W fighter 'attack up to 3 HD of foes' rule, which was dropped.</li><li><strong>Spells</strong> are recorded as a feature on each caster using the adventure's spell names. Swap in hyp3e spell items from your compendium if you have them.</li><li><strong>Alignment</strong> keeps the adventure's Lawful, Neutral or Chaotic. Hyperborea's good/evil split isn't given.</li></ul><p>All chances keep the adventure's 'X:Y' notation, read as X in Y.</p>"
+      "content": "<h2>Setting: Glourm, Fomalhaut</h2><ul><li>Relocated from Glourm (Drifting Lands) to <strong>Glourm</strong> in Fomalhaut, following your conversion document. The square is now the <strong>Court of the Sunken Toad</strong>.</li><li><strong>Tsathoggus</strong> is unchanged: he belongs to Fomalhaut's own pantheon.</li><li><strong>Factions:</strong> Overlord Lorenzo Calvino becomes Tyraxus Targ; the Literators' Guild becomes the Scriveners' Circle; the Barbers' Guild becomes the Shearing Company; the destroyed Chandlers' Guild becomes the Wickwrights' Guild. The Millennial Library and the night tax are unchanged.</li><li><strong>Coins:</strong> Kassadian coin names are gone. Treasure is in gp, sp and cp, the coins the hyp3e system tracks (1 aureus = 1 gp).</li><li><strong>Races</strong> use only Hyperborea peoples placed in Fomalhaut: Birte is an Amazon (warlock class, in place of the elf) bound for Propyla; Barking Dog is a Kimmerian; Orastes is a half-blood Pict; Brigid Boru is a Kelt from Pentastadion; Tharkand is a Viking prince from the Isles of Rik.</li><li><strong>Replacements:</strong> Jacopo's caged fairy is now a mi-go in a stasis cage; the shrine of Cloacina is a shrine to an unnamed sewer-spirit; the frogmen have new names (Gullet, Wart, Bloat, Slick); Muglav comes from an unnamed distant city-state; tear salt no longer names Mur.</li><li><strong>Kept as written:</strong> the Golden Calf cult, Viza the mermaid, the giant frogs and bullfrog, the lotus coal from the Uttermost South, the Millennial Library and all traps, treasure and puzzles.</li></ul><h2>Rules changes</h2><ul><li><strong>AC:</strong> the adventure's descending AC is used as is. DR is left at 0; add armour DR if you use it.</li><li><strong>Fighting Ability:</strong> classed NPCs use their hyp3e class table. Monsters use FA equal to their Hit Dice (½ HD and 0-level = FA 0). Fixed to-hit bonuses (magic weapons, +1 to hit) are on each attack item's attack modifier.</li><li><strong>Saving throws:</strong> base = the adventure's SV. Classed NPCs get their class's category bonuses (for example, fighters 2 better vs. death and transformation). Monsters use the same number in every category.</li><li><strong>Three NPCs have no SV in the adventure</strong> (Muglav, Basileo, Baldassare). I set comparable values (13, 13, 12). Check them.</li><li><strong>Saving throw types:</strong> poison and death become death; spells and magic become sorcery; breath and traps become avoidance; paralysis, polymorph and petrification become transformation; wands become device.</li><li><strong>Damage</strong> keeps the adventure's dice, which preserves its balance, rather than Hyperborea weapon tables.</li><li><strong>Monster statistics</strong> still use the adventure's numbers. Your conversion document calls for Hyperborea Referee's Manual stat blocks (for example the giant toad for the giant frogs); those aren't in this build yet.</li><li><strong>Not set because the adventure gives no value:</strong> movement (left at the system default of 40), monster XP, and the S&amp;W fighter 'attack up to 3 HD of foes' rule, which was dropped.</li><li><strong>Spells</strong> are recorded as a feature on each caster using the adventure's spell names. Swap in hyp3e spell items from your compendium if you have them.</li><li><strong>Alignment</strong> keeps the adventure's Lawful, Neutral or Chaotic. Hyperborea's good/evil split isn't given.</li></ul><p>All chances keep the adventure's 'X:Y' notation, read as X in Y.</p>"
      }
     }
    ],
@@ -12907,7 +12907,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>@UUID[Actor.cfpO4roVXYXx4gBb]{Plarate the Philosopher} sits on a barrel and teaches through questions.</li><li>He is a Barbers' Guild informer, watching the square and quietly turning people against the Literators.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 7.</em></p>"
+      "content": "<ul><li>@UUID[Actor.cfpO4roVXYXx4gBb]{Plarate the Philosopher} sits on a barrel and teaches through questions.</li><li>He is a Shearing Company informer, watching the square and quietly turning people against the Scriveners.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 7.</em></p>"
      }
     },
     {
@@ -12949,7 +12949,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>@UUID[Actor.ADmoYSNq6mvJIcXI]{Birte} runs from two @UUID[Actor.HGXaP0guXjsDeIDA]{Slaver}. She was being delivered to a lecherous noble.</li><li>She wants the harbour and a ship north.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 7.</em></p>"
+      "content": "<ul><li>@UUID[Actor.ADmoYSNq6mvJIcXI]{Birte} runs from two @UUID[Actor.HGXaP0guXjsDeIDA]{Slaver}. She was being delivered to a lecherous noble.</li><li>She wants passage to the northern port of Propyla.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 7.</em></p>"
      }
     },
     {
@@ -13033,7 +13033,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>@UUID[Actor.EZTMgILboK9kpTyl]{Novice Assassin} (Literators 1-3, Barbers 4-6) mistakes a PC for his mark.</li><li>Shoots from range unless the target is alone.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 9.</em></p>"
+      "content": "<ul><li>@UUID[Actor.EZTMgILboK9kpTyl]{Novice Assassin} (Scriveners 1-3, Shearing Company 4-6) mistakes a PC for his mark.</li><li>Shoots from range unless the target is alone.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 9.</em></p>"
      }
     },
     {
@@ -13089,7 +13089,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>@UUID[Actor.ob5dZAPxDT9o4X8o]{Batros the Smuggler} sells powders and salves from under his cloak.</li><li>1 in 2 he has 1d2 bottles of @UUID[Item.ueuiiIOaUhjcmvX3]{Tear Salt} at 100 gp. His other 'elixirs' (20 gp a dose) do nothing.</li><li>1 in 6 the deal is spotted by 4d4 @UUID[Actor.It17VHkmIyjsDAqT]{Literators' Guild Thug}. They beat buyers half to death and rob them, but won't necessarily kill.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 10.</em></p>"
+      "content": "<ul><li>@UUID[Actor.ob5dZAPxDT9o4X8o]{Batros the Smuggler} sells powders and salves from under his cloak.</li><li>1 in 2 he has 1d2 bottles of @UUID[Item.ueuiiIOaUhjcmvX3]{Tear Salt} at 100 gp. His other 'elixirs' (20 gp a dose) do nothing.</li><li>1 in 6 the deal is spotted by 4d4 @UUID[Actor.It17VHkmIyjsDAqT]{Scriveners' Circle Thug}. They beat buyers half to death and rob them, but won't necessarily kill.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 10.</em></p>"
      }
     },
     {
@@ -13199,7 +13199,7 @@
   },
   {
    "_id": "rmRbRJL06tcKyyK8",
-   "name": "WoF: Piazza dei Rospi",
+   "name": "WoF: Court of the Sunken Toad",
    "folder": "0K4n1BIm9qRn95BA",
    "pages": [
     {
@@ -13227,12 +13227,12 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Four-storey ruin with a columned façade; a fragment of an old inscription survives (p. 13).</li><li>Home of the orphan gang: @UUID[Actor.Ld4YG3Ab8hNPC3bw]{Pablo} (Barbers' Guild errand boy) plus 1d4x5 @UUID[Actor.TbtCGIIZpOZtvZmD]{Street Urchin}. Very distrustful; they live by robbery and petty burglary.</li><li>Win their trust and they tell of the child-stealing 'Splinterer' who prowls on some nights. Orlando tried to fight him, lost and hasn't been seen since.</li><li>They know 1d3+1 rumours.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 13.</em></p>"
+      "content": "<ul><li>Four-storey ruin with a columned façade; a fragment of an old inscription survives (p. 13).</li><li>Home of the orphan gang: @UUID[Actor.Ld4YG3Ab8hNPC3bw]{Pablo} (Shearing Company errand boy) plus 1d4x5 @UUID[Actor.TbtCGIIZpOZtvZmD]{Street Urchin}. Very distrustful; they live by robbery and petty burglary.</li><li>Win their trust and they tell of the child-stealing 'Splinterer' who prowls on some nights. Orlando tried to fight him, lost and hasn't been seen since.</li><li>They know 1d3+1 rumours.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 13.</em></p>"
      }
     },
     {
      "_id": "Dmh2x4ytgFO9DXHt",
-     "name": "C. Shrine of Cloacina",
+     "name": "C. Shrine of the Sewer-Spirit",
      "type": "text",
      "sort": 300,
      "title": {
@@ -13241,7 +13241,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Stairs under broken arches lead to an oval chamber below street level. Drain channels meet in a 3 ft drain plunging deep down (to room 15).</li><li>A statue of Cloacina, goddess of sewers, amid candles and incense that barely mask the reek.</li><li>1 in 3 @UUID[Actor.IW8rHr5SZPs3CfRQ]{Beatrice, Priestess of Cloacina} is present.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 14.</em></p>"
+      "content": "<ul><li>Stairs under broken arches lead to an oval chamber below street level. Drain channels meet in a 3 ft drain plunging deep down (to room 15).</li><li>A statue of an unnamed sewer-spirit amid candles and incense that barely mask the reek.</li><li>1 in 3 @UUID[Actor.IW8rHr5SZPs3CfRQ]{Beatrice, Priestess of the Sewer-Spirit} is present.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 14.</em></p>"
      }
     },
     {
@@ -13269,7 +13269,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Round tavern built in an old fighting pit around a central bar; drinks come up from the cellar.</li><li>Owner @UUID[Actor.2u7kEUHXbxyHfbO4]{Barking Dog}, a former gladiator, friendly with the Literators but independent.</li><li>The cellar kennel holds 3 @UUID[Actor.z4B1aOePhCNP5Iin]{Fighting Dog}. A locked iron trapdoor there opens onto the spiral stairs (room 6) down to the Collector.</li><li>He opens it for 500 gp. The key never leaves him.</li><li>Best place to start any hook.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 15.</em></p>"
+      "content": "<ul><li>Round tavern built in an old fighting pit around a central bar; drinks come up from the cellar.</li><li>Owner @UUID[Actor.2u7kEUHXbxyHfbO4]{Barking Dog}, a former gladiator, friendly with the Scriveners but independent.</li><li>The cellar kennel holds 3 @UUID[Actor.z4B1aOePhCNP5Iin]{Fighting Dog}. A locked iron trapdoor there opens onto the spiral stairs (room 6) down to the Collector.</li><li>He opens it for 500 gp. The key never leaves him.</li><li>Best place to start any hook.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 15.</em></p>"
      }
     },
     {
@@ -13297,7 +13297,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>A grimy brothel in a ruined palace courtyard, owned by the Literators' Guild.</li><li>The women share a rumour for a tip (1d4+1 known). Pressed, they mention Busty Rosa, a top earner who threw herself down the well three months ago after her child vanished.</li><li>Four legbreakers ensure everyone pays: @UUID[Actor.hRsBzfoIqT5QbjFh]{Alcino (Brothel Legbreaker)}, @UUID[Actor.43bQDEWTpWdrKRwn]{Bastian (Brothel Legbreaker)}, @UUID[Actor.rRtyYIoRcrFnGqcy]{Noxor (Brothel Legbreaker)}, @UUID[Actor.jfO8LdLLzodAmdfk]{Quintus (Brothel Legbreaker)}. Too many questions marks you as a Barbers' spy.</li><li>Cellar stairs lead down to room 22.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 15.</em></p>"
+      "content": "<ul><li>A grimy brothel in a ruined palace courtyard, owned by the Scriveners' Circle.</li><li>The women share a rumour for a tip (1d4+1 known). Pressed, they mention Busty Rosa, a top earner who threw herself down the well three months ago after her child vanished.</li><li>Four legbreakers ensure everyone pays: @UUID[Actor.hRsBzfoIqT5QbjFh]{Alcino (Brothel Legbreaker)}, @UUID[Actor.43bQDEWTpWdrKRwn]{Bastian (Brothel Legbreaker)}, @UUID[Actor.rRtyYIoRcrFnGqcy]{Noxor (Brothel Legbreaker)}, @UUID[Actor.jfO8LdLLzodAmdfk]{Quintus (Brothel Legbreaker)}. Too many questions marks you as a Shearing Company spy.</li><li>Cellar stairs lead down to room 22.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 15.</em></p>"
      }
     },
     {
@@ -13325,7 +13325,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Long stairs that lead nowhere, crowded with addicts smoking coal from the black lotus tree. See @UUID[Item.Wqv2SVFAW3ABt1T7]{Lotus Coal (dose)}.</li><li>@UUID[Actor.ePxpUpOBBQFxBa2N]{Dottore Carbone} sells at the top in a beaked plague mask: first dose 10 gp, 3d4 doses on him. Addicts will pay anything or do anything for more. The Literators hold the import monopoly.</li><li>1d6x5 charcoalers present (@UUID[Actor.VqrJ6gJKabqZbyGl]{Drunk / Servant (0-level)}); every tenth is a levelled NPC. 1 in 3 is sober enough to share 1d2 rumours, and they gladly help for a fresh dose.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 16.</em></p>"
+      "content": "<ul><li>Long stairs that lead nowhere, crowded with addicts smoking coal from the black lotus tree. See @UUID[Item.Wqv2SVFAW3ABt1T7]{Lotus Coal (dose)}.</li><li>@UUID[Actor.ePxpUpOBBQFxBa2N]{Dottore Carbone} sells at the top in a beaked plague mask: first dose 10 gp, 3d4 doses on him. Addicts will pay anything or do anything for more. The Scriveners hold the import monopoly.</li><li>1d6x5 charcoalers present (@UUID[Actor.VqrJ6gJKabqZbyGl]{Drunk / Servant (0-level)}); every tenth is a levelled NPC. 1 in 3 is sober enough to share 1d2 rumours, and they gladly help for a fresh dose.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 16.</em></p>"
      }
     },
     {
@@ -13435,7 +13435,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Gilded tapestries, antique and modern statues, an overflowing bookcase, cages of exotic beasts and people.</li><li>@UUID[Actor.IDMlXrgLCdHyHRvM]{Aida Farnese, the Collector} lounges on couches, reading, served by six @UUID[Actor.DNHczLQrWDyBodHe]{Collector's Servant} and guarded by four @UUID[Actor.W3cwf07U9R5h6dvh]{Man-Headed Lion Statue}.</li><li>Capricious, short-tempered, hungry for the beautiful and strange. She may bid for a PC with CH 16+ or another unique trait. Refusal can turn into threats.</li><li>She prefers business to bloodshed. Disturbers get mercy only for good reason; thieves die or join the collection.</li><li><strong>Portable valuables:</strong> about 30,000 gp in art, curios and beasts (the whole collection is worth more).</li><li><strong>Ready cash:</strong> small chest of 2000 gp and a purse of 20 pearls (500 gp each).</li><li><strong>Decoy chest:</strong> large metal chest half-hidden behind statues. Complex lock with a poisoned blade trap (attacks as 2 HD, 1d3 + poison). Inside is a small chest that is really a @UUID[Actor.Yr5n0JxBKxyrzs1b]{Mimic}.</li><li><strong>Real chest:</strong> under the floor tiles beneath the decoy, with the same lock and trap. Aida's key opens both. Holds 9000 gp, a diamond diadem (10,000 gp), jewellery (2200 gp), a mirror of life trapping, a crystal ball and a flying carpet.</li><li>Behind a tapestry of proudly marching Kassadian armies: concealed stairs down.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 22.</em></p>"
+      "content": "<ul><li>Gilded tapestries, antique and modern statues, an overflowing bookcase, cages of exotic beasts and people.</li><li>@UUID[Actor.IDMlXrgLCdHyHRvM]{Aida Farnese, the Collector} lounges on couches, reading, served by six @UUID[Actor.DNHczLQrWDyBodHe]{Collector's Servant} and guarded by four @UUID[Actor.W3cwf07U9R5h6dvh]{Man-Headed Lion Statue}.</li><li>Capricious, short-tempered, hungry for the beautiful and strange. She may bid for a PC with CH 16+ or another unique trait. Refusal can turn into threats.</li><li>She prefers business to bloodshed. Disturbers get mercy only for good reason; thieves die or join the collection.</li><li><strong>Portable valuables:</strong> about 30,000 gp in art, curios and beasts (the whole collection is worth more).</li><li><strong>Ready cash:</strong> small chest of 2000 gp and a purse of 20 pearls (500 gp each).</li><li><strong>Decoy chest:</strong> large metal chest half-hidden behind statues. Complex lock with a poisoned blade trap (attacks as 2 HD, 1d3 + poison). Inside is a small chest that is really a @UUID[Actor.Yr5n0JxBKxyrzs1b]{Mimic}.</li><li><strong>Real chest:</strong> under the floor tiles beneath the decoy, with the same lock and trap. Aida's key opens both. Holds 9000 gp, a diamond diadem (10,000 gp), jewellery (2200 gp), a mirror of life trapping, a crystal ball and a flying carpet.</li><li>Behind a tapestry of proudly marching ancient armies: concealed stairs down.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 22.</em></p>"
      }
     },
     {
@@ -13575,7 +13575,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child or a halfling. A skeleton beside it holds a chalice.</li><li>A translucent woman in white appears and asks visitors to drink the dripping water from the cup.</li><li>A drinker makes a sorcery saving throw or falls hopelessly in love and refuses to leave. They also make a death saving throw or a wasting disease kills them in 1d4+1 days.</li><li>She never attacks and fades if threatened. Her lovers will defend her honour even against friends.</li><li><strong>Stair trap:</strong> mid-way down, rows of 1d4+1 blades spring out at foot height (each attacks as 1 HD, 1d4 hp). A protruding stone at the bottom (by 16) disarms it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 25.</em></p>"
+      "content": "<ul><li>Vaulted chamber stinking of sewage dripping from a hole in the ceiling (from C). A narrow drain fits only a child. A skeleton beside it holds a chalice.</li><li>A translucent woman in white appears and asks visitors to drink the dripping water from the cup.</li><li>A drinker makes a sorcery saving throw or falls hopelessly in love and refuses to leave. They also make a death saving throw or a wasting disease kills them in 1d4+1 days.</li><li>She never attacks and fades if threatened. Her lovers will defend her honour even against friends.</li><li><strong>Stair trap:</strong> mid-way down, rows of 1d4+1 blades spring out at foot height (each attacks as 1 HD, 1d4 hp). A protruding stone at the bottom (by 16) disarms it.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 25.</em></p>"
      }
     },
     {
@@ -13603,7 +13603,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>A great dark-stone fountain; four upturned frog heads now barely trickle into murky, algae-choked water.</li><li>Four frogmen wallow in it, raised by the Splinterer as his children: @UUID[Actor.mJSGfm83jkFULzyo]{Donatello the Frogman}, @UUID[Actor.wwTiUrV3g3OwK6aA]{Leonardo the Frogman}, @UUID[Actor.K5Njni5Wdce5c0RV]{Michelangelo the Frogman}, @UUID[Actor.rO46me9ajW7GpY75]{Raffaello the Frogman}. They love human flesh.</li><li>Pressing an eye on one frog head drains the basin, and its floor sinks into a spiral stair.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 26.</em></p>"
+      "content": "<ul><li>A great dark-stone fountain; four upturned frog heads now barely trickle into murky, algae-choked water.</li><li>Four Tsathoggus-touched frogmen wallow in it, raised by the Splinterer as his children: @UUID[Actor.mJSGfm83jkFULzyo]{Gullet the Frogman}, @UUID[Actor.wwTiUrV3g3OwK6aA]{Wart the Frogman}, @UUID[Actor.K5Njni5Wdce5c0RV]{Bloat the Frogman}, @UUID[Actor.rO46me9ajW7GpY75]{Slick the Frogman}. They love human flesh.</li><li>Pressing an eye on one frog head drains the basin, and its floor sinks into a spiral stair.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 26.</em></p>"
      }
     },
     {
@@ -13673,7 +13673,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>Candlelit cellar under the brothel (G): shelves of bottles, a small alchemy corner, a straw bed.</li><li>@UUID[Actor.EhEX9I8tOKeKhmiY]{The Hag} brews for the harlots and the Literators: poisons, sleeping dust, love philtres and one flask of @UUID[Item.ueuiiIOaUhjcmvX3]{Tear Salt}.</li><li>The reinforced door deeper in is always locked. She wears the key.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 27.</em></p>"
+      "content": "<ul><li>Candlelit cellar under the brothel (G): shelves of bottles, a small alchemy corner, a straw bed.</li><li>@UUID[Actor.EhEX9I8tOKeKhmiY]{The Hag} brews for the harlots and the Scriveners: poisons, sleeping dust, love philtres and one flask of @UUID[Item.ueuiiIOaUhjcmvX3]{Tear Salt}.</li><li>The reinforced door deeper in is always locked. She wears the key.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 27.</em></p>"
      }
     },
     {
@@ -13715,7 +13715,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>The Literators' secret warehouse: neat chests stamped with the guild seal holding textiles, spirits and other goods (about 700 gp).</li><li>An iron-bound locked chest by the east wall releases poison dust in a 10 ft circle when opened. Inside: 1d4x10 doses of @UUID[Item.Wqv2SVFAW3ABt1T7]{Lotus Coal (dose)}, 3000 gp, a gem ring (500 gp) and a scroll of fireball.</li><li>This is the target of the 'old debt' hook.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
+      "content": "<ul><li>The Scriveners' secret warehouse: neat chests stamped with the guild seal holding textiles, spirits and other goods (about 700 gp).</li><li>An iron-bound locked chest by the east wall releases poison dust in a 10 ft circle when opened. Inside: 1d4x10 doses of @UUID[Item.Wqv2SVFAW3ABt1T7]{Lotus Coal (dose)}, 3000 gp, a gem ring (500 gp) and a scroll of fireball.</li><li>This is the target of the 'old debt' hook.</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
      }
     },
     {
@@ -13729,7 +13729,7 @@
      },
      "text": {
       "format": 1,
-      "content": "<ul><li>West door padlocked and chained. Inside, frescoes ground to powder.</li><li>The east secret door is easier to find because of the missing plaster (4 in 6; elves 5 in 6).</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
+      "content": "<ul><li>West door padlocked and chained. Inside, frescoes ground to powder.</li><li>The east secret door is easier to find because of the missing plaster (4 in 6).</li></ul><p class=\"wof-ref\"><em>Source: The Well of Frogs, p. 28.</em></p>"
      }
     },
     {
@@ -14392,8 +14392,8 @@
     {
      "_id": "nkSdOoYhwHaea64r",
      "type": "text",
-     "name": "The Barbers' Guild wants the square from the Literators. (True)",
-     "description": "The Barbers' Guild wants the square from the Literators. <em>(True)</em>",
+     "name": "The Shearing Company wants the square from the Scriveners. (True)",
+     "description": "The Shearing Company wants the square from the Scriveners. <em>(True)</em>",
      "range": [
       4,
       4
@@ -14418,8 +14418,8 @@
     {
      "_id": "yYFYeg7hc5HENa9w",
      "type": "text",
-     "name": "The Literators keep a secret warehouse under the square. (True)",
-     "description": "The Literators keep a secret warehouse under the square. <em>(True)</em>",
+     "name": "The Scriveners keep a secret warehouse under the square. (True)",
+     "description": "The Scriveners keep a secret warehouse under the square. <em>(True)</em>",
      "range": [
       6,
       6
@@ -14470,8 +14470,8 @@
     {
      "_id": "kJiSrx0qA5R7ucpG",
      "type": "text",
-     "name": "The Overlord keeps a little building nearby for 'chats' with powerful enemies. (Who knows?)",
-     "description": "The Overlord keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>",
+     "name": "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. (Who knows?)",
+     "description": "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>",
      "range": [
       10,
       10
@@ -15143,8 +15143,8 @@
     {
      "_id": "IdGHIzdXzYRBIAkb",
      "type": "text",
-     "name": "Jovial Jacopo with two Jacopo's Bodyguard, bringing Tharkand, Northman Prince in chains and a Caged Sprite in a locked c",
-     "description": "@UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} with two @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard}, bringing @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Northman Prince} in chains and a @UUID[Actor.m4nC5BoErlwb6zDj]{Caged Sprite} in a locked cage.",
+     "name": "Jovial Jacopo with two Jacopo's Bodyguard, bringing Tharkand, Viking Prince in chains and a Mi-Go Specimen (Stasis Cage)",
+     "description": "@UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} with two @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard}, bringing @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Viking Prince} in chains and a @UUID[Actor.m4nC5BoErlwb6zDj]{Mi-Go Specimen (Stasis Cage)}.",
      "range": [
       3,
       3
@@ -15173,7 +15173,7 @@
  "scenes": [
   {
    "_id": "pK9DXyFtdzeRDTnw",
-   "name": "WoF: Piazza dei Rospi",
+   "name": "WoF: Court of the Sunken Toad",
    "folder": "0sqEzefavCRNynss",
    "navigation": true,
    "sort": 100,

@@ -1,6 +1,6 @@
 # The Well of Frogs (Hyperborea 3e)
 
-A Foundry VTT module that converts *The Well of Frogs* (E.M.D.T. #83, by István Boldog-Bernád) to the Hyperborea 3rd Edition (`hyp3e`) rules. The adventure keeps its Fomalhaut setting: Cassidum, Kassadia and Tsathoggus.
+A Foundry VTT module that converts *The Well of Frogs* (E.M.D.T. #83, by István Boldog-Bernád) to the Hyperborea 3rd Edition (`hyp3e`) rules, relocated to Glourm in Gabor Lux's Fomalhaut. The square is the Court of the Sunken Toad; Tsathoggus stays as written.
 
 **Personal use only. Keep this repo private.** See [NOTICE.md](NOTICE.md). The journals are condensed referee notes with page references, not the adventure's text, so you still need your copy of the book.
 
@@ -16,8 +16,8 @@ Because the repo is private, Foundry can't install it from the manifest URL with
 Enable the module in a hyp3e world. As GM, accept the import prompt. To restore deleted content later, use **Configure Settings → The Well of Frogs → Import / Restore**.
 
 ## Contents
-- **86 actors** in folders: Street Encounters, Piazza dei Rospi, Dungeon Wanderers, Beneath the Square and The Collector's Visitors.
-- **4 journals**, 70 pages: introduction and conversion notes, street encounters, Piazza A to J, dungeon rooms 1 to 30.
+- **86 actors** in folders: Street Encounters, Court of the Sunken Toad, Dungeon Wanderers, Beneath the Square and The Collector's Visitors.
+- **4 journals**, 70 pages: introduction and conversion notes, street encounters, the Court of the Sunken Toad (A to J), dungeon rooms 1 to 30.
 - **6 roll tables**: day and night street encounters, rumours, well-shaft features, dungeon wanderers and the Collector's visitors.
 - **9 items**: Fasces of Frogs, Ring of Frogs, the Aristocrat's Ring (unidentified), Golden Rose, Tear Salt, Lotus Coal, Phantom Fungus, Silver Thimble of Fresh Air and the Danarosa Long Sword +1.
 - **2 scenes** with map pins that open the matching journal page.

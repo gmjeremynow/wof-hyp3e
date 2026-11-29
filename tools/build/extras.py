@@ -5,7 +5,7 @@ ITEMS = [
          desc="<p>A bundle of rods radiating strong evil magic, prize of the frog-warlord's tomb.</p><ul>"
               "<li>The bearer can speak with frogs and other amphibians and gets +2 on reaction checks with them.</li>"
               "<li>Commands 2d6 frogs or amphibians totally. Those of under 5 HD get no saving throw; those of 5 HD or more do.</li>"
-              "<li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Cassidum for it.</p>"),
+              "<li>The bearer can breathe underwater.</li></ul><p>Muglav, cleric of Tsathoggus, has come to Glourm for it.</p>"),
     dict(key="ring-of-frogs", name="Ring of Frogs", type="item", page=29,
          desc="<p>Lets the wearer turn into a giant frog for up to 1d6+1 hours each day. They keep their own hit points and mind.</p><p>Found on the altar in the Temple of Tsathoggus (30).</p>"),
     dict(key="aristo-ring", name="The Aristocrat's Ring", type="item", page=7, realName="Cursed Ring of Delusion",
@@ -14,11 +14,11 @@ ITEMS = [
     dict(key="golden-rose", name="Golden Rose", type="item", page=8, cost="1 gp",
          desc="<p>A beautiful gold-coloured rose sold by Flora for 1 gp.</p><p>While the keeper holds it, they get +2 on all saving throws, until the rose wilts after 1d3 days.</p>"),
     dict(key="tear-salt", name="Tear Salt", type="item", page=10, cost="100 gp",
-         desc="<p>A rare salve-salt from Mur.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p>"),
+         desc="<p>A rare salve-salt from distant lands.</p><ul><li>Poured on a wound: heals 1d3+1 hp.</li><li>Applied right after poisoning: +4 on the saving throw.</li></ul><p>Sold by Batros the smuggler and kept by the Hag.</p>"),
     dict(key="lotus-coal", name="Lotus Coal (dose)", type="item", page=16, cost="10 gp (first dose)",
-         desc="<p>Charcoal from the black lotus tree, shipped to Cassidum from the Uttermost South. Smoked for strange dreams and visions.</p>"
+         desc="<p>Charcoal from the black lotus tree, shipped to Glourm from the Uttermost South. Smoked for strange dreams and visions.</p>"
               "<p>Highly addictive: death saving throw at −2 or become dependent. Addicts' eyes cloud with grey-black cataracts and they think only of the next dose, paying or doing anything for it.</p>"
-              "<p>The Literators' Guild holds the import monopoly.</p>"),
+              "<p>The Scriveners' Circle holds the import monopoly.</p>"),
     dict(key="phantom-fungus", name="Phantom Fungus", type="item", page=17,
          desc="<p>Grey-blue capped mushrooms with thick stems growing in the dungeon's corners.</p><p>Eating it causes ghostly hallucinations; a failed death saving throw means death within 1d4 hours.</p>"),
     dict(key="air-thimble", name="Silver Thimble of Fresh Air", type="item", page=19,
@@ -49,13 +49,13 @@ table("rumours", "WoF: Local Rumours", "1d20", [
     (1, 1, "The well hides a way into the dungeons under the city. <em>(True)</em>"),
     (2, 2, "The frog statues come alive at night and drag people down. <em>(False)</em>"),
     (3, 3, "Some dark power sleeps inside the frog statues. <em>(True)</em>"),
-    (4, 4, "The Barbers' Guild wants the square from the Literators. <em>(True)</em>"),
+    (4, 4, "The Shearing Company wants the square from the Scriveners. <em>(True)</em>"),
     (5, 5, "Thieves and killers spread the scary stories on purpose. <em>(False; they don't, though the bad name suits them.)</em>"),
-    (6, 6, "The Literators keep a secret warehouse under the square. <em>(True)</em>"),
+    (6, 6, "The Scriveners keep a secret warehouse under the square. <em>(True)</em>"),
     (7, 7, "Passages thousands of years old lie deep below. <em>(True)</em>"),
     (8, 8, "The charcoal smokers can see the future or find hidden things. <em>(False)</em>"),
     (9, 9, "Some eccentric keeps a luxurious suite deep down in the dungeons. <em>(True)</em>"),
-    (10, 10, "The Overlord keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>"),
+    (10, 10, "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>"),
     (11, 11, "The Golden Calf cultists threw a man into the well. <em>(Partly: he attacked the idol and fell in while being chased.)</em>"),
     (12, 12, "One of the brothel girls is a noble's long-lost daughter. <em>(False)</em>"),
     (13, 13, "The urchins sometimes throw one of their own down the well. <em>(False)</em>"),
@@ -102,7 +102,7 @@ table("dungeon", "WoF: Dungeon Wandering Monsters", "1d20", [
 table("visitors", "WoF: The Collector's Visitors", "1d4", [
     (1, 1, "[[a:baldassare]], hoping to trade a ring of telekinesis for scrolls of 3rd-level spells."),
     (2, 2, "[[a:brigid]], selling the last copy of a ruby-bound codex saved from a burning cloister."),
-    (3, 3, "[[a:jacopo]] with two [[a:jacopo-guard]], bringing [[a:tharkand]] in chains and a [[a:fairy]] in a locked cage."),
+    (3, 3, "[[a:jacopo]] with two [[a:jacopo-guard]], bringing [[a:tharkand]] in chains and a [[a:fairy]]."),
     (4, 4, "[[a:orastes]], come to sell the horn of blasting."),
 ], "Only on a receiving day (1 in 6), and then 2 in 3 that 1d4 visitors are present.")
 

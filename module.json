@@ -1,8 +1,8 @@
 {
   "id": "wof-hyp3e",
   "title": "The Well of Frogs (Hyperborea 3e)",
-  "description": "Personal-use conversion of The Well of Frogs (E.M.D.T. #83, István Boldog-Bernád) to the Hyperborea 3rd Edition rules, keeping the adventure's Fomalhaut setting (Cassidum, Kassadia, Tsathoggus). Includes NPC and monster actors, condensed referee journals, roll tables, magic items and two keyed map scenes. Requires your own copy of the adventure.",
-  "version": "0.2.0",
+  "description": "Personal-use conversion of The Well of Frogs (E.M.D.T. #83, István Boldog-Bernád) to the Hyperborea 3rd Edition rules, relocated to Glourm in Gabor Lux's Fomalhaut. Includes NPC and monster actors, condensed referee journals, roll tables, magic items and two keyed map scenes. Requires your own copy of the adventure.",
+  "version": "0.3.0",
   "authors": [
     {
       "name": "GM Jeremy",
@@ -11,7 +11,7 @@
   ],
   "url": "https://github.com/gmjeremynow/wof-hyp3e",
   "manifest": "https://github.com/gmjeremynow/wof-hyp3e/releases/latest/download/module.json",
-  "download": "https://github.com/gmjeremynow/wof-hyp3e/releases/download/v0.2.0/module.zip",
+  "download": "https://github.com/gmjeremynow/wof-hyp3e/releases/download/v0.3.0/module.zip",
   "bugs": "https://github.com/gmjeremynow/wof-hyp3e/issues",
   "changelog": "https://github.com/gmjeremynow/wof-hyp3e/blob/main/CHANGELOG.md",
   "readme": "https://github.com/gmjeremynow/wof-hyp3e/blob/main/README.md",

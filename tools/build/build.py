@@ -216,7 +216,7 @@ def scene(key, name, src, w, h, notes, sort):
 pz_notes = [note("pz", "piazza", k, x, y, PNAME[("piazza", k)].split(".")[0]) for k, (x, y) in extras.PIAZZA_NOTES.items()]
 dg_notes = [note("dg", "dungeon", k, x, y, k[1:], DS) for k, (x, y) in extras.DUNGEON_NOTES.items()]
 dg_notes += [note("dgp", "piazza", k, x, y, k, DS) for k, (x, y) in extras.DUNGEON_PIAZZA_NOTES.items()]
-SCENES = [scene("piazza", "WoF: Piazza dei Rospi", f"modules/{MOD}/assets/maps/piazza-dei-rospi.webp", pz.width, pz.height, pz_notes, 100),
+SCENES = [scene("piazza", "WoF: Court of the Sunken Toad", f"modules/{MOD}/assets/maps/piazza-dei-rospi.webp", pz.width, pz.height, pz_notes, 100),
           scene("dungeon", "WoF: Beneath the Square", f"modules/{MOD}/assets/maps/beneath-the-square.webp", dg.width, dg.height, dg_notes, 200)]
 
 content = {"module": MOD, "version": "0.1.0", "folders": FOLDERS, "items": ITEMS, "actors": ACTORS,

@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.3.0
+- Relocated to Glourm (Fomalhaut) per the campaign conversion document. The square is now the Court of the Sunken Toad; the module keeps the title The Well of Frogs.
+- Factions: Tyraxus Targ (was Lorenzo Calvino), Scriveners' Circle (Literators' Guild), Shearing Company (Barbers' Guild), Wickwrights' Guild (Chandlers' Guild).
+- Hyperborea peoples only: Birte is an Amazon bound for Propyla, Barking Dog a Kimmerian, Orastes a half-blood Pict, Brigid Boru a Kelt from Pentastadion, Tharkand a Viking prince of the Isles of Rik.
+- Jacopo's caged fairy is now a mi-go in a stasis cage; Cloacina's shrine is an unnamed sewer-spirit's; the frogmen are renamed Gullet, Wart, Bloat and Slick.
+- Kassadian coin names removed; treasure stays in gp, sp and cp.
+
 ## 0.2.0
 - Setting restored to Fomalhaut as written: Cassidum, Kassadia, Tsathoggus, Mur, the Twelve Kingdoms and the Uttermost South. The Khromarium reskin is gone; only the rules are converted.
 - Elf, dwarf and half-orc NPCs keep their races. Birte (elf) uses the warlock class; Barking Dog (dwarf) and Orastes (half-orc) use the fighter class.

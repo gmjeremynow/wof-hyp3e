@@ -1,4 +1,4 @@
-# Actor data for The Well of Frogs (Fomalhaut), rules converted to Hyperborea 3e (hyp3e system).
+# Actor data for The Well of Frogs (Glourm, Fomalhaut), rules converted to Hyperborea 3e (hyp3e system).
 # Each entry: key, name, folder, page, cls ("Fighter 3") or hd ("2+2" / "1d6" for 0-level),
 # ac, hp (fixed hp for named NPCs, None for groups that roll on placement),
 # attacks [(name, damage, melee|missile, rof, atkMod)], specials [(name, text)],
@@ -27,7 +27,7 @@ FROG = [("Bite", "1d4+1", "melee", "1/1", 0)]
 FROG_SP = [("Leaper", "Surprises on 1-3 in 6 and can jump 30 ft."),
            ("Swallow", "A natural attack roll of 17-20 swallows a man-sized victim, who takes 1d6 hp per round inside.")]
 
-ST, PZ, DW, RM, VIS = "Street Encounters", "Piazza dei Rospi", "Dungeon Wanderers", "Beneath the Square", "The Collector's Visitors"
+ST, PZ, DW, RM, VIS = "Street Encounters", "Court of the Sunken Toad", "Dungeon Wanderers", "Beneath the Square", "The Collector's Visitors"
 
 # ---------------- Street encounters (pp. 6-11) ----------------
 npc("commoner", "Townsfolk (0-level)", ST, 6, hd="1d6", attacks=[STICK, ("Thrown stone", "1d2", "missile", "1/1", 0)],
@@ -37,7 +37,7 @@ npc("peddler", "Peddler", ST, 7, cls="Fighter 1", hp=5, attacks=[("Mace", "1d6+1
 npc("peddler-guard", "Peddler's Guard", ST, 7, cls="Fighter 3", ac=6, attacks=[("Halberd", "1d8+1", "melee", "1/1", 0)], ml=8, sv=12, al=L,
     gear="Chain armour. Pre-rolled hp in the adventure: 21, 12.")
 npc("plarate", "Plarate the Philosopher", ST, 7, cls="Assassin 2", hp=8, attacks=[DAGGER], specials=[POISON_BLADE, BACKSTAB], ml=7, sv=14,
-    bio="Bearded street philosopher in a toga who teaches by asking questions. Secretly gathers information on the plaza for the Barbers' Guild and stirs up talk against the Literators.", unique=True)
+    bio="Bearded street philosopher in a toga who teaches by asking questions. Secretly gathers information on the plaza for the Shearing Company and stirs up talk against the Scriveners.", unique=True)
 npc("aristocrat", "The \"Aristocrat\"", ST, 7, hd="1d6", hp=6, attacks=[UNARMED], ml=6, sv=18, al=C,
     gear="Greasy gold ring (cursed; see the item The Aristocrat's Ring).",
     bio="Ragged madman who believes himself rich. He throws pebbles and droppings at people as if tossing them alms. His ring caused the madness.", unique=True)
@@ -47,7 +47,7 @@ npc("bg-crossbow", "Blackguard Crossbowman", ST, 7, cls="Fighter 1", ac=5,
     attacks=[("Crossbow", "1d6+1", "missile", "1/2", 0), DAGGER], ml=8, sv=14, al=L, gear="Chain armour, black uniform.")
 npc("bg-captain", "Blackguard Captain", ST, 7, cls="Fighter 3", ac=4, hp=14, attacks=[SWORD], ml=8, sv=12, al=L, gear="Chain armour, shield.")
 npc("birte", "Birte", ST, 7, cls="Warlock 1", hp=6, attacks=[DAGGER], ml=7, sv=14,
-    bio="Elf woman who has escaped slavers taking her to a lecherous noble. She wants to reach the port and somehow get home to the Twelve Kingdoms in the far north. Hyperborea has no elf class, so she uses the warlock class (a fighter/magician mix like the original elf).", unique=True)
+    bio="Amazon woman who has escaped slavers taking her to a lecherous noble. She wants passage to the northern port of Propyla. Uses the warlock class (fighter/magician), standing in for the original elf.", unique=True)
 npc("slaver", "Slaver", ST, 8, cls="Fighter 1", ac=6, attacks=[("Flail", "1d6+1", "melee", "1/1", 0), ("Sling", "1d4", "missile", "1/1", 0)],
     ml=8, sv=14, gear="Leather armour, shield. Pre-rolled hp: 8, 6.")
 npc("flora", "Flora the Flower Girl", ST, 8, hd="1d6", attacks=[DAGGER], ml=6, sv=18, al=L,
@@ -65,7 +65,7 @@ npc("street-thief", "Cutpurse / Street Thief", ST, 9, cls="Thief 1", ac=7, attac
     ml=7, sv=15, gear="Leather armour or vest.", bio="Used for the minstrel's cutpurse and the fake wedding party (2d6+2 thieves).")
 npc("muglav", "Muglav", ST, 8, cls="Cleric 4", ac=2, hp=22, attacks=[("Flail +1", "1d6+2", "melee", "1/1", 1)], ml=9, sv=13, svFlag=True, al=C,
     specials=[("Spells", "Memorised: L1 detect magic, darkness; L2 hold person."),
-              ("Hidden agenda", "Cleric of Tsathoggus from the northern town of Silvash, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.")],
+              ("Hidden agenda", "Cleric of Tsathoggus from a distant city-state, here for the Fasces of Frogs. Joins a party heading into the well and helps while it suits him, without taking undue risks.")],
     gear="Plate armour, shield, olive-green cloak, hidden unholy symbol of Tsathoggus, lamp, oil, rope, potion of healing, scroll (locate object).",
     money={"gp": 666}, bio="Burly, pale man with large, dark, watery eyes. Found examining the well or on his way to it.", unique=True)
 npc("nobleman", "Nobleman in a Sedan Chair", ST, 9, cls="Fighter 3", ac=4, hp=15, attacks=[SWORD], ml=8, sv=12, al=L,
@@ -73,17 +73,17 @@ npc("nobleman", "Nobleman in a Sedan Chair", ST, 9, cls="Fighter 3", ac=4, hp=15
 npc("noble-wife", "Noble's Wife", ST, 9, hd="1d6", hp=4, attacks=[DAGGER], ml=6, sv=18, al=L, unique=True)
 npc("novice-assassin", "Novice Assassin", ST, 9, cls="Assassin 1", ac=7, hp=5, attacks=[SWORD, ("Crossbow", "1d6+1", "missile", "1/2", 0)],
     specials=[BACKSTAB], ml=7, sv=15, al=C, dispo=-1,
-    bio="Works for the Literators (1-3) or the Barbers (4-6) and has mistaken a PC for his target. Strikes from range unless the victim is alone.")
+    bio="Works for the Scriveners (1-3) or the Shearing Company (4-6) and has mistaken a PC for his target. Strikes from range unless the victim is alone.")
 npc("orastes", "Orastes", ST, 9, cls="Fighter 3", ac=1, hp=21,
     attacks=[("Flail +1", "1d6+3", "melee", "1/1", 1), ("Crossbow", "1d6+1", "missile", "1/2", 0)], ml=8, sv=12, al=C,
     attrs={"str": 18}, gear="Plate armour +1, shield, black cloak reeking of chicken guts, horn of blasting, potions of giant strength, undead control and healing, a 10,000 gp diamond in his boot. ST 18, CN 16, CH 4.",
-    money={"gp": 460}, bio="Squinting, bull-necked half-orc adventurer (fighter class) who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.", unique=True)
+    money={"gp": 460}, bio="Squinting, bull-necked half-blood Pict adventurer who has outlived several companies and stole their horn of blasting. Wants to sell it to the Collector.", unique=True)
 npc("palm-reader", "Palm Reader", ST, 9, hd="1d6", hp=3, attacks=[DAGGER], ml=6, sv=18, bio="Gaudy old crone; vague readings for 1 gp.", unique=True)
 npc("sailor", "Sailor", ST, 9, cls="Fighter 1", ac=7, attacks=[("Scimitar", "1d6", "melee", "1/1", 0)], ml=8, sv=14, gear="Leather armour.",
     bio="2d6 sailors plotting to break into Nero Black's house.")
 npc("batros", "Batros the Smuggler", ST, 10, hd="1d6", hp=6, attacks=[DAGGER], ml=6, sv=18,
     gear="1 in 2: 1d2 bottles of tear salt (100 gp each). Also fake remedies at 20 gp a dose.", unique=True)
-npc("thug", "Literators' Guild Thug", ST, 10, cls="Fighter 1", ac=7, attacks=[("Mace", "1d6+1", "melee", "1/1", 0)], ml=7, sv=13,
+npc("thug", "Scriveners' Circle Thug", ST, 10, cls="Fighter 1", ac=7, attacks=[("Mace", "1d6+1", "melee", "1/1", 0)], ml=7, sv=13,
     gear="Leather vest.", bio="Appear in groups of 4d4. They beat and rob rather than kill.")
 npc("flavio", "Flavio, Spitting Cobra", ST, 10, hd="1", hp=8, ac=7, attacks=[("Bite", "1d3", "melee", "1/1", 0)], ml=7, sv=17, size="S", phenotype="animal",
     specials=[("Poison bite", "The bite is venomous; the adventure gives no further detail. A death saving throw is the natural Hyperborea fit."), ("Blinding spit", "Avoidance saving throw or blinded."),
@@ -106,9 +106,9 @@ npc("bassanio", "Old Bassanio (Weretiger)", ST, 11, hd="5", hp=22, ac=3,
 
 # ---------------- Piazza (pp. 13-16) ----------------
 npc("pablo", "Pablo", PZ, 13, cls="Thief 1", ac=7, hp=4, attacks=[DAGGER], ml=7, sv=15, gear="Leather armour.",
-    bio="Teenage leader of the urchin gang; takes orders from the Barbers' Guild.", unique=True)
-npc("beatrice", "Beatrice, Priestess of Cloacina", PZ, 14, cls="Cleric 1", hp=2, attacks=[("Club", "1d6", "melee", "1/1", 0)], ml=7, sv=15,
-    bio="Down-on-her-luck priestess of the sewer goddess; also works at the Home of Cheap Delights.", unique=True)
+    bio="Teenage leader of the urchin gang; takes orders from the Shearing Company.", unique=True)
+npc("beatrice", "Beatrice, Priestess of the Sewer-Spirit", PZ, 14, cls="Cleric 1", hp=2, attacks=[("Club", "1d6", "melee", "1/1", 0)], ml=7, sv=15,
+    bio="Down-on-her-luck priestess of the sewer-spirit; also works at the Home of Cheap Delights.", unique=True)
 npc("loretta", "Loretta Danarosa", PZ, 14, hd="3", hp=12, attacks=[DAGGER], ml=7, sv=14, al=L,
     gear="Silks, gem-studded gold chain (750 gp), onyx earrings (250 gp), ivory bracelet (250 gp), silver headband (50 gp).",
     bio="Noble widow; her son Orlando is missing and she offers 2000 gp for his safe return.", unique=True)
@@ -117,26 +117,26 @@ npc("danarosa-guard", "Danarosa Bodyguard", PZ, 14, cls="Fighter 1", ac=4, attac
 npc("barking-dog", "Barking Dog", PZ, 15, cls="Fighter 3", ac=7, hp=16,
     attacks=[("War hammer", "1d4+1", "melee", "1/1", 0), ("Crossbow", "1d6+1", "missile", "1/2", 0)], ml=8, sv=12,
     gear="Leather armour, heavy iron key to the kennel trapdoor (always on him).",
-    bio="Dwarven former gladiator (fighter class) who owns the tavern. On good terms with the Literators but not beholden to them. Opens the trapdoor to the Collector for 500 gp.", unique=True)
+    bio="Stout Kimmerian former gladiator who owns the tavern. On good terms with the Scriveners but not beholden to them. Opens the trapdoor to the Collector for 500 gp.", unique=True)
 npc("fighting-dog", "Fighting Dog", PZ, 15, hd="2+2", ac=6, attacks=[("Bite", "2d4", "melee", "1/1", 0)], ml=11, sv=16, phenotype="animal", dispo=-1)
 npc("nero-black", "Nero Black", PZ, 15, cls="Fighter 3", ac=2, hp=15, attacks=[("Sword +1", "1d6+1", "melee", "1/1", 1)], ml=8, sv=12,
     specials=[("Ring of regeneration", "Worn on a toe under his boot: regains 1 hp per round and will rise again from death.")],
-    gear="Chain armour +1, shield +1. Hidden treasure in his bedroom (see Piazza F).",
+    gear="Chain armour +1, shield +1. Hidden treasure in his bedroom (see location F).",
     bio="Retired sea raider who hates urchins, noise, strangers and everyone else. Flattery earns 1d2 rumours.", unique=True)
 npc("viza", "Viza the Mermaid", PZ, 15, hd="1", hp=2, ac=6, attacks=[UNARMED], ml=8, sv=17, unique=True,
     bio="Held captive for years in Nero Black's cellar; in poor condition.")
 for k, nm, hp_, al_ in [("alcino", "Alcino", 11, N), ("bastian", "Bastian", 12, N), ("noxor", "Noxor", 6, C), ("quintus", "Quintus", 15, N)]:
     npc(k, f"{nm} (Brothel Legbreaker)", PZ, 15, cls="Fighter 2", ac=5, hp=hp_, attacks=[SWORD, DAGGER], ml=8, sv=13, al=al_,
-        gear="Chain armour.", bio="One of four Literators' Guild enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.", unique=True)
+        gear="Chain armour.", bio="One of four Scriveners' Circle enforcers at the Home of Cheap Delights. Suspicious of anyone asking too many questions.", unique=True)
 npc("initiate", "Initiate of the Golden Calf", PZ, 16, hd="1d6",
     attacks=[UNARMED, ("Staff", "1d6", "melee", "1/1", 0), ("Whip", "1d4", "melee", "1/1", 0)], ml=8, sv=18, al=L,
     bio="Self-flagellating mystery cultists; 2d6x10 present.")
 npc("carbone", "Dottore Carbone", PZ, 16, cls="Thief 3", ac=7, hp=8, attacks=[DAGGER], specials=[POISON_BLADE, BACKSTAB], ml=7, sv=13,
-    gear="Leather armour, beaked plague mask, 3d4 doses of lotus coal.", bio="Lotus-coal pusher at the top of the stairs, backed by the Literators' Guild. First dose 10 gp.", unique=True)
+    gear="Leather armour, beaked plague mask, 3d4 doses of lotus coal.", bio="Lotus-coal pusher at the top of the stairs, backed by the Scriveners' Circle. First dose 10 gp.", unique=True)
 
 # ---------------- Dungeon wanderers (pp. 17-18) ----------------
 npc("bandit", "Bandit", DW, 17, hd="1", ac=7, attacks=[DAGGER], ml=7, sv=17, gear="Leather armour.",
-    bio="Affiliation (1d6): 1-2 Literators' Guild, 3-4 Barbers' Guild, 5-6 freelancers.", dispo=-1)
+    bio="Affiliation (1d6): 1-2 Scriveners' Circle, 3-4 Shearing Company, 5-6 freelancers.", dispo=-1)
 npc("beggar", "Beggar", DW, 17, hd="1d6", attacks=[("Club", "1d6", "melee", "1/1", 0)], ml=6, sv=18)
 npc("carrion-creeper", "Carrion Creeper", DW, 17, hd="2+4", ac=7, phenotype="monster", dispo=-1,
     attacks=[("Bite", "1", "melee", "1/1", 0), ("Tentacles (x8)", "0", "melee", "8/1", 0)],
@@ -187,16 +187,17 @@ npc("baldassare", "Baldassare, Bearer of Three Powers", VIS, 21, cls="Magician 4
     bio="Wants to trade the ring of telekinesis for scrolls of 3rd-level spells.", unique=True)
 npc("brigid", "Brigid Boru", VIS, 21, cls="Thief 4", ac=6, hp=9, attacks=[SWORD, DAGGER], specials=[POISON_BLADE, BACKSTAB], ml=6, sv=12, attrs={"dex": 17},
     gear="Leather armour, worn green cloak, bag of holding with a gem-studded codex (800 gp), 3 aquamarines (500 gp each) hidden in her boots. DX 17.",
-    bio="Fire-haired woman from the Twelve Kingdoms with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.", unique=True)
+    bio="Fire-haired Kelt from Pentastadion with a heavy accent, selling the last copy of a rare codex rescued from a cloister fire.", unique=True)
 npc("jacopo", "Jovial Jacopo", VIS, 22, cls="Fighter 1", ac=6, hp=6, attacks=[("Flail", "1d6+1", "melee", "1/1", 0)], ml=7, sv=14,
     gear="Elegant clothes, golden bracers (300 gp), scroll of protection from magic.",
-    bio="Cheerful pot-bellied slaver. Brings a chained Northman prince and a caged sprite to sell.", unique=True)
+    bio="Cheerful pot-bellied slaver. Brings a chained Viking prince and a mi-go in a stasis cage to sell.", unique=True)
 npc("jacopo-guard", "Jacopo's Bodyguard", VIS, 22, cls="Fighter 3", ac=4, attacks=[("Spear", "1d6", "melee", "1/1", 0), SWORD], ml=8, sv=12,
     gear="Chain armour, shield. Pre-rolled hp: 12, 16.")
-npc("tharkand", "Tharkand, Northman Prince", VIS, 22, cls="Fighter 3", hp=13, attacks=[UNARMED], ml=8, sv=12, al=L, unique=True,
-    bio="Captive northern prince in chains, offered for sale by Jacopo.")
-npc("fairy", "Caged Sprite", VIS, 22, hd="1", hp=3, ac=3, attacks=[UNARMED], ml=5, sv=17, size="S", phenotype="monster", unique=True,
-    specials=[("Invisibility", "Can turn invisible at will (once free of the cage).")])
+npc("tharkand", "Tharkand, Viking Prince", VIS, 22, cls="Fighter 3", hp=13, attacks=[UNARMED], ml=8, sv=12, al=L, unique=True,
+    bio="Captive Viking prince from the Isles of Rik, in chains, offered for sale by Jacopo.")
+npc("fairy", "Mi-Go Specimen (Stasis Cage)", VIS, 22, hd="1", hp=3, ac=3, attacks=[UNARMED], ml=5, sv=17, size="S", phenotype="monster", unique=True,
+    specials=[("Stasis cage", "Held inert in a stasis cage; harmless until someone opens it. Placeholder statistics carried over from the creature it replaces; swap in Hyperborea mi-go statistics if you have them.")],
+    bio="Replaces the original caged fairy. An alien curiosity Jacopo hopes the Collector will covet.")
 npc("aida", "Aida Farnese, the Collector", RM, 22, cls="Magician 6", ac=6, hp=13, attacks=[DAGGER], ml=9, sv=9, al=L,
     specials=[("Spells", "Memorised: L1 charm person, detect magic, hold portal, unseen servant; L2 continual light, invisibility, locate object; L3 hold person, monster summoning I."),
               ("Wand of polymorph", "10 charges.")],
@@ -216,12 +217,12 @@ npc("legionary", "Skeletal Legionary", RM, 24, cls="Fighter 1", ac=4, phenotype=
     gear="Dusty but serviceable chain armour and shield.", bio="A full century (100) sleeps in the barracks. Disturbing a niche wakes 3d4; blowing the horn wakes them all.")
 npc("amnesiac", "The Amnesiac", RM, 25, hd="1d6", hp=3, attacks=[UNARMED], ml=6, sv=18, unique=True,
     specials=[("Wand of magic missiles", "2d4+2 charges; he remembers only its command word and will use it to protect it.")])
-for k, nm, hp_, atks in [("donatello", "Donatello", 5, [("Staff", "1d6", "melee", "1/1", 0)]),
-                         ("leonardo", "Leonardo", 9, [("Swords (pair)", "1d6", "melee", "2/1", 0)]),
-                         ("michelangelo", "Michelangelo", 4, [("Flails (pair)", "1d6+1", "melee", "2/1", 0)]),
-                         ("raffaello", "Raffaello", 7, [("Daggers (pair)", "1d4", "melee", "2/1", 0)])]:
+for k, nm, hp_, atks in [("donatello", "Gullet", 5, [("Staff", "1d6", "melee", "1/1", 0)]),
+                         ("leonardo", "Wart", 9, [("Swords (pair)", "1d6", "melee", "2/1", 0)]),
+                         ("michelangelo", "Bloat", 4, [("Flails (pair)", "1d6+1", "melee", "2/1", 0)]),
+                         ("raffaello", "Slick", 7, [("Daggers (pair)", "1d4", "melee", "2/1", 0)])]:
     npc(k, f"{nm} the Frogman", RM, 26, hd="1+1", hp=hp_, ac=5, phenotype="humanoid", al=C, dispo=-1, attacks=atks, ml=9, sv=16, unique=True,
-        bio="One of four frogmen raised by the Splinterer as his own children. Bloodthirsty man-eaters wallowing in the fountain (room 17).")
+        bio="One of four Tsathoggus-touched frogmen raised by the Splinterer as his own children (names are new; the original ones were a joke). Bloodthirsty man-eaters wallowing in the fountain (room 17).")
 npc("splinterer", "\"The Splinterer\" (Wererat)", RM, 26, hd="3", hp=17, ac=6, al=C, dispo=-1,
     attacks=[SWORD, ("Bite", "1d4", "melee", "1/1", 0)],
     specials=[("Surprise", "Surprises on 1-4 in 6."), LYC, ("Call rats", "Summons 1d2 giant rats."),
@@ -230,7 +231,7 @@ npc("splinterer", "\"The Splinterer\" (Wererat)", RM, 26, hd="3", hp=17, ac=6, a
 npc("child", "Captive Child", RM, 26, hd="1d6", attacks=[UNARMED], ml=5, sv=18, size="S", bio="2d4+1 caged children in the Splinterer's lair.")
 npc("hag", "The Hag", RM, 27, cls="Witch 1", hp=1, attacks=[DAGGER], ml=7, sv=15,
     specials=[("Spells", "Memorised: L1 magic missile.")], gear="Key to the reinforced door (on a neck chain); poisons, sleeping dust, love philtres, one flask of tear salt.",
-    bio="Stooped old brewer of elixirs for the brothel and the Literators. Class changed from magic-user to witch for flavour.", unique=True)
+    bio="Stooped old brewer of elixirs for the brothel and the Scriveners. Class changed from magic-user to witch for flavour.", unique=True)
 npc("green-slime", "Green Slime", RM, 27, hd="2", ac=9, hp=12, phenotype="monster", dispo=-1, attacks=[("Slime", "0", "melee", "1/1", 0)],
     specials=[("Transformation", "A victim turns into green slime in 1d4+1 rounds."), ("Vulnerabilities", "Harmed only by fire and cold. Dissolves metal and wood in 6 rounds."),
               ("No AC", "It has no AC in the adventure; it simply drops from the ceiling.")], ml=12, sv=16, unique=True)
