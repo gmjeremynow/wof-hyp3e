@@ -59,6 +59,9 @@ Hooks.once("ready", async () => {
   const importedVersion = game.settings.get(MODULE_ID, "importedVersion");
   if (!imported && !importedVersion) return importContent({ ask: true });
   if (importedVersion !== version) return updateContent({ ask: true, from: importedVersion || "an earlier version" });
+  const data = await loadData();
+  await repairTables(data);
+  await applySceneImages(data);
 });
 
 async function loadData() {
@@ -66,6 +69,55 @@ async function loadData() {
 }
 
 const missing = (collection, docs) => docs.filter(d => !collection.has(d._id));
+
+const isV14 = () => (game.release?.generation ?? 13) >= 14;
+
+/** Make sure each scene shows its map: v14 keeps the image on the scene's first Level. */
+async function applySceneImages(data) {
+  if (!isV14()) return;
+  for (const s of data.scenes) {
+    const scene = game.scenes.get(s._id);
+    const src = s.background?.src;
+    if (!scene || !src) continue;
+    try {
+      const level = scene.firstLevel ?? scene.levels?.contents?.[0];
+      if (level) {
+        if (level.background?.src !== src) await level.update({ "background.src": src });
+      } else {
+        await scene.createEmbeddedDocuments("Level", [{ name: "Ground", background: { src } }]);
+      }
+    } catch (err) {
+      console.error(`${MODULE_ID} | Could not set the map image on scene "${scene.name}". Set it by hand in the scene's Level settings.`, err);
+    }
+  }
+}
+
+/** Check every Well of Frogs table has its results; re-add any that are missing and report failures. */
+async function repairTables(data) {
+  const problems = [];
+  for (const t of data.tables) {
+    const table = game.tables.get(t._id);
+    if (!table) { problems.push(`${t.name}: table missing`); continue; }
+    if (table.results.size >= t.results.length) continue;
+    const have = new Set(table.results.map(r => r.id));
+    const want = t.results.filter(r => !have.has(r._id));
+    if (!want.length) continue;
+    try {
+      await table.createEmbeddedDocuments("TableResult", want, { keepId: true });
+    } catch (err) {
+      console.error(`${MODULE_ID} | Could not add results to "${t.name}"`, err, want);
+      problems.push(`${t.name}: ${err.message}`);
+      continue;
+    }
+    const after = game.tables.get(t._id).results.size;
+    if (after < t.results.length) problems.push(`${t.name}: ${after} of ${t.results.length} results`);
+  }
+  if (problems.length) {
+    console.error(`${MODULE_ID} | Roll table problems:\n` + problems.join("\n"));
+    ui.notifications.error(`The Well of Frogs: ${problems.length} roll table(s) are incomplete. Press F12 and check the console for details.`, { permanent: true });
+  }
+  return problems;
+}
 
 async function ensureFolders(data, { rename = false } = {}) {
   const todo = missing(game.folders, data.folders);
@@ -122,6 +174,8 @@ async function importContent({ ask = false } = {}) {
   await create(RollTable, game.tables, data.tables, "tables");
   const newScenes = missing(game.scenes, data.scenes).map(s => s._id);
   await create(Scene, game.scenes, data.scenes, "scenes");
+  await applySceneImages(data);
+  await repairTables(data);
   await makeThumbnails(newScenes);
   ui.notifications.info(`The Well of Frogs: imported ${counts.actors} actors, ${counts.items} items, ${counts.journals} journals, ${counts.tables} tables, ${counts.scenes} scenes.`);
   await markDone(data);
@@ -162,12 +216,16 @@ async function updateContent({ ask = false, from = null } = {}) {
       newScenes.push(s._id);
       continue;
     }
-    await scene.update({ name: s.name, folder: s.folder, background: s.background, width: s.width, height: s.height });
+    const sceneUpdate = { name: s.name, folder: s.folder, navigation: s.navigation, width: s.width, height: s.height, grid: s.grid };
+    if (!isV14()) sceneUpdate.background = s.background;
+    await scene.update(sceneUpdate);
     const oldNotes = scene.notes.filter(n => s.notes.some(m => m._id === n.id)).map(n => n.id);
     if (oldNotes.length) await scene.deleteEmbeddedDocuments("Note", oldNotes);
     await scene.createEmbeddedDocuments("Note", s.notes, { keepId: true });
     newScenes.push(s._id);
   }
+  await applySceneImages(data);
+  await repairTables(data);
   await makeThumbnails(newScenes);
   ui.notifications.info(`The Well of Frogs: content updated to version ${version}.`);
   await markDone(data);

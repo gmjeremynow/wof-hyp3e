@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.1
+- Fix: scene map images in Foundry v14, which stores backgrounds on the scene's Level. The module now sets both the v13 background and the v14 Level image.
+- Fix: roll tables that imported without results. The importer now checks every table after importing or updating, re-adds missing results, and on each GM login repairs tables that are empty. If Foundry rejects results, a notification points to the console, which lists the exact error.
+
 ## 0.4.0
 - Five painted battle-map scenes with journal pins: Court of the Sunken Toad (plaza), Dungeon Central (rooms 1, 12-17), West Wing (2-11), East Wing (18-29) and the Temple of Tsathoggus (30).
 - Square grid at 5 ft per square; the art is shown at 3x so squares are 100 px.

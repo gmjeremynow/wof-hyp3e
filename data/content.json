@@ -15180,6 +15180,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/piazza-dei-rospi.webp"
    },
+   "levels": [
+    {
+     "_id": "xKWf9dxOfy9cNnq8",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/piazza-dei-rospi.webp"
+     }
+    }
+   ],
+   "initialLevel": "xKWf9dxOfy9cNnq8",
    "width": 1443,
    "height": 1272,
    "padding": 0,
@@ -15371,6 +15381,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/beneath-the-square.webp"
    },
+   "levels": [
+    {
+     "_id": "egjBeRQqi6wREbZR",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/beneath-the-square.webp"
+     }
+    }
+   ],
+   "initialLevel": "egjBeRQqi6wREbZR",
    "width": 1426,
    "height": 4436,
    "padding": 0,
@@ -15946,6 +15966,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/plaza.webp"
    },
+   "levels": [
+    {
+     "_id": "aJW0zjfwSsxQXZ30",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/plaza.webp"
+     }
+    }
+   ],
+   "initialLevel": "aJW0zjfwSsxQXZ30",
    "width": 4452,
    "height": 3180,
    "padding": 0,
@@ -16137,6 +16167,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/central-dungeon.webp"
    },
+   "levels": [
+    {
+     "_id": "1mfMRVsqIOwOZJM3",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/central-dungeon.webp"
+     }
+    }
+   ],
+   "initialLevel": "1mfMRVsqIOwOZJM3",
    "width": 5322,
    "height": 2661,
    "padding": 0,
@@ -16280,6 +16320,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/west-wing.webp"
    },
+   "levels": [
+    {
+     "_id": "uxDhJ6aSr2dz6LUY",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/west-wing.webp"
+     }
+    }
+   ],
+   "initialLevel": "uxDhJ6aSr2dz6LUY",
    "width": 5256,
    "height": 2691,
    "padding": 0,
@@ -16471,6 +16521,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/east-wing.webp"
    },
+   "levels": [
+    {
+     "_id": "YPW77s2NZ2nEmkhc",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/east-wing.webp"
+     }
+    }
+   ],
+   "initialLevel": "YPW77s2NZ2nEmkhc",
    "width": 5322,
    "height": 2661,
    "padding": 0,
@@ -16694,6 +16754,16 @@
    "background": {
     "src": "modules/wof-hyp3e/assets/maps/temple-of-tsathoggus.webp"
    },
+   "levels": [
+    {
+     "_id": "suqWpsEdZsOYoECz",
+     "name": "Ground",
+     "background": {
+      "src": "modules/wof-hyp3e/assets/maps/temple-of-tsathoggus.webp"
+     }
+    }
+   ],
+   "initialLevel": "suqWpsEdZsOYoECz",
    "width": 5016,
    "height": 2823,
    "padding": 0,

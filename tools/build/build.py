@@ -208,8 +208,11 @@ def note(key, entry, pkey, x, y, label, scale=1):
             "iconSize": 40, "text": label, "fontSize": 24, "textAnchor": 1, "global": False}
 
 def scene(key, name, src, w, h, notes, sort):
+    # v13 reads "background"; v14 stores the image on the scene's Level instead.
+    lvl = gid("level", key)
     return {"_id": gid("scene", key), "name": name, "folder": ROOT["Scene"], "navigation": True, "sort": sort,
-            "background": {"src": src}, "width": w, "height": h, "padding": 0, "backgroundColor": "#ffffff",
+            "background": {"src": src},
+            "levels": [{"_id": lvl, "name": "Ground", "background": {"src": src}}], "initialLevel": lvl, "width": w, "height": h, "padding": 0, "backgroundColor": "#ffffff",
             "grid": {"type": 0, "size": 50, "distance": 5, "units": "ft"}, "tokenVision": False,
             "fog": {"exploration": False}, "notes": notes, "flags": {MOD: {"key": key}}}
 
