@@ -249,3 +249,16 @@ Hooks.on("updateActor", async (actor, changes, options, userId) => {
     if (updates.length) await scene.updateEmbeddedDocuments("Token", updates);
   }
 });
+
+// Open Well of Frogs roll tables tall enough to show their results (the default sheet can open too short).
+Hooks.on("renderRollTableSheet", (app, element, context, options) => {
+  try {
+    if (!options?.isFirstRender) return;
+    if (!app.document?.flags?.[MODULE_ID]?.key) return;
+    const height = Math.min(720, window.innerHeight - 80);
+    const width = Math.max(app.position?.width ?? 0, 680);
+    if ((app.position?.height ?? 0) < height) app.setPosition({ height, width });
+  } catch (err) {
+    console.warn(`${MODULE_ID} | Could not resize the table sheet`, err);
+  }
+});

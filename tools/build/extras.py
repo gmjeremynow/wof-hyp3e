@@ -27,7 +27,10 @@ ITEMS = [
          desc="<p>A long sword +1 bearing the Danarosa family arms: Orlando's father's blade, taken by the Splinterer.</p><p>Returning it to Loretta is worth her gratitude.</p>"),
 ]
 
-# Tables: (key, name, formula, [(lo, hi, text)])
+# Tables. Each row: (lo, hi, name, description, link)
+#   name        bold label shown on the row
+#   description optional detail line under it (may contain [[x:key]] links); "" for none
+#   link        optional [[a:..]]/[[p:..]]/[[i:..]]/[[t:..]] target: the row becomes a document result
 T = []
 def table(key, name, formula, rows, desc=""):
     T.append(dict(key=key, name=name, formula=formula, rows=rows, desc=desc))
@@ -41,69 +44,73 @@ street = [
     ("Doppelgänger", "doppel"), ("Drunks", "drunks"), ("Old man feeding cats", "catman"), ("Splinterer", "splinterer"),
 ]
 table("street-day", "WoF: Street Encounters (Day)", "1d20",
-      [(i + 1, i + 1, f"[[p:street/{k}]]") for i, (n, k) in enumerate(street[:20])], "Daytime: 1 in 6 per turn.")
+      [(i + 1, i + 1, n, "", f"p:street/{k}") for i, (n, k) in enumerate(street[:20])], "Daytime: 1 in 6 per turn.")
 table("street-night", "WoF: Street Encounters (Night)", "1d20+4",
-      [(i + 1, i + 1, f"[[p:street/{k}]]") for i, (n, k) in enumerate(street) if i >= 4], "Night: 1 in 6 per two turns.")
+      [(i + 1, i + 1, n, "", f"p:street/{k}") for i, (n, k) in enumerate(street) if i >= 4], "Night: 1 in 6 per two turns.")
 
 table("rumours", "WoF: Local Rumours", "1d20", [
-    (1, 1, "The well hides a way into the dungeons under the city. <em>(True)</em>"),
-    (2, 2, "The frog statues come alive at night and drag people down. <em>(False)</em>"),
-    (3, 3, "Some dark power sleeps inside the frog statues. <em>(True)</em>"),
-    (4, 4, "The Shearing Company wants the square from the Scriveners. <em>(True)</em>"),
-    (5, 5, "Thieves and killers spread the scary stories on purpose. <em>(False; they don't, though the bad name suits them.)</em>"),
-    (6, 6, "The Scriveners keep a secret warehouse under the square. <em>(True)</em>"),
-    (7, 7, "Passages thousands of years old lie deep below. <em>(True)</em>"),
-    (8, 8, "The charcoal smokers can see the future or find hidden things. <em>(False)</em>"),
-    (9, 9, "Some eccentric keeps a luxurious suite deep down in the dungeons. <em>(True)</em>"),
-    (10, 10, "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>"),
-    (11, 11, "The Golden Calf cultists threw a man into the well. <em>(Partly: he attacked the idol and fell in while being chased.)</em>"),
-    (12, 12, "One of the brothel girls is a noble's long-lost daughter. <em>(False)</em>"),
-    (13, 13, "The urchins sometimes throw one of their own down the well. <em>(False)</em>"),
-    (14, 14, "Certain guests at Barking Dog's can be taken to see the Collector, a great buyer of rarities. <em>(True)</em>"),
-    (15, 15, "An ancient unholy place lies under the square. <em>(True)</em>"),
-    (16, 16, "A frog monster in the well grabs anyone who leans too close. <em>(Partly: giant frogs live down there, but the street is safe.)</em>"),
-    (17, 17, "Nero Black hides a rare treasure at home. <em>(True)</em>"),
-    (18, 18, "On moonless nights Nero Black becomes a giant bat and hunts. <em>(False)</em>"),
-    (19, 19, "On foggy nights a manlike monster stalks the neighbourhood. <em>(True)</em>"),
-    (20, 20, "Desperate people throw themselves into the well and are never seen again. <em>(True)</em>"),
+    (1, 1, "The well hides a way into the dungeons under the city.", "True.", None),
+    (2, 2, "The frog statues come alive at night and drag people down.", "False.", None),
+    (3, 3, "Some dark power sleeps inside the frog statues.", "True.", None),
+    (4, 4, "The Shearing Company wants the square from the Scriveners.", "True.", None),
+    (5, 5, "Thieves and killers spread the scary stories on purpose.", "False, though the bad name suits them.", None),
+    (6, 6, "The Scriveners keep a secret warehouse under the square.", "True.", None),
+    (7, 7, "Passages thousands of years old lie deep below.", "True.", None),
+    (8, 8, "The charcoal smokers can see the future or find hidden things.", "False.", None),
+    (9, 9, "Some eccentric keeps a luxurious suite deep down in the dungeons.", "True.", None),
+    (10, 10, "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies.", "Who knows?", None),
+    (11, 11, "The Golden Calf cultists threw a man into the well.", "Partly: he attacked the idol and fell in while being chased.", None),
+    (12, 12, "One of the brothel girls is a noble's long-lost daughter.", "False.", None),
+    (13, 13, "The urchins sometimes throw one of their own down the well.", "False.", None),
+    (14, 14, "Certain guests at Barking Dog's can be taken to see the Collector, a great buyer of rarities.", "True.", None),
+    (15, 15, "An ancient unholy place lies under the square.", "True.", None),
+    (16, 16, "A frog monster in the well grabs anyone who leans too close.", "Partly: giant frogs live down there, but the street is safe.", None),
+    (17, 17, "Nero Black hides a rare treasure at home.", "True.", None),
+    (18, 18, "On moonless nights Nero Black becomes a giant bat and hunts.", "False.", None),
+    (19, 19, "On foggy nights a manlike monster stalks the neighbourhood.", "True.", None),
+    (20, 20, "Desperate people throw themselves into the well and are never seen again.", "True.", None),
 ], "NPCs know the rumours listed in their notes, or one if none are listed.")
 
 table("well-features", "WoF: Well Shaft Features", "1d20", [
-    (1, 1, "Frog head with a breath of air from its mouth: hollow, holding a [[i:air-thimble]]."),
-    (2, 2, "Frog head with sleepy eyes: viewer makes a sorcery saving throw or falls asleep."),
-    (3, 3, "Frog head with puckered lips: whoever kisses it makes a transformation saving throw or becomes a frog."),
-    (4, 4, "Frog head gazing up; looked at again, it gazes down with a faint smile."),
-    (5, 5, "Grinning frog head: when someone climbs past on a rope, its bladed tongue cuts the rope."),
-    (6, 6, "Frog head staring grimly."),
-    (7, 7, "Frog head with tongue out: touching it means a sorcery saving throw or being stuck fast beyond normal means."),
-    (8, 8, "Smashed frog head; only the base remains."),
-    (9, 9, "Grim frog head that sometimes croaks."),
-    (10, 10, "Inscription pointing to the uppermost door as the way to the Collector."),
-    (11, 11, "Inscription marking a spot: the stone comes out to reveal 700 sp and 300 gp."),
-    (12, 12, "Inscription from someone fed up with dungeons."),
-    (13, 13, "Unfinished inscription claiming there is no danger here."),
-    (14, 14, "Inscription warning to mind the door (see 1b)."),
-    (15, 15, "Mystic glyphs: <em>identify</em> (one item per week)."),
-    (16, 16, "Mystic glyphs: <em>light</em> on the reader."),
-    (17, 17, "Mystic glyphs: <em>levitate</em> on the reader."),
-    (18, 18, "Mystic glyphs: <em>explosive runes</em>, 4d6 hp to the reader with no saving throw."),
-    (19, 19, "Symbol: a frog (sign of Tsathoggus)."),
-    (20, 20, "Symbol: a fasces."),
+    (1, 1, "Frog head breathing air", "Hollow; holds a [[i:air-thimble]].", None),
+    (2, 2, "Frog head with sleepy eyes", "Viewer makes a sorcery saving throw or falls asleep.", None),
+    (3, 3, "Frog head with puckered lips", "Whoever kisses it makes a transformation saving throw or becomes a frog.", None),
+    (4, 4, "Frog head gazing up", "Looked at again, it gazes down with a faint smile.", None),
+    (5, 5, "Grinning frog head", "Its bladed tongue cuts the rope of anyone climbing past.", None),
+    (6, 6, "Grim staring frog head", "Nothing happens.", None),
+    (7, 7, "Frog head with tongue out", "Touching it: sorcery saving throw or stuck fast beyond normal means.", None),
+    (8, 8, "Smashed frog head", "Only the base remains.", None),
+    (9, 9, "Croaking frog head", "Grim; sometimes croaks.", None),
+    (10, 10, "Inscription: the way to the Collector", "Points to the uppermost door.", None),
+    (11, 11, "Inscription marking a spot", "The stone comes out: 700 sp and 300 gp behind it.", None),
+    (12, 12, "Inscription: fed up with dungeons", "Graffiti; nothing else.", None),
+    (13, 13, "Unfinished inscription", "Claims there is no danger here.", None),
+    (14, 14, "Inscription: mind the door", "A warning about the trapped door (1b).", None),
+    (15, 15, "Glyphs of identify", "Identifies one item; works once per week.", None),
+    (16, 16, "Glyphs of light", "Casts light on the reader.", None),
+    (17, 17, "Glyphs of levitation", "Levitates the reader.", None),
+    (18, 18, "Explosive runes", "4d6 hp to the reader, no saving throw.", None),
+    (19, 19, "Frog symbol", "The sign of Tsathoggus.", None),
+    (20, 20, "Fasces symbol", "A clue to the frog-warlord's tomb.", None),
 ], "Roll 1d4+1 times on each visit; the features change every time.")
 
 table("dungeon", "WoF: Dungeon Wandering Monsters", "1d20", [
-    (1, 1, "1d8 [[a:bandit]]"), (2, 2, "1d10 [[a:beggar]]"), (3, 3, "1 [[a:carrion-creeper]]"), (4, 4, "1 [[a:gel-cube]]"),
-    (5, 5, "1d3 [[a:ghoul]]"), (6, 6, "1 [[a:grey-ooze]]"), (7, 7, "[[a:rat-swarm]] (5d10 rats)"), (8, 8, "2d4x5 [[a:giant-rat]]"),
-    (9, 9, "1d4 [[a:robber-fly]]"), (10, 10, "1d4 [[a:shadow]]"), (11, 11, "1d4 [[a:giant-shrew]]"), (12, 12, "3d4 [[a:skeleton]]"),
-    (13, 13, "1d2 [[a:spider]]"), (14, 14, "1d10 [[a:stirge]]"), (15, 15, "1d4 [[a:zombie]]"),
-    (16, 20, "An NPC from the night street encounters: [[t:street-night]]"),
+    (1, 1, "Bandits (1d8)", "", "a:bandit"), (2, 2, "Beggars (1d10)", "", "a:beggar"),
+    (3, 3, "Carrion Creeper (1)", "", "a:carrion-creeper"), (4, 4, "Gelatinous Cube (1)", "", "a:gel-cube"),
+    (5, 5, "Ghouls (1d3)", "", "a:ghoul"), (6, 6, "Grey Ooze (1)", "", "a:grey-ooze"),
+    (7, 7, "Rat Swarm (5d10 rats)", "", "a:rat-swarm"), (8, 8, "Giant Rats (2d4x5)", "", "a:giant-rat"),
+    (9, 9, "Giant Robber Flies (1d4)", "", "a:robber-fly"), (10, 10, "Shadows (1d4)", "", "a:shadow"),
+    (11, 11, "Giant Shrews (1d4)", "", "a:giant-shrew"), (12, 12, "Skeletons (3d4)", "", "a:skeleton"),
+    (13, 13, "Man-Sized Spiders (1d2)", "", "a:spider"), (14, 14, "Stirges (1d10)", "", "a:stirge"),
+    (15, 15, "Zombies (1d4)", "", "a:zombie"),
+    (16, 20, "Night street encounter", "", "t:street-night"),
 ], "1 in 6 every second turn, or when the party is noisy.")
 
 table("visitors", "WoF: The Collector's Visitors", "1d4", [
-    (1, 1, "[[a:baldassare]], hoping to trade a ring of telekinesis for scrolls of 3rd-level spells."),
-    (2, 2, "[[a:brigid]], selling the last copy of a ruby-bound codex saved from a burning cloister."),
-    (3, 3, "[[a:jacopo]] with two [[a:jacopo-guard]], bringing [[a:tharkand]] in chains and a [[a:fairy]]."),
-    (4, 4, "[[a:orastes]], come to sell the horn of blasting."),
+    (1, 1, "Baldassare", "Wants to trade a ring of telekinesis for scrolls of 3rd-level spells. [[a:baldassare]]", None),
+    (2, 2, "Brigid Boru", "Selling the last copy of a ruby-bound codex saved from a burning cloister. [[a:brigid]]", None),
+    (3, 3, "Jovial Jacopo", "With two bodyguards, selling a chained Viking prince and a mi-go in a stasis cage. [[a:jacopo]] [[a:jacopo-guard]] [[a:tharkand]] [[a:fairy]]", None),
+    (4, 4, "Orastes", "Come to sell the horn of blasting. [[a:orastes]]", None),
 ], "Only on a receiving day (1 in 6), and then 2 in 3 that 1d4 visitors are present.")
 
 # Map note positions in original image pixels

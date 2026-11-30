@@ -13808,266 +13808,291 @@
    "results": [
     {
      "_id": "JR6bOwqs67M9lqmi",
-     "type": "text",
-     "name": "1. Brawl",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.6aO9FdafilaG3Gph]{1. Brawl}",
+     "name": "Brawl",
+     "description": "",
      "range": [
       1,
       1
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.6aO9FdafilaG3Gph",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "hDOgdRven6xqZXBb",
-     "type": "text",
-     "name": "2. Buskers",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.C8bozHPF6OafMD4h]{2. Buskers}",
+     "name": "Buskers",
+     "description": "",
      "range": [
       2,
       2
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.C8bozHPF6OafMD4h",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "DGbumwoAYG4A4pcM",
-     "type": "text",
-     "name": "3. Peddler",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3g5FO3njsTzJNkcg]{3. Peddler}",
+     "name": "Peddler",
+     "description": "",
      "range": [
       3,
       3
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3g5FO3njsTzJNkcg",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "9ui7eisQH6sF9hNX",
-     "type": "text",
-     "name": "4. Wandering Philosopher",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.FBjQM2NwpqOk5l4r]{4. Wandering Philosopher}",
+     "name": "Wandering philosopher",
+     "description": "",
      "range": [
       4,
       4
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.FBjQM2NwpqOk5l4r",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "A467OJAYoGxswjCU",
-     "type": "text",
-     "name": "5. \"Aristocrat\"",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.9gLYX2sFhU8o0xdg]{5. \"Aristocrat\"}",
+     "name": "\"Aristocrat\"",
+     "description": "",
      "range": [
       5,
       5
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.9gLYX2sFhU8o0xdg",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "f6iAfj5iYvsjl0Np",
-     "type": "text",
-     "name": "6. City Guards",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Kugqntcv2thGCYKC]{6. City Guards}",
+     "name": "City guards",
+     "description": "",
      "range": [
       6,
       6
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Kugqntcv2thGCYKC",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "hC7wJk8riCcFGQGT",
-     "type": "text",
-     "name": "7. Fleeing Slave Girl",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.mIQlWv90oNc2sTf4]{7. Fleeing Slave Girl}",
+     "name": "Fleeing slave girl",
+     "description": "",
      "range": [
       7,
       7
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.mIQlWv90oNc2sTf4",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "N3XGFgi1VLx41jKW",
-     "type": "text",
-     "name": "8. Flower Girl",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qByyjRfaljZG0g2e]{8. Flower Girl}",
+     "name": "Flower girl",
+     "description": "",
      "range": [
       8,
       8
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qByyjRfaljZG0g2e",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "awAjgv37YkCCwRp5",
-     "type": "text",
-     "name": "9. Lost Travellers",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qLCxvLbBLBWHirs6]{9. Lost Travellers}",
+     "name": "Lost travellers",
+     "description": "",
      "range": [
       9,
       9
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qLCxvLbBLBWHirs6",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "i4lelPwe39hcxvC3",
-     "type": "text",
-     "name": "10. Minstrel",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.vlqJZueKWaRtk2On]{10. Minstrel}",
+     "name": "Minstrel",
+     "description": "",
      "range": [
       10,
       10
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.vlqJZueKWaRtk2On",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "sktnuki4JD52cpZR",
-     "type": "text",
-     "name": "11. Muglav",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.P2GMS6zfxQXEjvWX]{11. Muglav}",
+     "name": "Muglav",
+     "description": "",
      "range": [
       11,
       11
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.P2GMS6zfxQXEjvWX",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "y3UAop7oAmKUPpHU",
-     "type": "text",
-     "name": "12. Noble Sedan Chair",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.uoa6KCRM3IqlFCYU]{12. Noble Sedan Chair}",
+     "name": "Noble sedan chair",
+     "description": "",
      "range": [
       12,
       12
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.uoa6KCRM3IqlFCYU",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "rLxgUVTjQu7I5Bg5",
-     "type": "text",
-     "name": "13. Novice Assassin",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.0dvMHvXQjLPJtKhe]{13. Novice Assassin}",
+     "name": "Novice assassin",
+     "description": "",
      "range": [
       13,
       13
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.0dvMHvXQjLPJtKhe",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "2gwphZHVGn9ldVER",
-     "type": "text",
-     "name": "14. Orastes",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3Z16VvajSCCSYTIM]{14. Orastes}",
+     "name": "Orastes",
+     "description": "",
      "range": [
       14,
       14
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3Z16VvajSCCSYTIM",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "Ex4KskajyUUe9Wly",
-     "type": "text",
-     "name": "15. Palm Reader",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.kgpMBcHdcxPTkOiI]{15. Palm Reader}",
+     "name": "Palm reader",
+     "description": "",
      "range": [
       15,
       15
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.kgpMBcHdcxPTkOiI",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "OYEBuB2jCwJczqbV",
-     "type": "text",
-     "name": "16. Sailors",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Ja8debFSQ6TgBmFP]{16. Sailors}",
+     "name": "Sailors",
+     "description": "",
      "range": [
       16,
       16
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Ja8debFSQ6TgBmFP",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "RPokDmxIZtDO67z3",
-     "type": "text",
-     "name": "17. Smuggler",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.zMMTcbIq3Sp4HgRL]{17. Smuggler}",
+     "name": "Smuggler",
+     "description": "",
      "range": [
       17,
       17
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.zMMTcbIq3Sp4HgRL",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "PFylkD3rcQlXy01x",
-     "type": "text",
-     "name": "18. Snake Charmer",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.BLJtweQg6lvpYl2d]{18. Snake Charmer}",
+     "name": "Snake charmer",
+     "description": "",
      "range": [
       18,
       18
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.BLJtweQg6lvpYl2d",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "cGGxJAihoAXYkUm0",
-     "type": "text",
-     "name": "19. Thieves",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.aPG15dIvHyKZ7Tz1]{19. Thieves}",
+     "name": "Thieves",
+     "description": "",
      "range": [
       19,
       19
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.aPG15dIvHyKZ7Tz1",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "JfHh4kP6SsQec6F7",
-     "type": "text",
-     "name": "20. Urchins",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.t6qPhH8Zvea8Sv7W]{20. Urchins}",
+     "name": "Urchins",
+     "description": "",
      "range": [
       20,
       20
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.t6qPhH8Zvea8Sv7W",
+     "img": "icons/svg/book.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "street-day"
+    }
+   }
   },
   {
    "_id": "CQLZOVC5ZQVtCuC8",
@@ -14080,266 +14105,291 @@
    "results": [
     {
      "_id": "knifzhwwa6pzifrm",
-     "type": "text",
-     "name": "5. \"Aristocrat\"",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.9gLYX2sFhU8o0xdg]{5. \"Aristocrat\"}",
+     "name": "\"Aristocrat\"",
+     "description": "",
      "range": [
       5,
       5
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.9gLYX2sFhU8o0xdg",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "Ccrl7hW1obo9sMox",
-     "type": "text",
-     "name": "6. City Guards",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Kugqntcv2thGCYKC]{6. City Guards}",
+     "name": "City guards",
+     "description": "",
      "range": [
       6,
       6
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Kugqntcv2thGCYKC",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "1fHvmiWCPiMP2JwD",
-     "type": "text",
-     "name": "7. Fleeing Slave Girl",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.mIQlWv90oNc2sTf4]{7. Fleeing Slave Girl}",
+     "name": "Fleeing slave girl",
+     "description": "",
      "range": [
       7,
       7
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.mIQlWv90oNc2sTf4",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "h3W0ot1JMyECcrYy",
-     "type": "text",
-     "name": "8. Flower Girl",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qByyjRfaljZG0g2e]{8. Flower Girl}",
+     "name": "Flower girl",
+     "description": "",
      "range": [
       8,
       8
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qByyjRfaljZG0g2e",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "9P6oNC6vLELunOnQ",
-     "type": "text",
-     "name": "9. Lost Travellers",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qLCxvLbBLBWHirs6]{9. Lost Travellers}",
+     "name": "Lost travellers",
+     "description": "",
      "range": [
       9,
       9
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.qLCxvLbBLBWHirs6",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "fXF3rCg0WGzEF8qT",
-     "type": "text",
-     "name": "10. Minstrel",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.vlqJZueKWaRtk2On]{10. Minstrel}",
+     "name": "Minstrel",
+     "description": "",
      "range": [
       10,
       10
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.vlqJZueKWaRtk2On",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "rjwVaDsjctOQrb0E",
-     "type": "text",
-     "name": "11. Muglav",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.P2GMS6zfxQXEjvWX]{11. Muglav}",
+     "name": "Muglav",
+     "description": "",
      "range": [
       11,
       11
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.P2GMS6zfxQXEjvWX",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "bPE6rtOKodKZpBxI",
-     "type": "text",
-     "name": "12. Noble Sedan Chair",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.uoa6KCRM3IqlFCYU]{12. Noble Sedan Chair}",
+     "name": "Noble sedan chair",
+     "description": "",
      "range": [
       12,
       12
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.uoa6KCRM3IqlFCYU",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "oymVBH5aVT0GLnJy",
-     "type": "text",
-     "name": "13. Novice Assassin",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.0dvMHvXQjLPJtKhe]{13. Novice Assassin}",
+     "name": "Novice assassin",
+     "description": "",
      "range": [
       13,
       13
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.0dvMHvXQjLPJtKhe",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "u9MuYIBe08IbuFuj",
-     "type": "text",
-     "name": "14. Orastes",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3Z16VvajSCCSYTIM]{14. Orastes}",
+     "name": "Orastes",
+     "description": "",
      "range": [
       14,
       14
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.3Z16VvajSCCSYTIM",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "9TPYIgEJd6sc2x23",
-     "type": "text",
-     "name": "15. Palm Reader",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.kgpMBcHdcxPTkOiI]{15. Palm Reader}",
+     "name": "Palm reader",
+     "description": "",
      "range": [
       15,
       15
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.kgpMBcHdcxPTkOiI",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "cfYBvBlUYntNIgeF",
-     "type": "text",
-     "name": "16. Sailors",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Ja8debFSQ6TgBmFP]{16. Sailors}",
+     "name": "Sailors",
+     "description": "",
      "range": [
       16,
       16
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.Ja8debFSQ6TgBmFP",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "bE01J6YYpkYoOJiJ",
-     "type": "text",
-     "name": "17. Smuggler",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.zMMTcbIq3Sp4HgRL]{17. Smuggler}",
+     "name": "Smuggler",
+     "description": "",
      "range": [
       17,
       17
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.zMMTcbIq3Sp4HgRL",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "UWqvszrj0B3w5FXW",
-     "type": "text",
-     "name": "18. Snake Charmer",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.BLJtweQg6lvpYl2d]{18. Snake Charmer}",
+     "name": "Snake charmer",
+     "description": "",
      "range": [
       18,
       18
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.BLJtweQg6lvpYl2d",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "XRyYow9oejfvXSdH",
-     "type": "text",
-     "name": "19. Thieves",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.aPG15dIvHyKZ7Tz1]{19. Thieves}",
+     "name": "Thieves",
+     "description": "",
      "range": [
       19,
       19
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.aPG15dIvHyKZ7Tz1",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "Y3DndeZuQZH14akN",
-     "type": "text",
-     "name": "20. Urchins",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.t6qPhH8Zvea8Sv7W]{20. Urchins}",
+     "name": "Urchins",
+     "description": "",
      "range": [
       20,
       20
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.t6qPhH8Zvea8Sv7W",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "vi6BjRCp9jh4VGan",
-     "type": "text",
-     "name": "21. Doppelgänger",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.IjwElPS6GAN1vjFk]{21. Doppelgänger}",
+     "name": "Doppelgänger",
+     "description": "",
      "range": [
       21,
       21
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.IjwElPS6GAN1vjFk",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "nj4F7baFjxfhIwIw",
-     "type": "text",
-     "name": "22. Drunks",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.FxKylCkjmJj4q9t0]{22. Drunks}",
+     "name": "Drunks",
+     "description": "",
      "range": [
       22,
       22
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.FxKylCkjmJj4q9t0",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "3ZglbumWUs0HHIhb",
-     "type": "text",
-     "name": "23. Old Man Feeding Cats",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.cF1xfXxtX4VAZjMx]{23. Old Man Feeding Cats}",
+     "name": "Old man feeding cats",
+     "description": "",
      "range": [
       23,
       23
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.cF1xfXxtX4VAZjMx",
+     "img": "icons/svg/book.svg"
     },
     {
      "_id": "MTylSKLdcYqPMz73",
-     "type": "text",
-     "name": "24. Splinterer",
-     "description": "@UUID[JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.ee6qNrHGKFb3JLZW]{24. Splinterer}",
+     "name": "Splinterer",
+     "description": "",
      "range": [
       24,
       24
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "JournalEntry.nOTunhQ5R2vQHegQ.JournalEntryPage.ee6qNrHGKFb3JLZW",
+     "img": "icons/svg/book.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "street-night"
+    }
+   }
   },
   {
    "_id": "sqn2jtaET0qS0h3o",
@@ -14352,266 +14402,271 @@
    "results": [
     {
      "_id": "bUkGkLnBZLHxJQFk",
-     "type": "text",
-     "name": "The well hides a way into the dungeons under the city. (True)",
-     "description": "The well hides a way into the dungeons under the city. <em>(True)</em>",
+     "name": "The well hides a way into the dungeons under the city.",
+     "description": "True.",
      "range": [
       1,
       1
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "rWOOetWQwiu4xCNl",
-     "type": "text",
-     "name": "The frog statues come alive at night and drag people down. (False)",
-     "description": "The frog statues come alive at night and drag people down. <em>(False)</em>",
+     "name": "The frog statues come alive at night and drag people down.",
+     "description": "False.",
      "range": [
       2,
       2
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "JRC2EBgwinSaN7uq",
-     "type": "text",
-     "name": "Some dark power sleeps inside the frog statues. (True)",
-     "description": "Some dark power sleeps inside the frog statues. <em>(True)</em>",
+     "name": "Some dark power sleeps inside the frog statues.",
+     "description": "True.",
      "range": [
       3,
       3
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "nkSdOoYhwHaea64r",
-     "type": "text",
-     "name": "The Shearing Company wants the square from the Scriveners. (True)",
-     "description": "The Shearing Company wants the square from the Scriveners. <em>(True)</em>",
+     "name": "The Shearing Company wants the square from the Scriveners.",
+     "description": "True.",
      "range": [
       4,
       4
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "blGXqICy6opl0C42",
-     "type": "text",
-     "name": "Thieves and killers spread the scary stories on purpose. (False; they don't, though the bad name suits them.)",
-     "description": "Thieves and killers spread the scary stories on purpose. <em>(False; they don't, though the bad name suits them.)</em>",
+     "name": "Thieves and killers spread the scary stories on purpose.",
+     "description": "False, though the bad name suits them.",
      "range": [
       5,
       5
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "yYFYeg7hc5HENa9w",
-     "type": "text",
-     "name": "The Scriveners keep a secret warehouse under the square. (True)",
-     "description": "The Scriveners keep a secret warehouse under the square. <em>(True)</em>",
+     "name": "The Scriveners keep a secret warehouse under the square.",
+     "description": "True.",
      "range": [
       6,
       6
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "E0KWtj3JTNLmGDcX",
-     "type": "text",
-     "name": "Passages thousands of years old lie deep below. (True)",
-     "description": "Passages thousands of years old lie deep below. <em>(True)</em>",
+     "name": "Passages thousands of years old lie deep below.",
+     "description": "True.",
      "range": [
       7,
       7
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "ivne3wFNkZZb9u5N",
-     "type": "text",
-     "name": "The charcoal smokers can see the future or find hidden things. (False)",
-     "description": "The charcoal smokers can see the future or find hidden things. <em>(False)</em>",
+     "name": "The charcoal smokers can see the future or find hidden things.",
+     "description": "False.",
      "range": [
       8,
       8
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "16tBU4zzHXvuFK7q",
-     "type": "text",
-     "name": "Some eccentric keeps a luxurious suite deep down in the dungeons. (True)",
-     "description": "Some eccentric keeps a luxurious suite deep down in the dungeons. <em>(True)</em>",
+     "name": "Some eccentric keeps a luxurious suite deep down in the dungeons.",
+     "description": "True.",
      "range": [
       9,
       9
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "kJiSrx0qA5R7ucpG",
-     "type": "text",
-     "name": "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. (Who knows?)",
-     "description": "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies. <em>(Who knows?)</em>",
+     "name": "The tyrant Tyraxus Targ keeps a little building nearby for 'chats' with powerful enemies.",
+     "description": "Who knows?",
      "range": [
       10,
       10
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "W12hpxb3jNkHB39A",
-     "type": "text",
-     "name": "The Golden Calf cultists threw a man into the well. (Partly: he attacked the idol and fell in while being chased.)",
-     "description": "The Golden Calf cultists threw a man into the well. <em>(Partly: he attacked the idol and fell in while being chased.)</em>",
+     "name": "The Golden Calf cultists threw a man into the well.",
+     "description": "Partly: he attacked the idol and fell in while being chased.",
      "range": [
       11,
       11
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "9zibq9xayYB1ZcTW",
-     "type": "text",
-     "name": "One of the brothel girls is a noble's long-lost daughter. (False)",
-     "description": "One of the brothel girls is a noble's long-lost daughter. <em>(False)</em>",
+     "name": "One of the brothel girls is a noble's long-lost daughter.",
+     "description": "False.",
      "range": [
       12,
       12
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "s1c0Grju7fsAwaOn",
-     "type": "text",
-     "name": "The urchins sometimes throw one of their own down the well. (False)",
-     "description": "The urchins sometimes throw one of their own down the well. <em>(False)</em>",
+     "name": "The urchins sometimes throw one of their own down the well.",
+     "description": "False.",
      "range": [
       13,
       13
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "r1YQ8R0s0LvKf8OC",
-     "type": "text",
-     "name": "Certain guests at Barking Dog's can be taken to see the Collector, a great buyer of rarities. (True)",
-     "description": "Certain guests at Barking Dog's can be taken to see the Collector, a great buyer of rarities. <em>(True)</em>",
+     "name": "Certain guests at Barking Dog's can be taken to see the Collector, a great buyer of rarities.",
+     "description": "True.",
      "range": [
       14,
       14
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "lLyG8hJZlJ0YeNUS",
-     "type": "text",
-     "name": "An ancient unholy place lies under the square. (True)",
-     "description": "An ancient unholy place lies under the square. <em>(True)</em>",
+     "name": "An ancient unholy place lies under the square.",
+     "description": "True.",
      "range": [
       15,
       15
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "IX4RwiwM449PfzC3",
-     "type": "text",
-     "name": "A frog monster in the well grabs anyone who leans too close. (Partly: giant frogs live down there, but the street is saf",
-     "description": "A frog monster in the well grabs anyone who leans too close. <em>(Partly: giant frogs live down there, but the street is safe.)</em>",
+     "name": "A frog monster in the well grabs anyone who leans too close.",
+     "description": "Partly: giant frogs live down there, but the street is safe.",
      "range": [
       16,
       16
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "hWB0949b50DMcv2y",
-     "type": "text",
-     "name": "Nero Black hides a rare treasure at home. (True)",
-     "description": "Nero Black hides a rare treasure at home. <em>(True)</em>",
+     "name": "Nero Black hides a rare treasure at home.",
+     "description": "True.",
      "range": [
       17,
       17
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "apmFg9jHbewjQiyU",
-     "type": "text",
-     "name": "On moonless nights Nero Black becomes a giant bat and hunts. (False)",
-     "description": "On moonless nights Nero Black becomes a giant bat and hunts. <em>(False)</em>",
+     "name": "On moonless nights Nero Black becomes a giant bat and hunts.",
+     "description": "False.",
      "range": [
       18,
       18
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "LJeylo6RbfB3Qy5L",
-     "type": "text",
-     "name": "On foggy nights a manlike monster stalks the neighbourhood. (True)",
-     "description": "On foggy nights a manlike monster stalks the neighbourhood. <em>(True)</em>",
+     "name": "On foggy nights a manlike monster stalks the neighbourhood.",
+     "description": "True.",
      "range": [
       19,
       19
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "cnKfFdhxSyV3uhcr",
-     "type": "text",
-     "name": "Desperate people throw themselves into the well and are never seen again. (True)",
-     "description": "Desperate people throw themselves into the well and are never seen again. <em>(True)</em>",
+     "name": "Desperate people throw themselves into the well and are never seen again.",
+     "description": "True.",
      "range": [
       20,
       20
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "rumours"
+    }
+   }
   },
   {
    "_id": "wGklyDZClWnMWaHn",
@@ -14624,266 +14679,271 @@
    "results": [
     {
      "_id": "uo9P09r9wLBNPak7",
-     "type": "text",
-     "name": "Frog head with a breath of air from its mouth: hollow, holding a Silver Thimble of Fresh Air.",
-     "description": "Frog head with a breath of air from its mouth: hollow, holding a @UUID[Item.t1pHxRVKDo9iBuY6]{Silver Thimble of Fresh Air}.",
+     "name": "Frog head breathing air",
+     "description": "Hollow; holds a @UUID[Item.t1pHxRVKDo9iBuY6]{Silver Thimble of Fresh Air}.",
      "range": [
       1,
       1
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "bi8Hr6jixaejP9do",
-     "type": "text",
-     "name": "Frog head with sleepy eyes: viewer makes a sorcery saving throw or falls asleep.",
-     "description": "Frog head with sleepy eyes: viewer makes a sorcery saving throw or falls asleep.",
+     "name": "Frog head with sleepy eyes",
+     "description": "Viewer makes a sorcery saving throw or falls asleep.",
      "range": [
       2,
       2
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "OUfRv0qzLFK9xeQA",
-     "type": "text",
-     "name": "Frog head with puckered lips: whoever kisses it makes a transformation saving throw or becomes a frog.",
-     "description": "Frog head with puckered lips: whoever kisses it makes a transformation saving throw or becomes a frog.",
+     "name": "Frog head with puckered lips",
+     "description": "Whoever kisses it makes a transformation saving throw or becomes a frog.",
      "range": [
       3,
       3
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "OBvLbphpQRvXMsnv",
-     "type": "text",
-     "name": "Frog head gazing up; looked at again, it gazes down with a faint smile.",
-     "description": "Frog head gazing up; looked at again, it gazes down with a faint smile.",
+     "name": "Frog head gazing up",
+     "description": "Looked at again, it gazes down with a faint smile.",
      "range": [
       4,
       4
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "j9WItxj1jPHmFfSJ",
-     "type": "text",
-     "name": "Grinning frog head: when someone climbs past on a rope, its bladed tongue cuts the rope.",
-     "description": "Grinning frog head: when someone climbs past on a rope, its bladed tongue cuts the rope.",
+     "name": "Grinning frog head",
+     "description": "Its bladed tongue cuts the rope of anyone climbing past.",
      "range": [
       5,
       5
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "OTAydzxklTlfXshJ",
-     "type": "text",
-     "name": "Frog head staring grimly.",
-     "description": "Frog head staring grimly.",
+     "name": "Grim staring frog head",
+     "description": "Nothing happens.",
      "range": [
       6,
       6
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "M6WPhcDEyzq7jXdF",
-     "type": "text",
-     "name": "Frog head with tongue out: touching it means a sorcery saving throw or being stuck fast beyond normal means.",
-     "description": "Frog head with tongue out: touching it means a sorcery saving throw or being stuck fast beyond normal means.",
+     "name": "Frog head with tongue out",
+     "description": "Touching it: sorcery saving throw or stuck fast beyond normal means.",
      "range": [
       7,
       7
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "kyokU6NtYivnvlgv",
-     "type": "text",
-     "name": "Smashed frog head; only the base remains.",
-     "description": "Smashed frog head; only the base remains.",
+     "name": "Smashed frog head",
+     "description": "Only the base remains.",
      "range": [
       8,
       8
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "Aa0d3iEGt7U4mLmC",
-     "type": "text",
-     "name": "Grim frog head that sometimes croaks.",
-     "description": "Grim frog head that sometimes croaks.",
+     "name": "Croaking frog head",
+     "description": "Grim; sometimes croaks.",
      "range": [
       9,
       9
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "HN1b1j2T8kbFcO2o",
-     "type": "text",
-     "name": "Inscription pointing to the uppermost door as the way to the Collector.",
-     "description": "Inscription pointing to the uppermost door as the way to the Collector.",
+     "name": "Inscription: the way to the Collector",
+     "description": "Points to the uppermost door.",
      "range": [
       10,
       10
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "Svedox5JLL4lgCoy",
-     "type": "text",
-     "name": "Inscription marking a spot: the stone comes out to reveal 700 sp and 300 gp.",
-     "description": "Inscription marking a spot: the stone comes out to reveal 700 sp and 300 gp.",
+     "name": "Inscription marking a spot",
+     "description": "The stone comes out: 700 sp and 300 gp behind it.",
      "range": [
       11,
       11
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "Vm3TXznqxImJDM7l",
-     "type": "text",
-     "name": "Inscription from someone fed up with dungeons.",
-     "description": "Inscription from someone fed up with dungeons.",
+     "name": "Inscription: fed up with dungeons",
+     "description": "Graffiti; nothing else.",
      "range": [
       12,
       12
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "xkdADuzYInmKqABQ",
-     "type": "text",
-     "name": "Unfinished inscription claiming there is no danger here.",
-     "description": "Unfinished inscription claiming there is no danger here.",
+     "name": "Unfinished inscription",
+     "description": "Claims there is no danger here.",
      "range": [
       13,
       13
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "JvG8yWBYRoUkni1k",
-     "type": "text",
-     "name": "Inscription warning to mind the door (see 1b).",
-     "description": "Inscription warning to mind the door (see 1b).",
+     "name": "Inscription: mind the door",
+     "description": "A warning about the trapped door (1b).",
      "range": [
       14,
       14
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "c3fsqAuaMhqr4WRZ",
-     "type": "text",
-     "name": "Mystic glyphs: identify (one item per week).",
-     "description": "Mystic glyphs: <em>identify</em> (one item per week).",
+     "name": "Glyphs of identify",
+     "description": "Identifies one item; works once per week.",
      "range": [
       15,
       15
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "zNKHNt8fuGFfJWA9",
-     "type": "text",
-     "name": "Mystic glyphs: light on the reader.",
-     "description": "Mystic glyphs: <em>light</em> on the reader.",
+     "name": "Glyphs of light",
+     "description": "Casts light on the reader.",
      "range": [
       16,
       16
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "RpZRPEUv1VRbhh0c",
-     "type": "text",
-     "name": "Mystic glyphs: levitate on the reader.",
-     "description": "Mystic glyphs: <em>levitate</em> on the reader.",
+     "name": "Glyphs of levitation",
+     "description": "Levitates the reader.",
      "range": [
       17,
       17
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "7TnIlXS537KHl7l6",
-     "type": "text",
-     "name": "Mystic glyphs: explosive runes, 4d6 hp to the reader with no saving throw.",
-     "description": "Mystic glyphs: <em>explosive runes</em>, 4d6 hp to the reader with no saving throw.",
+     "name": "Explosive runes",
+     "description": "4d6 hp to the reader, no saving throw.",
      "range": [
       18,
       18
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "nzaKdW6Ioioym2Vj",
-     "type": "text",
-     "name": "Symbol: a frog (sign of Tsathoggus).",
-     "description": "Symbol: a frog (sign of Tsathoggus).",
+     "name": "Frog symbol",
+     "description": "The sign of Tsathoggus.",
      "range": [
       19,
       19
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "N0V1NfMkmzBQGZMK",
-     "type": "text",
-     "name": "Symbol: a fasces.",
-     "description": "Symbol: a fasces.",
+     "name": "Fasces symbol",
+     "description": "A clue to the frog-warlord's tomb.",
      "range": [
       20,
       20
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "well-features"
+    }
+   }
   },
   {
    "_id": "42XaIkUgd8tSMZ8k",
@@ -14896,214 +14956,235 @@
    "results": [
     {
      "_id": "o2H4ePTWQhK1z0Qo",
-     "type": "text",
-     "name": "1d8 Bandit",
-     "description": "1d8 @UUID[Actor.Ch7aH5ePZFD81wDA]{Bandit}",
+     "name": "Bandits (1d8)",
+     "description": "",
      "range": [
       1,
       1
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.Ch7aH5ePZFD81wDA",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "zqiMXnVCUfRwF2wk",
-     "type": "text",
-     "name": "1d10 Beggar",
-     "description": "1d10 @UUID[Actor.SL26AXigZ8E71OKE]{Beggar}",
+     "name": "Beggars (1d10)",
+     "description": "",
      "range": [
       2,
       2
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.SL26AXigZ8E71OKE",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "hzK4q1ntY6y0jWOs",
-     "type": "text",
-     "name": "1 Carrion Creeper",
-     "description": "1 @UUID[Actor.sjnIjqkqNmE9CjKf]{Carrion Creeper}",
+     "name": "Carrion Creeper (1)",
+     "description": "",
      "range": [
       3,
       3
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.sjnIjqkqNmE9CjKf",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "a6dZRdaPqy0fKb7Y",
-     "type": "text",
-     "name": "1 Gelatinous Cube",
-     "description": "1 @UUID[Actor.6taOKChTHSBDGeEi]{Gelatinous Cube}",
+     "name": "Gelatinous Cube (1)",
+     "description": "",
      "range": [
       4,
       4
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.6taOKChTHSBDGeEi",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "COXR2Kwfrf1Plm10",
-     "type": "text",
-     "name": "1d3 Ghoul",
-     "description": "1d3 @UUID[Actor.qASB0cBKqnztmEeE]{Ghoul}",
+     "name": "Ghouls (1d3)",
+     "description": "",
      "range": [
       5,
       5
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.qASB0cBKqnztmEeE",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "qdnVUlOitQlDvgo6",
-     "type": "text",
-     "name": "1 Grey Ooze",
-     "description": "1 @UUID[Actor.ph2oAZ1SO74B9Dbb]{Grey Ooze}",
+     "name": "Grey Ooze (1)",
+     "description": "",
      "range": [
       6,
       6
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.ph2oAZ1SO74B9Dbb",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "fJMgHIXs5toOzZF9",
-     "type": "text",
-     "name": "Rat Swarm (per 10 rats) (5d10 rats)",
-     "description": "@UUID[Actor.dHzazKAocqIfc7zA]{Rat Swarm (per 10 rats)} (5d10 rats)",
+     "name": "Rat Swarm (5d10 rats)",
+     "description": "",
      "range": [
       7,
       7
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.dHzazKAocqIfc7zA",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "zkAdIwS1SI6WITl1",
-     "type": "text",
-     "name": "2d4x5 Giant Rat",
-     "description": "2d4x5 @UUID[Actor.XXIQqyY47nQhd2IF]{Giant Rat}",
+     "name": "Giant Rats (2d4x5)",
+     "description": "",
      "range": [
       8,
       8
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.XXIQqyY47nQhd2IF",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "wade3ABSkq5m8ohS",
-     "type": "text",
-     "name": "1d4 Giant Robber Fly",
-     "description": "1d4 @UUID[Actor.HVElimmctcOcsVoq]{Giant Robber Fly}",
+     "name": "Giant Robber Flies (1d4)",
+     "description": "",
      "range": [
       9,
       9
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.HVElimmctcOcsVoq",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "tji24GbamdhvN33J",
-     "type": "text",
-     "name": "1d4 Shadow",
-     "description": "1d4 @UUID[Actor.C8Tbu273DJfo9CpH]{Shadow}",
+     "name": "Shadows (1d4)",
+     "description": "",
      "range": [
       10,
       10
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.C8Tbu273DJfo9CpH",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "XQ2k2ozIKSyGiKF9",
-     "type": "text",
-     "name": "1d4 Giant Shrew",
-     "description": "1d4 @UUID[Actor.XdWF5cZJAJ1U5sZ8]{Giant Shrew}",
+     "name": "Giant Shrews (1d4)",
+     "description": "",
      "range": [
       11,
       11
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.XdWF5cZJAJ1U5sZ8",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "23pDXW7YHXZ9LE3P",
-     "type": "text",
-     "name": "3d4 Skeleton",
-     "description": "3d4 @UUID[Actor.9G2kjW6FRQJ20JGr]{Skeleton}",
+     "name": "Skeletons (3d4)",
+     "description": "",
      "range": [
       12,
       12
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.9G2kjW6FRQJ20JGr",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "KCjkXr2ddwRSUqDo",
-     "type": "text",
-     "name": "1d2 Man-Sized Spider",
-     "description": "1d2 @UUID[Actor.PHjvfi7iH7i2jl5Y]{Man-Sized Spider}",
+     "name": "Man-Sized Spiders (1d2)",
+     "description": "",
      "range": [
       13,
       13
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.PHjvfi7iH7i2jl5Y",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "T4CarDMbScZjenNa",
-     "type": "text",
-     "name": "1d10 Stirge",
-     "description": "1d10 @UUID[Actor.EBGL83sErBHdBPBd]{Stirge}",
+     "name": "Stirges (1d10)",
+     "description": "",
      "range": [
       14,
       14
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.EBGL83sErBHdBPBd",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "iZmvLxdabqN5qsuw",
-     "type": "text",
-     "name": "1d4 Zombie",
-     "description": "1d4 @UUID[Actor.sy2tTupDHk2VxEaD]{Zombie}",
+     "name": "Zombies (1d4)",
+     "description": "",
      "range": [
       15,
       15
      ],
      "weight": 1,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "Actor.sy2tTupDHk2VxEaD",
+     "img": "icons/svg/mystery-man.svg"
     },
     {
      "_id": "kzQo5eX6lAKpB4wU",
-     "type": "text",
-     "name": "An NPC from the night street encounters: WoF: Street Encounters (Night)",
-     "description": "An NPC from the night street encounters: @UUID[RollTable.CQLZOVC5ZQVtCuC8]{WoF: Street Encounters (Night)}",
+     "name": "Night street encounter",
+     "description": "",
      "range": [
       16,
       20
      ],
      "weight": 5,
      "drawn": false,
-     "img": "icons/svg/d20-black.svg"
+     "type": "document",
+     "documentUuid": "RollTable.CQLZOVC5ZQVtCuC8",
+     "img": "icons/svg/d20-grey.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "dungeon"
+    }
+   }
   },
   {
    "_id": "JLYHOcMBocRczmqg",
@@ -15116,58 +15197,63 @@
    "results": [
     {
      "_id": "VO1RQbTujwFNFBhm",
-     "type": "text",
-     "name": "Baldassare, Bearer of Three Powers, hoping to trade a ring of telekinesis for scrolls of 3rd-level spells.",
-     "description": "@UUID[Actor.f8nzxaf9UdpB0ufn]{Baldassare, Bearer of Three Powers}, hoping to trade a ring of telekinesis for scrolls of 3rd-level spells.",
+     "name": "Baldassare",
+     "description": "Wants to trade a ring of telekinesis for scrolls of 3rd-level spells. @UUID[Actor.f8nzxaf9UdpB0ufn]{Baldassare, Bearer of Three Powers}",
      "range": [
       1,
       1
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "hXA3UKVIPeRye22C",
-     "type": "text",
-     "name": "Brigid Boru, selling the last copy of a ruby-bound codex saved from a burning cloister.",
-     "description": "@UUID[Actor.3t8Bj5r0oMRhfu5b]{Brigid Boru}, selling the last copy of a ruby-bound codex saved from a burning cloister.",
+     "name": "Brigid Boru",
+     "description": "Selling the last copy of a ruby-bound codex saved from a burning cloister. @UUID[Actor.3t8Bj5r0oMRhfu5b]{Brigid Boru}",
      "range": [
       2,
       2
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "IdGHIzdXzYRBIAkb",
-     "type": "text",
-     "name": "Jovial Jacopo with two Jacopo's Bodyguard, bringing Tharkand, Viking Prince in chains and a Mi-Go Specimen (Stasis Cage)",
-     "description": "@UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} with two @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard}, bringing @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Viking Prince} in chains and a @UUID[Actor.m4nC5BoErlwb6zDj]{Mi-Go Specimen (Stasis Cage)}.",
+     "name": "Jovial Jacopo",
+     "description": "With two bodyguards, selling a chained Viking prince and a mi-go in a stasis cage. @UUID[Actor.sPNIKmFnMZhRnr9z]{Jovial Jacopo} @UUID[Actor.bdYxWIJgb0ZNFN3U]{Jacopo's Bodyguard} @UUID[Actor.27C7dmkzfxBEPHJF]{Tharkand, Viking Prince} @UUID[Actor.m4nC5BoErlwb6zDj]{Mi-Go Specimen (Stasis Cage)}",
      "range": [
       3,
       3
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     },
     {
      "_id": "7xs2S3reW8KCu8am",
-     "type": "text",
-     "name": "Orastes, come to sell the horn of blasting.",
-     "description": "@UUID[Actor.FByOa8XkS7sc7uyG]{Orastes}, come to sell the horn of blasting.",
+     "name": "Orastes",
+     "description": "Come to sell the horn of blasting. @UUID[Actor.FByOa8XkS7sc7uyG]{Orastes}",
      "range": [
       4,
       4
      ],
      "weight": 1,
      "drawn": false,
+     "type": "text",
      "img": "icons/svg/d20-black.svg"
     }
    ],
-   "img": "icons/svg/d20-grey.svg"
+   "img": "icons/svg/d20-grey.svg",
+   "flags": {
+    "wof-hyp3e": {
+     "key": "visitors"
+    }
+   }
   }
  ],
  "scenes": [

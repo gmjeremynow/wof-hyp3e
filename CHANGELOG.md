@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.2
+- Tidier roll tables: encounter and wandering-monster rows are now single entries linked straight to their journal page or actor (for example "Bandits (1d8)"); rumours show the rumour in bold with its truth underneath; well features and the Collector's visitors show a short label with details underneath. No more duplicated text.
+- Well of Frogs tables open tall enough to show their results.
+- Note: the earlier "blank tables" were the sheet opening too short to show the results list, not missing data.
+
 ## 0.4.1
 - Fix: scene map images in Foundry v14, which stores backgrounds on the scene's Level. The module now sets both the v13 background and the v14 Level image.
 - Fix: roll tables that imported without results. The importer now checks every table after importing or updating, re-adds missing results, and on each GM login repairs tables that are empty. If Foundry rejects results, a notification points to the console, which lists the exact error.

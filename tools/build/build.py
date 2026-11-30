@@ -183,15 +183,29 @@ for j in journals.J:
                      "flags": {MOD: {"key": j["key"]}}})
 
 # ---------- tables ----------
+def uuid_of(ref):
+    kind, key = ref.split(":", 1)
+    if kind == "a": return f"Actor.{AID[key]}"
+    if kind == "i": return f"Item.{IID[key]}"
+    if kind == "t": return f"RollTable.{TID[key]}"
+    e, p = key.split("/")
+    return f"JournalEntry.{JID[e]}.JournalEntryPage.{PID[(e, p)]}"
+
+ROW_IMG = {"a": "icons/svg/mystery-man.svg", "p": "icons/svg/book.svg", "t": "icons/svg/d20-grey.svg", "i": "icons/svg/item-bag.svg"}
 TABLES = []
 for t in extras.T:
     res = []
-    for n, (lo, hi, txt) in enumerate(t["rows"]):
-        d = link(txt)
-        res.append({"_id": gid("tres", t["key"], str(n)), "type": "text", "name": plain(d)[:120], "description": d,
-                    "range": [lo, hi], "weight": hi - lo + 1, "drawn": False, "img": "icons/svg/d20-black.svg"})
+    for n, (lo, hi, name, desc, ref) in enumerate(t["rows"]):
+        r = {"_id": gid("tres", t["key"], str(n)), "name": name, "description": link(desc) if desc else "",
+             "range": [lo, hi], "weight": hi - lo + 1, "drawn": False}
+        if ref:
+            r.update({"type": "document", "documentUuid": uuid_of(ref), "img": ROW_IMG[ref[0]]})
+        else:
+            r.update({"type": "text", "img": "icons/svg/d20-black.svg"})
+        res.append(r)
     TABLES.append({"_id": TID[t["key"]], "name": t["name"], "formula": t["formula"], "replacement": True, "displayRoll": True,
-                   "description": t["desc"], "folder": ROOT["RollTable"], "results": res, "img": "icons/svg/d20-grey.svg"})
+                   "description": t["desc"], "folder": ROOT["RollTable"], "results": res, "img": "icons/svg/d20-grey.svg",
+                   "flags": {MOD: {"key": t["key"]}}})
 
 # ---------- scenes and assets ----------
 os.makedirs(OUT + "/assets/maps", exist_ok=True)
