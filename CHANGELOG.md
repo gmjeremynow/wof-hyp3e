@@ -1,5 +1,8 @@
 # Changelog
 
+## 0.4.3
+- Fix: paralysis now uses the death saving throw, per the HYPERBOREA Player's Manual (Table 146), on the carrion creeper, ghoul and mummy and in the Conversion Notes.
+
 ## 0.4.2
 - Tidier roll tables: encounter and wandering-monster rows are now single entries linked straight to their journal page or actor (for example "Bandits (1d8)"); rumours show the rumour in bold with its truth underneath; well features and the Collector's visitors show a short label with details underneath. No more duplicated text.
 - Well of Frogs tables open tall enough to show their results.

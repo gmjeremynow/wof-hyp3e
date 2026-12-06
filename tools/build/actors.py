@@ -140,14 +140,14 @@ npc("bandit", "Bandit", DW, 17, hd="1", ac=7, attacks=[DAGGER], ml=7, sv=17, gea
 npc("beggar", "Beggar", DW, 17, hd="1d6", attacks=[("Club", "1d6", "melee", "1/1", 0)], ml=6, sv=18)
 npc("carrion-creeper", "Carrion Creeper", DW, 17, hd="2+4", ac=7, phenotype="monster", dispo=-1,
     attacks=[("Bite", "1", "melee", "1/1", 0), ("Tentacles (x8)", "0", "melee", "8/1", 0)],
-    specials=[("Paralysing tentacles", "Each tentacle hit paralyses for 2d6 turns. The adventure lists no saving throw; allow a transformation save if you like.")], ml=9, sv=14)
+    specials=[("Paralysing tentacles", "Each tentacle hit paralyses for 2d6 turns. The adventure lists no saving throw; allow a death save (paralysis) if you like.")], ml=9, sv=14)
 npc("gel-cube", "Gelatinous Cube", DW, 17, hd="4", ac=8, phenotype="monster", size="L", dispo=-1,
     attacks=[("Pseudopod", "2d4", "melee", "1/1", 0)],
     specials=[("Paralysis", "A hit paralyses for 6 turns (the adventure lists no saving throw); paralysed victims are engulfed and take 2d6 hp per round."),
               ("Surprise", "Surprises on 1-4 in 6."), ("Immunities", "Immune to cold and lightning.")], ml=12, sv=13)
 npc("ghoul", "Ghoul", DW, 18, hd="2", ac=6, phenotype="undead", al=C, dispo=-1,
     attacks=[("Claw", "1d3", "melee", "1/1", 0), ("Claw", "1d3", "melee", "1/1", 0), ("Bite", "1d4", "melee", "1/1", 0)],
-    specials=[("Paralysis", "Each hit paralyses for 3d6 turns. The adventure lists no saving throw; allow a transformation save if you like.")], ml=9, sv=16)
+    specials=[("Paralysis", "Each hit paralyses for 3d6 turns. The adventure lists no saving throw; allow a death save (paralysis) if you like.")], ml=9, sv=16)
 npc("grey-ooze", "Grey Ooze", DW, 18, hd="3", ac=8, phenotype="monster", dispo=-1, attacks=[("Ooze", "2d6", "melee", "1/1", 0)],
     specials=[("Clinging acid", "Sticks to a victim it hits; metal it touches is eaten away unless the item passes a saving throw."),
               ("Immunities", "Immune to spells, fire and cold.")], ml=12, sv=14)
@@ -237,7 +237,7 @@ npc("green-slime", "Green Slime", RM, 27, hd="2", ac=9, hp=12, phenotype="monste
               ("No AC", "It has no AC in the adventure; it simply drops from the ceiling.")], ml=12, sv=16, unique=True)
 npc("mummy", "Mummy of the Frog-Warlord", RM, 28, hd="6+4", hp=30, ac=3, phenotype="undead", al=C, dispo=-1,
     attacks=[("Claw", "1d12", "melee", "1/1", 1)],
-    specials=[("Terror", "On first sight: transformation saving throw or unable to attack for 1d4 rounds or until attacked."),
+    specials=[("Terror", "On first sight: death saving throw (paralysis) or unable to attack for 1d4 rounds or until attacked."),
               ("Mummy rot", "Prevents magical healing; natural recovery at one-tenth speed."),
               ("Resilience", "+1 to hit (built in). Vulnerable to fire and magic. Immune to sleep, charm and hold.")],
     ml=12, sv=11, unique=True, gear="Grasps the Fasces of Frogs.")
